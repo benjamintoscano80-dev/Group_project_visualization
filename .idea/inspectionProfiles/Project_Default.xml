@@ -1,0 +1,27 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="requests" />
+          <option value="python-dotenv" />
+          <option value="rich" />
+          <option value="pydantic" />
+          <option value="ruff" />
+          <option value="mypy" />
+          <option value="pytest" />
+          <option value="pytest-cov" />
+          <option value="ipython" />
+          <option value="numpy" />
+          <option value="pandas" />
+          <option value="matplotlib" />
+          <option value="scikit-learn" />
+          <option value="seaborn" />
+          <option value="IPython" />
+          <option value="IPython.core.display" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
