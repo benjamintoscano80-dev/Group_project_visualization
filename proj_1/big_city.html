@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Title | Data visualization course</title>
+		<meta name="description" content="Project description">
+		<meta name="author" content="Authors' name and surname">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- allow webpage to be run in full-screen mode -->
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<!-- set nav bar color -->
+		<meta name="theme-color" content="black"> <!-- Chrome, Firefox OS and Opera -->
+		<meta name="msapplication-navbutton-color" content="black"> <!-- Windows Phone -->
+		<meta name="apple-mobile-web-app-status-bar-style" content="black"> <!-- iOS Safari -->
+		<link type="text/css" rel="stylesheet" href="assets/style/style.css">
+		<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+		<style>
+			.segmented-control {
+				display: inline-flex;
+				padding: 4px;
+				margin: 16px 0;
+				background-color: #e9ecef;
+				border-radius: 10px;
+				gap: 4px;
+			}
+
+			.segment-btn {
+				appearance: none;
+				border: 0;
+				background: transparent;
+				padding: 8px 16px;
+				font-family: inherit;
+				font-size: 0.95rem;
+				font-weight: 400;
+				color: #333;
+				border-radius: 7px;
+				cursor: pointer;
+				transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+			}
+
+			.segment-btn[aria-selected="true"] {
+				background-color: #ffffff;
+				color: #000000;
+				font-weight: 700;
+				box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+			}
+
+			.segment-btn:focus-visible {
+				outline: 2px solid #000;
+				outline-offset: 2px;
+			}
+
+			.segment-panel[hidden] {
+				display: none !important;
+			}
+		</style>
+
+		<script src="assets/script/script.js" defer></script>
+		<script src="https://public.flourish.studio/resources/embed.js" defer></script>
+	</head>
+	<body>
+		<div id="topbar">
+			<nav>
+				<div class="go_home">
+					<a href="https://dataviz-supsi.github.io/2026/" title="Go back home">
+						<span>
+							←
+						</span>
+						<span>
+							Data visualization course
+						</span>
+					</a>
+				</div>
+			</nav>
+		</div>
+		<main>
+			<header>
+				<h1>
+					Population in big cities
+				</h1>
+				<h2>How is change in the time</h2>
+				<h3>Bonacina Davide, Galli Davide, Fontana Edgard, Toscano Benjamin</h3>
+			</header>
+
+        <article>
+
+			<section class="no_margin">
+				<a name="highlight"></a>
+
+				<div class="segmented-control" role="tablist" aria-label="Select map visualization">
+					<button type="button" class="segment-btn" role="tab" id="tab-viz-1" aria-selected="true" aria-controls="panel-viz-1">
+						History
+					</button>
+					<button type="button" class="segment-btn" role="tab" id="tab-viz-2" aria-selected="false" aria-controls="panel-viz-2" tabindex="-1">
+						Prediction
+					</button>
+				</div>
+
+				<div class="segment-panels">
+					<div id="panel-viz-1" class="segment-panel" role="tabpanel" aria-labelledby="tab-viz-1">
+						<div class="flourish-embed flourish-map" data-src="visualisation/31106421">
+							<noscript><img src="https://public.flourish.studio/visualisation/31106421/thumbnail" width="100%" alt="map visualization" /></noscript>
+						</div>
+						<div class="flourish-fallback" data-for="visualisation/31106421">
+							<a href="https://public.flourish.studio/visualisation/31106421/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31106421/visualisation.json?ref=embed-script</a>
+						</div>
+						<section>
+                    		<p>
+                        		Description world history plot:
+                    		</p>
+							<p>
+								The plot represent a map that change in time the population in the different country encoded in the color saturation.
+                    		</p>
+							<p>
+								.
+                    		</p>
+                		</section>
+					</div>
+
+					<div id="panel-viz-2" class="segment-panel" role="tabpanel" aria-labelledby="tab-viz-2" hidden>
+						<div class="flourish-embed flourish-map" data-src="visualisation/31115261">
+							<noscript><img src="https://public.flourish.studio/visualisation/31115261/thumbnail" width="100%" alt="map visualization" /></noscript>
+						</div>
+						<div class="flourish-fallback" data-for="visualisation/31115261">
+							<a href="https://public.flourish.studio/visualisation/31115261/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31115261/visualisation.json?ref=embed-script</a>
+						</div>
+					<section>
+                    	<p>
+                        	description world prediction
+                    	</p>
+                	</section>
+					</div>
+				</div>
+
+
+
+				<h4>Top 5 city</h4>
+				<div class="segmented-control" role="tablist" aria-label="Select bar chart race visualization">
+					<button type="button" class="segment-btn" role="tab" id="tab-race-1" aria-selected="true" aria-controls="panel-race-1">
+						History
+					</button>
+					<button type="button" class="segment-btn" role="tab" id="tab-race-2" aria-selected="false" aria-controls="panel-race-2" tabindex="-1">
+						Prediction
+					</button>
+				</div>
+
+				<div class="segment-panels">
+					<div id="panel-race-1" class="segment-panel" role="tabpanel" aria-labelledby="tab-race-1">
+						<div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31106292">
+							<noscript><img src="https://public.flourish.studio/visualisation/31106292/thumbnail" width="100%" alt="bar-chart-race visualization" /></noscript>
+						</div>
+						<div class="flourish-fallback" data-for="visualisation/31106292">
+							<a href="https://public.flourish.studio/visualisation/31106292/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31106292/visualisation.json?ref=embed-script</a>
+						</div>
+					</div>
+
+					<div id="panel-race-2" class="segment-panel" role="tabpanel" aria-labelledby="tab-race-2" hidden>
+						<div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31115273">
+							<noscript><img src="https://public.flourish.studio/visualisation/31115273/thumbnail" width="100%" alt="bar-chart-race visualization" /></noscript>
+						</div>
+						<div class="flourish-fallback" data-for="visualisation/31115273">
+							<a href="https://public.flourish.studio/visualisation/31115273/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31115273/visualisation.json?ref=embed-script</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="download download_big">
+					<div>
+						<a href="assets/dataviz/protocols/01" title="Download visualization protocol">
+							Read the visualization protocol
+						</a>
+					</div>
+					<div>
+						<a href="datasets.zip" title="Download dataset">
+							↓ Download the dataset (1MB)
+						</a>
+					</div>
+				</div>
+			</section>
+
+            <section>
+               <p>
+                gggg
+                </p>
+            </section>
+
+
+				<section>
+					<p>
+						Donec fringilla dignissim dolor, a volutpat leo porta eget. Sed ultrices suscipit est non semper. Sed at rutrum risus, eget imperdiet erat. Nulla blandit tincidunt nisl, sed euismod ligula consectetur ut. Suspendisse ornare eu lacus eget tempus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Phasellus ac consectetur purus. Aenean tortor massa, rutrum sed aliquet at, cursus a massa. Nam interdum ut velit at porta. Proin ullamcorper turpis in nulla finibus, a auctor felis congue. Curabitur eu blandit diam. Morbi et mi tellus. Donec rhoncus odio quis placerat auctor. Sed metus arcu, tincidunt euismod tristique eget, lacinia nec neque.
+					</p>
+
+                </section>
+				<section>
+					<h4>
+						Paragraph title
+					</h4>
+					<p>
+						Donec fringilla dignissim dolor, a volutpat leo porta eget. Sed ultrices suscipit est non semper. Sed at rutrum risus, eget imperdiet erat. Nulla blandit tincidunt nisl, sed euismod ligula consectetur ut. Suspendisse ornare eu lacus eget tempus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Phasellus ac consectetur purus. Aenean tortor massa, rutrum sed aliquet at, cursus a massa. Nam interdum ut velit at porta. Proin ullamcorper turpis in nulla finibus, a auctor felis congue. Curabitur eu blandit diam. Morbi et mi tellus. Donec rhoncus odio quis placerat auctor. Sed metus arcu, tincidunt euismod tristique eget, lacinia nec neque.
+					</p>
+					<p>
+						Aenean commodo vehicula massa, id pellentesque sapien volutpat id. Nunc leo turpis, condimentum non nisl id, rutrum ultricies ex. In purus risus, accumsan in dictum at, mattis malesuada mi. Aliquam pulvinar sagittis auctor. In ut lorem mollis, interdum massa dictum, posuere libero. Aliquam at feugiat diam, in dapibus lacus. Maecenas porta efficitur elit quis ullamcorper. Quisque blandit turpis ut ante venenatis mattis. Proin tincidunt nunc vitae ante viverra, vitae vehicula tortor consectetur. Vivamus porttitor rhoncus ante ac congue. Pellentesque nec ipsum nisl. Integer sodales dignissim arcu, ac sagittis lectus malesuada a. Nunc imperdiet nisi non vulputate pulvinar. Donec interdum condimentum nunc eu ultrices.
+					</p>
+
+					<div>
+						<button id="button-id1" style="opacity: 0.4">DV 1</button>
+						<button id="button-id2">DV 2</button>
+					</div>
+
+					<figure class="figure">
+						<img src="assets/images/01.png" id="dv-box" alt="The Rhythm of Food, by Moritz Stefaner" width="1280" height="720">
+						<figcaption class="dv-caption">The Rhythm of Food, by Moritz Stefaner</figcaption>
+					</figure>
+
+
+					<div class="download download_small">
+						<div>
+							<a href="assets/dataviz/protocols/02" title="Download visualization protocol" >
+								Read the visualization protocol
+							</a>
+						</div>
+						<div>
+							<a href="assets/dataviz/dataset+metadata.zip" title="Download dataset">
+								↓ Download the dataset (1MB)
+							</a>
+						</div>
+					</div>
+				</section>
+				<section>
+					<h4>
+						Paragraph title
+					</h4>
+					<p>
+						Donec fringilla dignissim dolor, a volutpat leo porta eget. Sed ultrices suscipit est non semper. Sed at rutrum risus, eget imperdiet erat. Nulla blandit tincidunt nisl, sed euismod ligula consectetur ut. Suspendisse ornare eu lacus eget tempus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Phasellus ac consectetur purus. Aenean tortor massa, rutrum sed aliquet at, cursus a massa. Nam interdum ut velit at porta. Proin ullamcorper turpis in nulla finibus, a auctor felis congue. Curabitur eu blandit diam. Morbi et mi tellus. Donec rhoncus odio quis placerat auctor. Sed metus arcu, tincidunt euismod tristique eget, lacinia nec neque.
+					</p>
+					<div>
+						<div class='tableauPlaceholder' id='viz1764075904211' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;US&#47;US-superstore_17320224289620&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='US-superstore_17320224289620&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;US&#47;US-superstore_17320224289620&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1764075904211');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*1.77)+'px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+					</div>
+					<div class="download download_small">
+						<div>
+							<a href="assets/dataviz/protocols/03" title="Download visualization protocol" >
+								Read the visualization protocol
+							</a>
+						</div>
+						<div>
+							<a href="./dat.zip" title="Download dataset">
+								↓ Download the dataset (1MB)
+							</a>
+						</div>
+					</div>
+				</section>
+				<section>
+					<h4>
+						Paragraph title
+					</h4>
+					<p>
+						Aenean commodo vehicula massa, id pellentesque sapien volutpat id. Nunc leo turpis, condimentum non nisl id, rutrum ultricies ex. In purus risus, accumsan in dictum at, mattis malesuada mi. Aliquam pulvinar sagittis auctor. In ut lorem mollis, interdum massa dictum, posuere libero. Aliquam at feugiat diam, in dapibus lacus. Maecenas porta efficitur elit quis ullamcorper. Quisque blandit turpis ut ante venenatis mattis. Proin tincidunt nunc vitae ante viverra, vitae vehicula tortor consectetur. Vivamus porttitor rhoncus ante ac congue. Pellentesque nec ipsum nisl. Integer sodales dignissim arcu, ac sagittis lectus malesuada a. Nunc imperdiet nisi non vulputate pulvinar. Donec interdum condimentum nunc eu ultrices.
+					</p>
+					<p>
+						Nam suscipit viverra libero, et accumsan ipsum dictum vitae. Quisque nec felis ac quam faucibus accumsan. Vestibulum pharetra, augue at interdum euismod, ligula nibh gravida sem, at pretium dolor lacus ut augue. Donec lobortis, enim consectetur finibus facilisis, justo felis malesuada nunc, at convallis justo est eget libero. Suspendisse potenti. Donec id lobortis lectus. Sed felis ante, convallis in orci eu, commodo elementum velit. Donec accumsan elit nisl, non ornare orci euismod ut. Morbi ipsum ligula, vehicula eu magna auctor, dapibus laoreet justo. Donec rhoncus mi sed interdum tincidunt. Mauris pellentesque efficitur nisl non hendrerit.
+					</p>
+					<div class="flourish-embed flourish-hierarchy" data-src="visualisation/26122541"><noscript><img src="https://public.flourish.studio/visualisation/26122541/thumbnail" width="100%" alt="hierarchy visualization" /></noscript></div>
+					<div class="download download_small">
+						<div>
+							<a href="assets/dataviz/protocols/04" title="Download visualization protocol" >
+								Read the visualization protocol
+							</a>
+						</div>
+						<div>
+							<a href="assets/dataviz/dataset+metadata.zip" title="Download dataset">
+								↓ Download the dataset (1MB)
+							</a>
+						</div>
+					</div>
+				</section>
+			</article>
+
+			<footer>
+				<section>
+					<div>
+						<strong>Population in big cities</strong><br/>
+						How is change in the time<br/><br/>
+						Bonacina Davide<br/>
+                        Galli Davide<br/>
+                        Fontana Edgard<br/>
+                        Toscano Benjamin<br/><br/>
+					</div>
+
+
+					<div>
+						<strong>SUPSI</strong><br/>
+						Bachelor in Data Science and Artificial Intelligence<br/>
+						Data visualization course<br/><br/>
+						Teacher: Giovanni Profeta<br/>
+						Academic year: 2026-2027
+					</div>
+				</section>
+			</footer>
+		</main>
+
+		<script>
+			document.addEventListener("DOMContentLoaded", () => {
+				const tablists = document.querySelectorAll('.segmented-control[role="tablist"]');
+
+				tablists.forEach((tablist) => {
+					const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+
+					function setActiveTab(selectedTab) {
+						tabs.forEach((tab) => {
+							const active = tab === selectedTab;
+							tab.setAttribute("aria-selected", active ? "true" : "false");
+							tab.setAttribute("tabindex", active ? "0" : "-1");
+
+							const panelId = tab.getAttribute("aria-controls");
+							const panel = document.getElementById(panelId);
+							if (panel) {
+								panel.hidden = !active;
+							}
+						});
+
+						window.dispatchEvent(new Event("resize"));
+					}
+
+					tablist.addEventListener("click", (e) => {
+						const tab = e.target.closest('[role="tab"]');
+						if (tab) {
+							setActiveTab(tab);
+						}
+					});
+
+					tablist.addEventListener("keydown", (e) => {
+						const currentIndex = tabs.indexOf(document.activeElement);
+						if (currentIndex === -1) return;
+
+						let nextIndex = null;
+						if (e.key === "ArrowRight") {
+							nextIndex = (currentIndex + 1) % tabs.length;
+						} else if (e.key === "ArrowLeft") {
+							nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+						}
+
+						if (nextIndex !== null) {
+							e.preventDefault();
+							tabs[nextIndex].focus();
+							setActiveTab(tabs[nextIndex]);
+						}
+					});
+				});
+			});
+		</script>
+	</body>
+</html>

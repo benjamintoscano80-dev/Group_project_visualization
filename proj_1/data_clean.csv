@@ -1,0 +1,3077 @@
+,Entity,Year,Population,Data_Type,Is_Missing,HighlightGroup
+0,Abidjan,1950,118449.73,Historical,False,Altre
+1,Abidjan,1955,192180.8,Historical,False,Altre
+2,Abidjan,1960,275050.0,Historical,False,Altre
+3,Abidjan,1965,417559.72,Historical,False,Altre
+4,Abidjan,1970,654105.8,Historical,False,Altre
+5,Abidjan,1975,1024745.4,Historical,False,Altre
+6,Abidjan,1980,1526280.8,Historical,False,Altre
+7,Abidjan,1985,1935737.5,Historical,False,Altre
+8,Abidjan,1990,2390247.0,Historical,False,Altre
+9,Abidjan,1995,2896490.2,Historical,False,Altre
+10,Abidjan,2000,3441805.8,Historical,False,Altre
+11,Abidjan,2005,3963591.0,Historical,False,Altre
+12,Abidjan,2010,4501574.0,Historical,False,Altre
+13,Abidjan,2015,5105464.5,Historical,False,Altre
+14,Abidjan,2020,6063950.5,Historical,False,Altre
+15,Abidjan,2025,6621711.0,Projected,False,Altre
+16,Abidjan,2030,7239280.0,Projected,False,Altre
+17,Abidjan,2035,7835112.0,Projected,False,Altre
+18,Abidjan,2040,8489866.0,Projected,False,Altre
+19,Abidjan,2045,9126281.0,Projected,False,Altre
+20,Abidjan,2050,9775147.0,Projected,False,Altre
+21,Abidjan,2055,10331517.0,Projected,False,Altre
+22,Abidjan,2060,10922087.0,Projected,False,Altre
+23,Abidjan,2065,11429753.0,Projected,False,Altre
+24,Abidjan,2070,11959907.0,Projected,False,Altre
+25,Abidjan,2075,12461794.0,Projected,False,Altre
+26,Abidjan,2080,12906766.0,Projected,False,Altre
+27,Abidjan,2085,13369161.0,Projected,False,Altre
+28,Abidjan,2090,13808990.0,Projected,False,Altre
+29,Abidjan,2095,14240210.0,Projected,False,Altre
+30,Abidjan,2100,14611676.0,Projected,False,Altre
+31,Accra,1950,256493.38,Historical,False,Altre
+32,Accra,1955,355778.38,Historical,False,Altre
+33,Accra,1960,493531.4,Historical,False,Altre
+34,Accra,1965,587532.0,Historical,False,Altre
+35,Accra,1970,721758.2,Historical,False,Altre
+36,Accra,1975,856210.44,Historical,False,Altre
+37,Accra,1980,1167570.8,Historical,False,Altre
+38,Accra,1985,1423901.2,Historical,False,Altre
+39,Accra,1990,1676167.9,Historical,False,Altre
+40,Accra,1995,2166066.2,Historical,False,Altre
+41,Accra,2000,2612070.5,Historical,False,Altre
+42,Accra,2005,3224177.5,Historical,False,Altre
+43,Accra,2010,3938129.5,Historical,False,Altre
+44,Accra,2015,4598412.5,Historical,False,Altre
+45,Accra,2020,5206925.0,Historical,False,Altre
+46,Accra,2025,5592780.0,Projected,False,Altre
+47,Accra,2030,5966460.0,Projected,False,Altre
+48,Accra,2035,6309498.0,Projected,False,Altre
+49,Accra,2040,6650884.0,Projected,False,Altre
+50,Accra,2045,6977550.0,Projected,False,Altre
+51,Accra,2050,7231113.0,Projected,False,Altre
+52,Accra,2055,7470302.0,Projected,False,Altre
+53,Accra,2060,7653664.0,Projected,False,Altre
+54,Accra,2065,7804579.0,Projected,False,Altre
+55,Accra,2070,7954330.0,Projected,False,Altre
+56,Accra,2075,8067640.0,Projected,False,Altre
+57,Accra,2080,8169098.0,Projected,False,Altre
+58,Accra,2085,8243085.0,Projected,False,Altre
+59,Accra,2090,8287918.0,Projected,False,Altre
+60,Accra,2095,8326868.0,Projected,False,Altre
+61,Accra,2100,8332722.0,Projected,False,Altre
+62,Addis Ababa,1950,355224.12,Historical,False,Altre
+63,Addis Ababa,1955,410040.25,Historical,False,Altre
+64,Addis Ababa,1960,473324.2,Historical,False,Altre
+65,Addis Ababa,1965,561696.06,Historical,False,Altre
+66,Addis Ababa,1970,687770.1,Historical,False,Altre
+67,Addis Ababa,1975,868901.25,Historical,False,Altre
+68,Addis Ababa,1980,1142534.9,Historical,False,Altre
+69,Addis Ababa,1985,1569300.1,Historical,False,Altre
+70,Addis Ababa,1990,1955515.1,Historical,False,Altre
+71,Addis Ababa,1995,2441842.8,Historical,False,Altre
+72,Addis Ababa,2000,2791724.0,Historical,False,Altre
+73,Addis Ababa,2005,3067937.5,Historical,False,Altre
+74,Addis Ababa,2010,3690715.0,Historical,False,Altre
+75,Addis Ababa,2015,4577126.5,Historical,False,Altre
+76,Addis Ababa,2020,5908518.5,Historical,False,Altre
+77,Addis Ababa,2025,6705705.0,Projected,False,Altre
+78,Addis Ababa,2030,7619412.0,Projected,False,Altre
+79,Addis Ababa,2035,8485330.0,Projected,False,Altre
+80,Addis Ababa,2040,9299055.0,Projected,False,Altre
+81,Addis Ababa,2045,10047829.0,Projected,False,Altre
+82,Addis Ababa,2050,10782580.0,Projected,False,Altre
+83,Addis Ababa,2055,11387651.0,Projected,False,Altre
+84,Addis Ababa,2060,11951996.0,Projected,False,Altre
+85,Addis Ababa,2065,12431132.0,Projected,False,Altre
+86,Addis Ababa,2070,12880209.0,Projected,False,Altre
+87,Addis Ababa,2075,13255870.0,Projected,False,Altre
+88,Addis Ababa,2080,13580271.0,Projected,False,Altre
+89,Addis Ababa,2085,13861112.0,Projected,False,Altre
+90,Addis Ababa,2090,14086176.0,Projected,False,Altre
+91,Addis Ababa,2095,14273981.0,Projected,False,Altre
+92,Addis Ababa,2100,14419583.0,Projected,False,Altre
+93,Ahmedabad,1950,1162869.5,Historical,False,Altre
+94,Ahmedabad,1955,1366809.0,Historical,False,Altre
+95,Ahmedabad,1960,1604183.6,Historical,False,Altre
+96,Ahmedabad,1965,1879873.8,Historical,False,Altre
+97,Ahmedabad,1970,2199615.8,Historical,False,Altre
+98,Ahmedabad,1975,2569409.8,Historical,False,Altre
+99,Ahmedabad,1980,3023119.8,Historical,False,Altre
+100,Ahmedabad,1985,3498238.8,Historical,False,Altre
+101,Ahmedabad,1990,4042627.5,Historical,False,Altre
+102,Ahmedabad,1995,4558297.5,Historical,False,Altre
+103,Ahmedabad,2000,5119105.0,Historical,False,Altre
+104,Ahmedabad,2005,5653155.0,Historical,False,Altre
+105,Ahmedabad,2010,6214560.5,Historical,False,Altre
+106,Ahmedabad,2015,6835750.0,Historical,False,Altre
+107,Ahmedabad,2020,7466781.0,Historical,False,Altre
+108,Ahmedabad,2025,7632408.0,Projected,False,Altre
+109,Ahmedabad,2030,7806200.0,Projected,False,Altre
+110,Ahmedabad,2035,7961639.0,Projected,False,Altre
+111,Ahmedabad,2040,8086088.0,Projected,False,Altre
+112,Ahmedabad,2045,8185077.0,Projected,False,Altre
+113,Ahmedabad,2050,8235675.0,Projected,False,Altre
+114,Ahmedabad,2055,8291424.0,Projected,False,Altre
+115,Ahmedabad,2060,8299613.0,Projected,False,Altre
+116,Ahmedabad,2065,8313160.0,Projected,False,Altre
+117,Ahmedabad,2070,8285416.0,Projected,False,Altre
+118,Ahmedabad,2075,8250522.0,Projected,False,Altre
+119,Ahmedabad,2080,8181214.0,Projected,False,Altre
+120,Ahmedabad,2085,8106686.0,Projected,False,Altre
+121,Ahmedabad,2090,8012911.0,Projected,False,Altre
+122,Ahmedabad,2095,7915101.0,Projected,False,Altre
+123,Ahmedabad,2100,7811292.0,Projected,False,Altre
+124,Alexandria,1950,1180774.4,Historical,False,Altre
+125,Alexandria,1955,1406409.0,Historical,False,Altre
+126,Alexandria,1960,1675132.8,Historical,False,Altre
+127,Alexandria,1965,1987762.0,Historical,False,Altre
+128,Alexandria,1970,2294232.5,Historical,False,Altre
+129,Alexandria,1975,2647675.0,Historical,False,Altre
+130,Alexandria,1980,3069954.5,Historical,False,Altre
+131,Alexandria,1985,3518629.8,Historical,False,Altre
+132,Alexandria,1990,3843104.2,Historical,False,Altre
+133,Alexandria,1995,4090540.0,Historical,False,Altre
+134,Alexandria,2000,4477718.5,Historical,False,Altre
+135,Alexandria,2005,4933016.5,Historical,False,Altre
+136,Alexandria,2010,5441285.5,Historical,False,Altre
+137,Alexandria,2015,5938458.0,Historical,False,Altre
+138,Alexandria,2020,6870513.5,Historical,False,Altre
+139,Alexandria,2025,7266957.0,Projected,False,Altre
+140,Alexandria,2030,7672766.0,Projected,False,Altre
+141,Alexandria,2035,8054319.0,Projected,False,Altre
+142,Alexandria,2040,8427555.0,Projected,False,Altre
+143,Alexandria,2045,8722595.0,Projected,False,Altre
+144,Alexandria,2050,9022625.0,Projected,False,Altre
+145,Alexandria,2055,9293614.0,Projected,False,Altre
+146,Alexandria,2060,9497511.0,Projected,False,Altre
+147,Alexandria,2065,9709225.0,Projected,False,Altre
+148,Alexandria,2070,9880769.0,Projected,False,Altre
+149,Alexandria,2075,10017885.0,Projected,False,Altre
+150,Alexandria,2080,10136235.0,Projected,False,Altre
+151,Alexandria,2085,10204183.0,Projected,False,Altre
+152,Alexandria,2090,10231750.0,Projected,False,Altre
+153,Alexandria,2095,10255922.0,Projected,False,Altre
+154,Alexandria,2100,10254186.0,Projected,False,Altre
+155,Amman,1950,123027.76,Historical,False,Altre
+156,Amman,1955,197733.66,Historical,False,Altre
+157,Amman,1960,308564.28,Historical,False,Altre
+158,Amman,1965,439414.3,Historical,False,Altre
+159,Amman,1970,620419.4,Historical,False,Altre
+160,Amman,1975,831541.44,Historical,False,Altre
+161,Amman,1980,1095834.5,Historical,False,Altre
+162,Amman,1985,1360939.5,Historical,False,Altre
+163,Amman,1990,1737803.2,Historical,False,Altre
+164,Amman,1995,2282431.8,Historical,False,Altre
+165,Amman,2000,2639505.5,Historical,False,Altre
+166,Amman,2005,3031596.0,Historical,False,Altre
+167,Amman,2010,3728209.5,Historical,False,Altre
+168,Amman,2015,4700894.5,Historical,False,Altre
+169,Amman,2020,6156049.0,Historical,False,Altre
+170,Amman,2025,6403666.0,Projected,False,Altre
+171,Amman,2030,6798702.0,Projected,False,Altre
+172,Amman,2035,7217752.0,Projected,False,Altre
+173,Amman,2040,7666024.0,Projected,False,Altre
+174,Amman,2045,8066187.0,Projected,False,Altre
+175,Amman,2050,8393062.0,Projected,False,Altre
+176,Amman,2055,8652150.0,Projected,False,Altre
+177,Amman,2060,8922584.0,Projected,False,Altre
+178,Amman,2065,9161845.0,Projected,False,Altre
+179,Amman,2070,9370004.0,Projected,False,Altre
+180,Amman,2075,9574813.0,Projected,False,Altre
+181,Amman,2080,9730041.0,Projected,False,Altre
+182,Amman,2085,9892607.0,Projected,False,Altre
+183,Amman,2090,10011098.0,Projected,False,Altre
+184,Amman,2095,10098578.0,Projected,False,Altre
+185,Amman,2100,10153024.0,Projected,False,Altre
+186,Baghdad,1950,555044.1,Historical,False,Altre
+187,Baghdad,1955,660686.4,Historical,False,Altre
+188,Baghdad,1960,864000.7,Historical,False,Altre
+189,Baghdad,1965,1276174.5,Historical,False,Altre
+190,Baghdad,1970,1611770.1,Historical,False,Altre
+191,Baghdad,1975,2035843.5,Historical,False,Altre
+192,Baghdad,1980,2507721.8,Historical,False,Altre
+193,Baghdad,1985,2876779.2,Historical,False,Altre
+194,Baghdad,1990,3306378.8,Historical,False,Altre
+195,Baghdad,1995,3749605.5,Historical,False,Altre
+196,Baghdad,2000,4272065.5,Historical,False,Altre
+197,Baghdad,2005,4446161.0,Historical,False,Altre
+198,Baghdad,2010,4778256.0,Historical,False,Altre
+199,Baghdad,2015,5405531.0,Historical,False,Altre
+200,Baghdad,2020,6133554.5,Historical,False,Altre
+201,Baghdad,2025,6390735.0,Projected,False,Altre
+202,Baghdad,2030,6666450.0,Projected,False,Altre
+203,Baghdad,2035,6867199.0,Projected,False,Altre
+204,Baghdad,2040,7079202.0,Projected,False,Altre
+205,Baghdad,2045,7312127.0,Projected,False,Altre
+206,Baghdad,2050,7464523.0,Projected,False,Altre
+207,Baghdad,2055,7578430.0,Projected,False,Altre
+208,Baghdad,2060,7663538.0,Projected,False,Altre
+209,Baghdad,2065,7757814.0,Projected,False,Altre
+210,Baghdad,2070,7803380.0,Projected,False,Altre
+211,Baghdad,2075,7851015.0,Projected,False,Altre
+212,Baghdad,2080,7861451.0,Projected,False,Altre
+213,Baghdad,2085,7884620.0,Projected,False,Altre
+214,Baghdad,2090,7876323.0,Projected,False,Altre
+215,Baghdad,2095,7881150.0,Projected,False,Altre
+216,Baghdad,2100,7852677.0,Projected,False,Altre
+217,Bandung,1950,1358081.9,Historical,False,Altre
+218,Bandung,1955,1719344.1,Historical,False,Altre
+219,Bandung,1960,2236682.2,Historical,False,Altre
+220,Bandung,1965,2647104.8,Historical,False,Altre
+221,Bandung,1970,3034313.5,Historical,False,Altre
+222,Bandung,1975,3475758.8,Historical,False,Altre
+223,Bandung,1980,3925884.2,Historical,False,Altre
+224,Bandung,1985,4513534.0,Historical,False,Altre
+225,Bandung,1990,5059786.5,Historical,False,Altre
+226,Bandung,1995,5723780.0,Historical,False,Altre
+227,Bandung,2000,6333410.5,Historical,False,Altre
+228,Bandung,2005,6989517.0,Historical,False,Altre
+229,Bandung,2010,7602471.0,Historical,False,Altre
+230,Bandung,2015,8155517.5,Historical,False,Altre
+231,Bandung,2020,8536016.0,Historical,False,Altre
+232,Bandung,2025,8909104.0,Projected,False,Altre
+233,Bandung,2030,9189416.0,Projected,False,Altre
+234,Bandung,2035,9423235.0,Projected,False,Altre
+235,Bandung,2040,9603729.0,Projected,False,Altre
+236,Bandung,2045,9718292.0,Projected,False,Altre
+237,Bandung,2050,9746912.0,Projected,False,Altre
+238,Bandung,2055,9730228.0,Projected,False,Altre
+239,Bandung,2060,9670025.0,Projected,False,Altre
+240,Bandung,2065,9583501.0,Projected,False,Altre
+241,Bandung,2070,9471496.0,Projected,False,Altre
+242,Bandung,2075,9344764.0,Projected,False,Altre
+243,Bandung,2080,9198447.0,Projected,False,Altre
+244,Bandung,2085,9046127.0,Projected,False,Altre
+245,Bandung,2090,8873169.0,Projected,False,Altre
+246,Bandung,2095,8695471.0,Projected,False,Altre
+247,Bandung,2100,8511540.0,Projected,False,Altre
+248,Bangkok,1950,1326981.9,Historical,False,Altre
+249,Bangkok,1955,1624868.9,Historical,False,Altre
+250,Bangkok,1960,1989594.1,Historical,False,Altre
+251,Bangkok,1965,2436048.5,Historical,False,Altre
+252,Bangkok,1970,2982387.8,Historical,False,Altre
+253,Bangkok,1975,3650771.8,Historical,False,Altre
+254,Bangkok,1980,4636381.0,Historical,False,Altre
+255,Bangkok,1985,5306933.0,Historical,False,Altre
+256,Bangkok,1990,6342885.5,Historical,False,Altre
+257,Bangkok,1995,7206638.0,Historical,False,Altre
+258,Bangkok,2000,8377066.0,Historical,False,Altre
+259,Bangkok,2005,10541547.0,Historical,False,Altre
+260,Bangkok,2010,12986747.0,Historical,False,Altre
+261,Bangkok,2015,14915059.0,Historical,False,Altre
+262,Bangkok,2020,17250108.0,Historical,False,Altre
+263,Bangkok,2025,18180280.0,Projected,False,Altre
+264,Bangkok,2030,18973006.0,Projected,False,Altre
+265,Bangkok,2035,19546306.0,Projected,False,Altre
+266,Bangkok,2040,20036862.0,Projected,False,Altre
+267,Bangkok,2045,20313660.0,Projected,False,Altre
+268,Bangkok,2050,20462208.0,Projected,False,Altre
+269,Bangkok,2055,20386156.0,Projected,False,Altre
+270,Bangkok,2060,20244044.0,Projected,False,Altre
+271,Bangkok,2065,19985168.0,Projected,False,Altre
+272,Bangkok,2070,19705662.0,Projected,False,Altre
+273,Bangkok,2075,19357926.0,Projected,False,Altre
+274,Bangkok,2080,19067012.0,Projected,False,Altre
+275,Bangkok,2085,18685944.0,Projected,False,Altre
+276,Bangkok,2090,18338784.0,Projected,False,Altre
+277,Bangkok,2095,17920142.0,Projected,False,Altre
+278,Bangkok,2100,17562506.0,Projected,False,Altre
+279,Beijing,1950,2268998.8,Historical,False,Altre
+280,Beijing,1955,2912297.8,Historical,False,Altre
+281,Beijing,1960,4101263.0,Historical,False,Altre
+282,Beijing,1965,4630476.0,Historical,False,Altre
+283,Beijing,1970,4730821.0,Historical,False,Altre
+284,Beijing,1975,5154971.5,Historical,False,Altre
+285,Beijing,1980,5564199.5,Historical,False,Altre
+286,Beijing,1985,6001087.5,Historical,False,Altre
+287,Beijing,1990,6615743.0,Historical,False,Altre
+288,Beijing,1995,7970313.5,Historical,False,Altre
+289,Beijing,2000,9635380.0,Historical,False,Altre
+290,Beijing,2005,11731870.0,Historical,False,Altre
+291,Beijing,2010,14332332.0,Historical,False,Altre
+292,Beijing,2015,15431938.0,Historical,False,Altre
+293,Beijing,2020,16484278.0,Historical,False,Altre
+294,Beijing,2025,17013302.0,Projected,False,Altre
+295,Beijing,2030,17583506.0,Projected,False,Altre
+296,Beijing,2035,17856122.0,Projected,False,Altre
+297,Beijing,2040,18069990.0,Projected,False,Altre
+298,Beijing,2045,18100278.0,Projected,False,Altre
+299,Beijing,2050,18004156.0,Projected,False,Altre
+300,Beijing,2055,17718066.0,Projected,False,Altre
+301,Beijing,2060,17253434.0,Projected,False,Altre
+302,Beijing,2065,16622290.0,Projected,False,Altre
+303,Beijing,2070,16061620.0,Projected,False,Altre
+304,Beijing,2075,15371541.0,Projected,False,Altre
+305,Beijing,2080,14729972.0,Projected,False,Altre
+306,Beijing,2085,13966656.0,Projected,False,Altre
+307,Beijing,2090,13253290.0,Projected,False,Altre
+308,Beijing,2095,12507980.0,Projected,False,Altre
+309,Beijing,2100,11835044.0,Projected,False,Altre
+310,Belo Horizonte,1950,356229.62,Historical,False,Altre
+311,Belo Horizonte,1955,463922.9,Historical,False,Altre
+312,Belo Horizonte,1960,623146.25,Historical,False,Altre
+313,Belo Horizonte,1965,810801.8,Historical,False,Altre
+314,Belo Horizonte,1970,1054445.0,Historical,False,Altre
+315,Belo Horizonte,1975,1292067.8,Historical,False,Altre
+316,Belo Horizonte,1980,1677980.5,Historical,False,Altre
+317,Belo Horizonte,1985,2115822.5,Historical,False,Altre
+318,Belo Horizonte,1990,2579725.8,Historical,False,Altre
+319,Belo Horizonte,1995,3004797.5,Historical,False,Altre
+320,Belo Horizonte,2000,3463545.5,Historical,False,Altre
+321,Belo Horizonte,2005,3651759.8,Historical,False,Altre
+322,Belo Horizonte,2010,3810434.2,Historical,False,Altre
+323,Belo Horizonte,2015,4008132.8,Historical,False,Altre
+324,Belo Horizonte,2020,4140380.8,Historical,False,Altre
+325,Belo Horizonte,2025,4162813.0,Projected,False,Altre
+326,Belo Horizonte,2030,4171243.0,Projected,False,Altre
+327,Belo Horizonte,2035,4174584.0,Projected,False,Altre
+328,Belo Horizonte,2040,4155613.0,Projected,False,Altre
+329,Belo Horizonte,2045,4131742.0,Projected,False,Altre
+330,Belo Horizonte,2050,4082856.0,Projected,False,Altre
+331,Belo Horizonte,2055,4029029.0,Projected,False,Altre
+332,Belo Horizonte,2060,3953435.0,Projected,False,Altre
+333,Belo Horizonte,2065,3881755.0,Projected,False,Altre
+334,Belo Horizonte,2070,3795893.0,Projected,False,Altre
+335,Belo Horizonte,2075,3702910.0,Projected,False,Altre
+336,Belo Horizonte,2080,3604228.0,Projected,False,Altre
+337,Belo Horizonte,2085,3496137.0,Projected,False,Altre
+338,Belo Horizonte,2090,3386955.0,Projected,False,Altre
+339,Belo Horizonte,2095,3274961.0,Projected,False,Altre
+340,Belo Horizonte,2100,3163457.0,Projected,False,Altre
+341,Bengaluru,1950,1007260.0,Historical,False,Altre
+342,Bengaluru,1955,1221598.6,Historical,False,Altre
+343,Bengaluru,1960,1479397.4,Historical,False,Altre
+344,Bengaluru,1965,1733642.0,Historical,False,Altre
+345,Bengaluru,1970,1965927.5,Historical,False,Altre
+346,Bengaluru,1975,2369540.5,Historical,False,Altre
+347,Bengaluru,1980,3095304.5,Historical,False,Altre
+348,Bengaluru,1985,3729483.0,Historical,False,Altre
+349,Bengaluru,1990,4441591.0,Historical,False,Altre
+350,Bengaluru,1995,5183009.0,Historical,False,Altre
+351,Bengaluru,2000,6051928.5,Historical,False,Altre
+352,Bengaluru,2005,7332774.5,Historical,False,Altre
+353,Bengaluru,2010,8904750.0,Historical,False,Altre
+354,Bengaluru,2015,10749239.0,Historical,False,Altre
+355,Bengaluru,2020,12905733.0,Historical,False,Altre
+356,Bengaluru,2025,13187098.0,Projected,False,Altre
+357,Bengaluru,2030,13556889.0,Projected,False,Altre
+358,Bengaluru,2035,13827442.0,Projected,False,Altre
+359,Bengaluru,2040,14039080.0,Projected,False,Altre
+360,Bengaluru,2045,14188814.0,Projected,False,Altre
+361,Bengaluru,2050,14258150.0,Projected,False,Altre
+362,Bengaluru,2055,14313135.0,Projected,False,Altre
+363,Bengaluru,2060,14300346.0,Projected,False,Altre
+364,Bengaluru,2065,14280455.0,Projected,False,Altre
+365,Bengaluru,2070,14182531.0,Projected,False,Altre
+366,Bengaluru,2075,14073699.0,Projected,False,Altre
+367,Bengaluru,2080,13898585.0,Projected,False,Altre
+368,Bengaluru,2085,13725341.0,Projected,False,Altre
+369,Bengaluru,2090,13515513.0,Projected,False,Altre
+370,Bengaluru,2095,13303992.0,Projected,False,Altre
+371,Bengaluru,2100,13084380.0,Projected,False,Altre
+372,Bogota,1950,869440.75,Historical,False,Altre
+373,Bogota,1955,1169345.0,Historical,False,Altre
+374,Bogota,1960,1572821.9,Historical,False,Altre
+375,Bogota,1965,2115649.0,Historical,False,Altre
+376,Bogota,1970,2758117.5,Historical,False,Altre
+377,Bogota,1975,3389750.2,Historical,False,Altre
+378,Bogota,1980,3844780.0,Historical,False,Altre
+379,Bogota,1985,4360229.0,Historical,False,Altre
+380,Bogota,1990,4922724.5,Historical,False,Altre
+381,Bogota,1995,5579035.5,Historical,False,Altre
+382,Bogota,2000,6340839.5,Historical,False,Altre
+383,Bogota,2005,7125040.5,Historical,False,Altre
+384,Bogota,2010,7987913.5,Historical,False,Altre
+385,Bogota,2015,8934193.0,Historical,False,Altre
+386,Bogota,2020,9935155.0,Historical,False,Altre
+387,Bogota,2025,10624315.0,Projected,False,Altre
+388,Bogota,2030,11195101.0,Projected,False,Altre
+389,Bogota,2035,11739840.0,Projected,False,Altre
+390,Bogota,2040,12075379.0,Projected,False,Altre
+391,Bogota,2045,12321512.0,Projected,False,Altre
+392,Bogota,2050,12478015.0,Projected,False,Altre
+393,Bogota,2055,12570307.0,Projected,False,Altre
+394,Bogota,2060,12607615.0,Projected,False,Altre
+395,Bogota,2065,12607157.0,Projected,False,Altre
+396,Bogota,2070,12543923.0,Projected,False,Altre
+397,Bogota,2075,12407113.0,Projected,False,Altre
+398,Bogota,2080,12211233.0,Projected,False,Altre
+399,Bogota,2085,11951341.0,Projected,False,Altre
+400,Bogota,2090,11668829.0,Projected,False,Altre
+401,Bogota,2095,11341890.0,Projected,False,Altre
+402,Bogota,2100,11032755.0,Projected,False,Altre
+403,Buenos Aires,1950,4588828.5,Historical,False,Altre
+404,Buenos Aires,1955,5296895.0,Historical,False,Altre
+405,Buenos Aires,1960,6114348.5,Historical,False,Altre
+406,Buenos Aires,1965,6840281.0,Historical,False,Altre
+407,Buenos Aires,1970,7652414.5,Historical,False,Altre
+408,Buenos Aires,1975,8560900.0,Historical,False,Altre
+409,Buenos Aires,1980,9276947.0,Historical,False,Altre
+410,Buenos Aires,1985,9814790.0,Historical,False,Altre
+411,Buenos Aires,1990,10434266.0,Historical,False,Altre
+412,Buenos Aires,1995,11066641.0,Historical,False,Altre
+413,Buenos Aires,2000,11711634.0,Historical,False,Altre
+414,Buenos Aires,2005,12474463.0,Historical,False,Altre
+415,Buenos Aires,2010,13343013.0,Historical,False,Altre
+416,Buenos Aires,2015,13767054.0,Historical,False,Altre
+417,Buenos Aires,2020,13941208.0,Historical,False,Altre
+418,Buenos Aires,2025,14017736.0,Projected,False,Altre
+419,Buenos Aires,2030,14121470.0,Projected,False,Altre
+420,Buenos Aires,2035,14218020.0,Projected,False,Altre
+421,Buenos Aires,2040,14268370.0,Projected,False,Altre
+422,Buenos Aires,2045,14288841.0,Projected,False,Altre
+423,Buenos Aires,2050,14235648.0,Projected,False,Altre
+424,Buenos Aires,2055,14103323.0,Projected,False,Altre
+425,Buenos Aires,2060,13888663.0,Projected,False,Altre
+426,Buenos Aires,2065,13633912.0,Projected,False,Altre
+427,Buenos Aires,2070,13334779.0,Projected,False,Altre
+428,Buenos Aires,2075,13019344.0,Projected,False,Altre
+429,Buenos Aires,2080,12661174.0,Projected,False,Altre
+430,Buenos Aires,2085,12252836.0,Projected,False,Altre
+431,Buenos Aires,2090,11813251.0,Projected,False,Altre
+432,Buenos Aires,2095,11342150.0,Projected,False,Altre
+433,Buenos Aires,2100,10886445.0,Projected,False,Altre
+434,Cairo,1950,3116796.0,Historical,False,Altre
+435,Cairo,1955,3712386.0,Historical,False,Altre
+436,Cairo,1960,4421714.5,Historical,False,Altre
+437,Cairo,1965,5586322.5,Historical,False,Altre
+438,Cairo,1970,6447614.0,Historical,False,Altre
+439,Cairo,1975,7440914.0,Historical,False,Altre
+440,Cairo,1980,8493679.0,Historical,False,Altre
+441,Cairo,1985,9799452.0,Historical,False,Altre
+442,Cairo,1990,11676131.0,Historical,False,Altre
+443,Cairo,1995,13927904.0,Historical,False,Altre
+444,Cairo,2000,15676619.0,Historical,False,Altre
+445,Cairo,2005,17519922.0,Historical,False,Altre
+446,Cairo,2010,19455096.0,Historical,False,Altre
+447,Cairo,2015,21550926.0,Historical,False,Altre
+448,Cairo,2020,24002054.0,Historical,False,Altre
+449,Cairo,2025,25566102.0,Projected,False,Altre
+450,Cairo,2030,27184974.0,Projected,False,Altre
+451,Cairo,2035,28697360.0,Projected,False,Altre
+452,Cairo,2040,30179852.0,Projected,False,Altre
+453,Cairo,2045,31364672.0,Projected,False,Altre
+454,Cairo,2050,32365956.0,Projected,False,Altre
+455,Cairo,2055,33210126.0,Projected,False,Altre
+456,Cairo,2060,33964928.0,Projected,False,Altre
+457,Cairo,2065,34653856.0,Projected,False,Altre
+458,Cairo,2070,35221380.0,Projected,False,Altre
+459,Cairo,2075,35727236.0,Projected,False,Altre
+460,Cairo,2080,36075836.0,Projected,False,Altre
+461,Cairo,2085,36384628.0,Projected,False,Altre
+462,Cairo,2090,36568076.0,Projected,False,Altre
+463,Cairo,2095,36732932.0,Projected,False,Altre
+464,Cairo,2100,36747416.0,Projected,False,Altre
+465,Cape Town,1950,402211.34,Historical,False,Altre
+466,Cape Town,1955,464223.06,Historical,False,Altre
+467,Cape Town,1960,535827.8,Historical,False,Altre
+468,Cape Town,1965,656093.56,Historical,False,Altre
+469,Cape Town,1970,803375.06,Historical,False,Altre
+470,Cape Town,1975,983712.94,Historical,False,Altre
+471,Cape Town,1980,1259732.6,Historical,False,Altre
+472,Cape Town,1985,1602869.1,Historical,False,Altre
+473,Cape Town,1990,1821959.4,Historical,False,Altre
+474,Cape Town,1995,2130457.8,Historical,False,Altre
+475,Cape Town,2000,2427021.5,Historical,False,Altre
+476,Cape Town,2005,2750198.5,Historical,False,Altre
+477,Cape Town,2010,3072960.0,Historical,False,Altre
+478,Cape Town,2015,3455321.8,Historical,False,Altre
+479,Cape Town,2020,4076991.8,Historical,False,Altre
+480,Cape Town,2025,4508921.0,Projected,False,Altre
+481,Cape Town,2030,4892959.0,Projected,False,Altre
+482,Cape Town,2035,5224374.0,Projected,False,Altre
+483,Cape Town,2040,5558274.0,Projected,False,Altre
+484,Cape Town,2045,5843782.0,Projected,False,Altre
+485,Cape Town,2050,6127476.0,Projected,False,Altre
+486,Cape Town,2055,6361796.0,Projected,False,Altre
+487,Cape Town,2060,6570820.0,Projected,False,Altre
+488,Cape Town,2065,6753374.0,Projected,False,Altre
+489,Cape Town,2070,6927625.0,Projected,False,Altre
+490,Cape Town,2075,7077410.0,Projected,False,Altre
+491,Cape Town,2080,7210125.0,Projected,False,Altre
+492,Cape Town,2085,7342339.0,Projected,False,Altre
+493,Cape Town,2090,7450510.0,Projected,False,Altre
+494,Cape Town,2095,7541569.0,Projected,False,Altre
+495,Cape Town,2100,7619074.0,Projected,False,Altre
+496,Casablanca,1950,614354.0,Historical,False,Altre
+497,Casablanca,1955,751992.94,Historical,False,Altre
+498,Casablanca,1960,920549.06,Historical,False,Altre
+499,Casablanca,1965,1126976.9,Historical,False,Altre
+500,Casablanca,1970,1423721.5,Historical,False,Altre
+501,Casablanca,1975,1743210.1,Historical,False,Altre
+502,Casablanca,1980,2072635.9,Historical,False,Altre
+503,Casablanca,1985,2377366.2,Historical,False,Altre
+504,Casablanca,1990,2668567.0,Historical,False,Altre
+505,Casablanca,1995,2959106.5,Historical,False,Altre
+506,Casablanca,2000,3171277.0,Historical,False,Altre
+507,Casablanca,2005,3448388.5,Historical,False,Altre
+508,Casablanca,2010,3761530.5,Historical,False,Altre
+509,Casablanca,2015,4049161.5,Historical,False,Altre
+510,Casablanca,2020,4277517.5,Historical,False,Altre
+511,Casablanca,2025,4457471.0,Projected,False,Altre
+512,Casablanca,2030,4606562.0,Projected,False,Altre
+513,Casablanca,2035,4746181.0,Projected,False,Altre
+514,Casablanca,2040,4847144.0,Projected,False,Altre
+515,Casablanca,2045,4929923.0,Projected,False,Altre
+516,Casablanca,2050,4988448.0,Projected,False,Altre
+517,Casablanca,2055,5033383.0,Projected,False,Altre
+518,Casablanca,2060,5042569.0,Projected,False,Altre
+519,Casablanca,2065,5038718.0,Projected,False,Altre
+520,Casablanca,2070,5014009.0,Projected,False,Altre
+521,Casablanca,2075,4974339.0,Projected,False,Altre
+522,Casablanca,2080,4927642.0,Projected,False,Altre
+523,Casablanca,2085,4874370.0,Projected,False,Altre
+524,Casablanca,2090,4808412.0,Projected,False,Altre
+525,Casablanca,2095,4733656.0,Projected,False,Altre
+526,Casablanca,2100,4648644.0,Projected,False,Altre
+527,Chaozhou,1950,357602.3,Historical,False,Altre
+528,Chaozhou,1955,380313.22,Historical,False,Altre
+529,Chaozhou,1960,403954.7,Historical,False,Altre
+530,Chaozhou,1965,442008.5,Historical,False,Altre
+531,Chaozhou,1970,496102.78,Historical,False,Altre
+532,Chaozhou,1975,540581.8,Historical,False,Altre
+533,Chaozhou,1980,714748.8,Historical,False,Altre
+534,Chaozhou,1985,1298420.6,Historical,False,Altre
+535,Chaozhou,1990,1925133.0,Historical,False,Altre
+536,Chaozhou,1995,2805479.2,Historical,False,Altre
+537,Chaozhou,2000,4212863.5,Historical,False,Altre
+538,Chaozhou,2005,4727286.5,Historical,False,Altre
+539,Chaozhou,2010,5027256.5,Historical,False,Altre
+540,Chaozhou,2015,5555152.0,Historical,False,Altre
+541,Chaozhou,2020,6167907.5,Historical,False,Altre
+542,Chaozhou,2025,6407770.0,Projected,False,Altre
+543,Chaozhou,2030,6599945.0,Projected,False,Altre
+544,Chaozhou,2035,6740683.0,Projected,False,Altre
+545,Chaozhou,2040,6830041.0,Projected,False,Altre
+546,Chaozhou,2045,6851266.0,Projected,False,Altre
+547,Chaozhou,2050,6836503.0,Projected,False,Altre
+548,Chaozhou,2055,6723707.0,Projected,False,Altre
+549,Chaozhou,2060,6555590.0,Projected,False,Altre
+550,Chaozhou,2065,6309082.0,Projected,False,Altre
+551,Chaozhou,2070,6108601.0,Projected,False,Altre
+552,Chaozhou,2075,5826103.0,Projected,False,Altre
+553,Chaozhou,2080,5563321.0,Projected,False,Altre
+554,Chaozhou,2085,5174346.0,Projected,False,Altre
+555,Chaozhou,2090,4809230.0,Projected,False,Altre
+556,Chaozhou,2095,4491202.0,Projected,False,Altre
+557,Chaozhou,2100,4130181.0,Projected,False,Altre
+558,Chattogram,1950,480233.66,Historical,False,Altre
+559,Chattogram,1955,537006.75,Historical,False,Altre
+560,Chattogram,1960,600366.1,Historical,False,Altre
+561,Chattogram,1965,806825.4,Historical,False,Altre
+562,Chattogram,1970,1083885.6,Historical,False,Altre
+563,Chattogram,1975,1415858.1,Historical,False,Altre
+564,Chattogram,1980,1808706.1,Historical,False,Altre
+565,Chattogram,1985,2109955.5,Historical,False,Altre
+566,Chattogram,1990,2450755.8,Historical,False,Altre
+567,Chattogram,1995,3029985.8,Historical,False,Altre
+568,Chattogram,2000,3779341.0,Historical,False,Altre
+569,Chattogram,2005,4029066.8,Historical,False,Altre
+570,Chattogram,2010,4312217.5,Historical,False,Altre
+571,Chattogram,2015,4589239.0,Historical,False,Altre
+572,Chattogram,2020,4734027.5,Historical,False,Altre
+573,Chattogram,2025,4983552.0,Projected,False,Altre
+574,Chattogram,2030,5286699.0,Projected,False,Altre
+575,Chattogram,2035,5500842.0,Projected,False,Altre
+576,Chattogram,2040,5676239.0,Projected,False,Altre
+577,Chattogram,2045,5822315.0,Projected,False,Altre
+578,Chattogram,2050,5938088.0,Projected,False,Altre
+579,Chattogram,2055,6092943.0,Projected,False,Altre
+580,Chattogram,2060,6192503.0,Projected,False,Altre
+581,Chattogram,2065,6224010.0,Projected,False,Altre
+582,Chattogram,2070,6224468.0,Projected,False,Altre
+583,Chattogram,2075,6198674.0,Projected,False,Altre
+584,Chattogram,2080,6133031.0,Projected,False,Altre
+585,Chattogram,2085,6059017.0,Projected,False,Altre
+586,Chattogram,2090,5959547.0,Projected,False,Altre
+587,Chattogram,2095,5815422.0,Projected,False,Altre
+588,Chattogram,2100,5621504.0,Projected,False,Altre
+589,Chengdu,1950,1163423.2,Historical,False,Altre
+590,Chengdu,1955,1640474.4,Historical,False,Altre
+591,Chengdu,1960,2238933.8,Historical,False,Altre
+592,Chengdu,1965,2374264.5,Historical,False,Altre
+593,Chengdu,1970,2664834.0,Historical,False,Altre
+594,Chengdu,1975,2814166.8,Historical,False,Altre
+595,Chengdu,1980,3199532.8,Historical,False,Altre
+596,Chengdu,1985,3848190.8,Historical,False,Altre
+597,Chengdu,1990,4034973.0,Historical,False,Altre
+598,Chengdu,1995,4898610.0,Historical,False,Altre
+599,Chengdu,2000,5486750.5,Historical,False,Altre
+600,Chengdu,2005,6348880.5,Historical,False,Altre
+601,Chengdu,2010,7127043.5,Historical,False,Altre
+602,Chengdu,2015,6744171.5,Historical,False,Altre
+603,Chengdu,2020,6269015.0,Historical,False,Altre
+604,Chengdu,2025,6139873.0,Projected,False,Altre
+605,Chengdu,2030,5978833.0,Projected,False,Altre
+606,Chengdu,2035,5819793.0,Projected,False,Altre
+607,Chengdu,2040,5628796.0,Projected,False,Altre
+608,Chengdu,2045,5420004.0,Projected,False,Altre
+609,Chengdu,2050,5216765.0,Projected,False,Altre
+610,Chengdu,2055,5016019.0,Projected,False,Altre
+611,Chengdu,2060,4765279.0,Projected,False,Altre
+612,Chengdu,2065,4500051.0,Projected,False,Altre
+613,Chengdu,2070,4268782.0,Projected,False,Altre
+614,Chengdu,2075,3999610.0,Projected,False,Altre
+615,Chengdu,2080,3789153.0,Projected,False,Altre
+616,Chengdu,2085,3535824.0,Projected,False,Altre
+617,Chengdu,2090,3339153.0,Projected,False,Altre
+618,Chengdu,2095,3088090.0,Projected,False,Altre
+619,Chengdu,2100,2855192.0,Projected,False,Altre
+620,Chennai,1950,2094037.2,Historical,False,Altre
+621,Chennai,1955,2385345.0,Historical,False,Altre
+622,Chennai,1960,2713234.8,Historical,False,Altre
+623,Chennai,1965,3280741.8,Historical,False,Altre
+624,Chennai,1970,3960958.0,Historical,False,Altre
+625,Chennai,1975,4484115.0,Historical,False,Altre
+626,Chennai,1980,5183417.0,Historical,False,Altre
+627,Chennai,1985,5721576.0,Historical,False,Altre
+628,Chennai,1990,6322625.5,Historical,False,Altre
+629,Chennai,1995,6911173.5,Historical,False,Altre
+630,Chennai,2000,7612508.0,Historical,False,Altre
+631,Chennai,2005,8507759.0,Historical,False,Altre
+632,Chennai,2010,9290701.0,Historical,False,Altre
+633,Chennai,2015,10092351.0,Historical,False,Altre
+634,Chennai,2020,10919927.0,Historical,False,Altre
+635,Chennai,2025,11153205.0,Projected,False,Altre
+636,Chennai,2030,11350843.0,Projected,False,Altre
+637,Chennai,2035,11554088.0,Projected,False,Altre
+638,Chennai,2040,11643881.0,Projected,False,Altre
+639,Chennai,2045,11743611.0,Projected,False,Altre
+640,Chennai,2050,11756606.0,Projected,False,Altre
+641,Chennai,2055,11763550.0,Projected,False,Altre
+642,Chennai,2060,11714149.0,Projected,False,Altre
+643,Chennai,2065,11661443.0,Projected,False,Altre
+644,Chennai,2070,11555521.0,Projected,False,Altre
+645,Chennai,2075,11441585.0,Projected,False,Altre
+646,Chennai,2080,11262534.0,Projected,False,Altre
+647,Chennai,2085,11102288.0,Projected,False,Altre
+648,Chennai,2090,10910395.0,Projected,False,Altre
+649,Chennai,2095,10718820.0,Projected,False,Altre
+650,Chennai,2100,10527410.0,Projected,False,Altre
+651,Chongqing,1950,979206.44,Historical,False,Altre
+652,Chongqing,1955,1144051.5,Historical,False,Altre
+653,Chongqing,1960,1334956.2,Historical,False,Altre
+654,Chongqing,1965,1329642.1,Historical,False,Altre
+655,Chongqing,1970,1401702.0,Historical,False,Altre
+656,Chongqing,1975,1527374.1,Historical,False,Altre
+657,Chongqing,1980,1851709.5,Historical,False,Altre
+658,Chongqing,1985,2204954.2,Historical,False,Altre
+659,Chongqing,1990,2572964.0,Historical,False,Altre
+660,Chongqing,1995,3690826.0,Historical,False,Altre
+661,Chongqing,2000,5282353.5,Historical,False,Altre
+662,Chongqing,2005,5214459.5,Historical,False,Altre
+663,Chongqing,2010,4918034.0,Historical,False,Altre
+664,Chongqing,2015,5907495.5,Historical,False,Altre
+665,Chongqing,2020,7205525.5,Historical,False,Altre
+666,Chongqing,2025,7071073.0,Projected,False,Altre
+667,Chongqing,2030,6861728.0,Projected,False,Altre
+668,Chongqing,2035,6681114.0,Projected,False,Altre
+669,Chongqing,2040,6490497.0,Projected,False,Altre
+670,Chongqing,2045,6307756.0,Projected,False,Altre
+671,Chongqing,2050,6080495.0,Projected,False,Altre
+672,Chongqing,2055,5846857.0,Projected,False,Altre
+673,Chongqing,2060,5525599.0,Projected,False,Altre
+674,Chongqing,2065,5256430.0,Projected,False,Altre
+675,Chongqing,2070,5001351.0,Projected,False,Altre
+676,Chongqing,2075,4750481.0,Projected,False,Altre
+677,Chongqing,2080,4495088.0,Projected,False,Altre
+678,Chongqing,2085,4251130.0,Projected,False,Altre
+679,Chongqing,2090,4017230.0,Projected,False,Altre
+680,Chongqing,2095,3778441.0,Projected,False,Altre
+681,Chongqing,2100,3567010.0,Projected,False,Altre
+682,Colombo,1950,1173551.8,Historical,False,Altre
+683,Colombo,1955,1354044.1,Historical,False,Altre
+684,Colombo,1960,1514206.4,Historical,False,Altre
+685,Colombo,1965,1693448.8,Historical,False,Altre
+686,Colombo,1970,1894051.8,Historical,False,Altre
+687,Colombo,1975,2053180.4,Historical,False,Altre
+688,Colombo,1980,2379652.8,Historical,False,Altre
+689,Colombo,1985,2534188.2,Historical,False,Altre
+690,Colombo,1990,2858800.2,Historical,False,Altre
+691,Colombo,1995,3289989.5,Historical,False,Altre
+692,Colombo,2000,3818463.5,Historical,False,Altre
+693,Colombo,2005,4080390.5,Historical,False,Altre
+694,Colombo,2010,4283029.0,Historical,False,Altre
+695,Colombo,2015,4613534.5,Historical,False,Altre
+696,Colombo,2020,4963986.0,Historical,False,Altre
+697,Colombo,2025,5223838.0,Projected,False,Altre
+698,Colombo,2030,5424962.0,Projected,False,Altre
+699,Colombo,2035,5624050.0,Projected,False,Altre
+700,Colombo,2040,5727068.0,Projected,False,Altre
+701,Colombo,2045,5785609.0,Projected,False,Altre
+702,Colombo,2050,5816080.0,Projected,False,Altre
+703,Colombo,2055,5832097.0,Projected,False,Altre
+704,Colombo,2060,5814108.0,Projected,False,Altre
+705,Colombo,2065,5786895.0,Projected,False,Altre
+706,Colombo,2070,5735745.0,Projected,False,Altre
+707,Colombo,2075,5681173.0,Projected,False,Altre
+708,Colombo,2080,5611717.0,Projected,False,Altre
+709,Colombo,2085,5526960.0,Projected,False,Altre
+710,Colombo,2090,5431643.0,Projected,False,Altre
+711,Colombo,2095,5339828.0,Projected,False,Altre
+712,Colombo,2100,5220100.0,Projected,False,Altre
+713,Dar es Salaam,1950,58362.895,Historical,False,Altre
+714,Dar es Salaam,1955,78472.37,Historical,False,Altre
+715,Dar es Salaam,1960,102264.45,Historical,False,Altre
+716,Dar es Salaam,1965,137525.86,Historical,False,Altre
+717,Dar es Salaam,1970,196928.05,Historical,False,Altre
+718,Dar es Salaam,1975,299150.6,Historical,False,Altre
+719,Dar es Salaam,1980,538287.8,Historical,False,Altre
+720,Dar es Salaam,1985,761953.3,Historical,False,Altre
+721,Dar es Salaam,1990,1207959.1,Historical,False,Altre
+722,Dar es Salaam,1995,1587044.9,Historical,False,Altre
+723,Dar es Salaam,2000,2071645.4,Historical,False,Altre
+724,Dar es Salaam,2005,2741760.8,Historical,False,Altre
+725,Dar es Salaam,2010,3776518.2,Historical,False,Altre
+726,Dar es Salaam,2015,5209937.0,Historical,False,Altre
+727,Dar es Salaam,2020,6851004.5,Historical,False,Altre
+728,Dar es Salaam,2025,7795114.0,Projected,False,Altre
+729,Dar es Salaam,2030,8865491.0,Projected,False,Altre
+730,Dar es Salaam,2035,9884796.0,Projected,False,Altre
+731,Dar es Salaam,2040,10976782.0,Projected,False,Altre
+732,Dar es Salaam,2045,12038444.0,Projected,False,Altre
+733,Dar es Salaam,2050,13159908.0,Projected,False,Altre
+734,Dar es Salaam,2055,14111836.0,Projected,False,Altre
+735,Dar es Salaam,2060,15119919.0,Projected,False,Altre
+736,Dar es Salaam,2065,15918082.0,Projected,False,Altre
+737,Dar es Salaam,2070,16771815.0,Projected,False,Altre
+738,Dar es Salaam,2075,17481106.0,Projected,False,Altre
+739,Dar es Salaam,2080,18165560.0,Projected,False,Altre
+740,Dar es Salaam,2085,18708690.0,Projected,False,Altre
+741,Dar es Salaam,2090,19209500.0,Projected,False,Altre
+742,Dar es Salaam,2095,19664978.0,Projected,False,Altre
+743,Dar es Salaam,2100,20051180.0,Projected,False,Altre
+744,Dhaka,1950,1210344.6,Historical,False,Dhaka
+745,Dhaka,1955,1440974.6,Historical,False,Dhaka
+746,Dhaka,1960,1715192.8,Historical,False,Dhaka
+747,Dhaka,1965,2454123.5,Historical,False,Dhaka
+748,Dhaka,1970,3621850.8,Historical,False,Dhaka
+749,Dhaka,1975,5037174.0,Historical,False,Dhaka
+750,Dhaka,1980,6430888.0,Historical,False,Dhaka
+751,Dhaka,1985,8361623.5,Historical,False,Dhaka
+752,Dhaka,1990,10965513.0,Historical,False,Dhaka
+753,Dhaka,1995,13683256.0,Historical,False,Dhaka
+754,Dhaka,2000,17434596.0,Historical,False,Dhaka
+755,Dhaka,2005,20992712.0,Historical,False,Dhaka
+756,Dhaka,2010,24560380.0,Historical,False,Dhaka
+757,Dhaka,2015,28339424.0,Historical,False,Dhaka
+758,Dhaka,2020,32635930.0,Historical,False,Dhaka
+759,Dhaka,2025,36585480.0,Projected,False,Dhaka
+760,Dhaka,2030,40803864.0,Projected,False,Dhaka
+761,Dhaka,2035,44409884.0,Projected,False,Dhaka
+762,Dhaka,2040,47360848.0,Projected,False,Dhaka
+763,Dhaka,2045,49829848.0,Projected,False,Dhaka
+764,Dhaka,2050,52122844.0,Projected,False,Dhaka
+765,Dhaka,2055,54014880.0,Projected,False,Dhaka
+766,Dhaka,2060,55585496.0,Projected,False,Dhaka
+767,Dhaka,2065,56715860.0,Projected,False,Dhaka
+768,Dhaka,2070,57509592.0,Projected,False,Dhaka
+769,Dhaka,2075,57874536.0,Projected,False,Dhaka
+770,Dhaka,2080,57935540.0,Projected,False,Dhaka
+771,Dhaka,2085,57644888.0,Projected,False,Dhaka
+772,Dhaka,2090,57098636.0,Projected,False,Dhaka
+773,Dhaka,2095,56141084.0,Projected,False,Dhaka
+774,Dhaka,2100,55011308.0,Projected,False,Dhaka
+775,Dubai,1980,163035.17,Historical,False,Altre
+776,Dubai,1985,359717.4,Historical,False,Altre
+777,Dubai,1990,566758.56,Historical,False,Altre
+778,Dubai,1995,763995.44,Historical,False,Altre
+779,Dubai,2000,1297363.0,Historical,False,Altre
+780,Dubai,2005,2194165.2,Historical,False,Altre
+781,Dubai,2010,2318198.2,Historical,False,Altre
+782,Dubai,2015,3714581.2,Historical,False,Altre
+783,Dubai,2020,4423206.0,Historical,False,Altre
+784,Dubai,2025,5283788.0,Projected,False,Altre
+785,Dubai,2030,5648030.0,Projected,False,Altre
+786,Dubai,2035,5924093.0,Projected,False,Altre
+787,Dubai,2040,6216896.0,Projected,False,Altre
+788,Dubai,2045,6507968.0,Projected,False,Altre
+789,Dubai,2050,6851739.0,Projected,False,Altre
+790,Dubai,2055,7234928.0,Projected,False,Altre
+791,Dubai,2060,7583882.0,Projected,False,Altre
+792,Dubai,2065,7954230.0,Projected,False,Altre
+793,Dubai,2070,8331171.0,Projected,False,Altre
+794,Dubai,2075,8724229.0,Projected,False,Altre
+795,Dubai,2080,9104480.0,Projected,False,Altre
+796,Dubai,2085,9471970.0,Projected,False,Altre
+797,Dubai,2090,9845802.0,Projected,False,Altre
+798,Dubai,2095,10200329.0,Projected,False,Altre
+799,Dubai,2100,10615135.0,Projected,False,Altre
+800,Faisalabad,1950,265388.66,Historical,False,Altre
+801,Faisalabad,1955,369619.88,Historical,False,Altre
+802,Faisalabad,1960,529129.75,Historical,False,Altre
+803,Faisalabad,1965,689352.56,Historical,False,Altre
+804,Faisalabad,1970,897822.0,Historical,False,Altre
+805,Faisalabad,1975,1097884.8,Historical,False,Altre
+806,Faisalabad,1980,1367209.5,Historical,False,Altre
+807,Faisalabad,1985,1614468.1,Historical,False,Altre
+808,Faisalabad,1990,1922797.5,Historical,False,Altre
+809,Faisalabad,1995,2347187.5,Historical,False,Altre
+810,Faisalabad,2000,2816754.5,Historical,False,Altre
+811,Faisalabad,2005,3259147.2,Historical,False,Altre
+812,Faisalabad,2010,3785827.8,Historical,False,Altre
+813,Faisalabad,2015,4300232.5,Historical,False,Altre
+814,Faisalabad,2020,5206085.5,Historical,False,Altre
+815,Faisalabad,2025,5566382.0,Projected,False,Altre
+816,Faisalabad,2030,5937806.0,Projected,False,Altre
+817,Faisalabad,2035,6340294.0,Projected,False,Altre
+818,Faisalabad,2040,6718171.0,Projected,False,Altre
+819,Faisalabad,2045,7033839.0,Projected,False,Altre
+820,Faisalabad,2050,7311253.0,Projected,False,Altre
+821,Faisalabad,2055,7538313.0,Projected,False,Altre
+822,Faisalabad,2060,7807766.0,Projected,False,Altre
+823,Faisalabad,2065,8009680.0,Projected,False,Altre
+824,Faisalabad,2070,8201442.0,Projected,False,Altre
+825,Faisalabad,2075,8425117.0,Projected,False,Altre
+826,Faisalabad,2080,8538621.0,Projected,False,Altre
+827,Faisalabad,2085,8660636.0,Projected,False,Altre
+828,Faisalabad,2090,8769265.0,Projected,False,Altre
+829,Faisalabad,2095,8914800.0,Projected,False,Altre
+830,Faisalabad,2100,8973334.0,Projected,False,Altre
+831,Guangzhou,1950,990088.4,Historical,False,Altre
+832,Guangzhou,1955,1086488.5,Historical,False,Altre
+833,Guangzhou,1960,1190766.0,Historical,False,Altre
+834,Guangzhou,1965,1344418.4,Historical,False,Altre
+835,Guangzhou,1970,1508952.2,Historical,False,Altre
+836,Guangzhou,1975,1644240.1,Historical,False,Altre
+837,Guangzhou,1980,2086189.8,Historical,False,Altre
+838,Guangzhou,1985,2746862.8,Historical,False,Altre
+839,Guangzhou,1990,4135425.2,Historical,False,Altre
+840,Guangzhou,1995,9101542.0,Historical,False,Altre
+841,Guangzhou,2000,18970258.0,Historical,False,Altre
+842,Guangzhou,2005,22306406.0,Historical,False,Altre
+843,Guangzhou,2010,24200998.0,Historical,False,Altre
+844,Guangzhou,2015,25320818.0,Historical,False,Altre
+845,Guangzhou,2020,26508282.0,Historical,False,Altre
+846,Guangzhou,2025,27563372.0,Projected,False,Altre
+847,Guangzhou,2030,28442486.0,Projected,False,Altre
+848,Guangzhou,2035,28911696.0,Projected,False,Altre
+849,Guangzhou,2040,29263740.0,Projected,False,Altre
+850,Guangzhou,2045,29344402.0,Projected,False,Altre
+851,Guangzhou,2050,29243076.0,Projected,False,Altre
+852,Guangzhou,2055,28675690.0,Projected,False,Altre
+853,Guangzhou,2060,27867822.0,Projected,False,Altre
+854,Guangzhou,2065,26947672.0,Projected,False,Altre
+855,Guangzhou,2070,25941852.0,Projected,False,Altre
+856,Guangzhou,2075,24783104.0,Projected,False,Altre
+857,Guangzhou,2080,23624244.0,Projected,False,Altre
+858,Guangzhou,2085,22266814.0,Projected,False,Altre
+859,Guangzhou,2090,20821804.0,Projected,False,Altre
+860,Guangzhou,2095,19379176.0,Projected,False,Altre
+861,Guangzhou,2100,18093676.0,Projected,False,Altre
+862,Hajipur,1950,382696.4,Historical,False,Altre
+863,Hajipur,1955,449812.25,Historical,False,Altre
+864,Hajipur,1960,527931.4,Historical,False,Altre
+865,Hajipur,1965,581074.7,Historical,False,Altre
+866,Hajipur,1970,638601.5,Historical,False,Altre
+867,Hajipur,1975,745961.7,Historical,False,Altre
+868,Hajipur,1980,942414.0,Historical,False,Altre
+869,Hajipur,1985,1163860.8,Historical,False,Altre
+870,Hajipur,1990,1751554.2,Historical,False,Altre
+871,Hajipur,1995,2396126.2,Historical,False,Altre
+872,Hajipur,2000,3363805.0,Historical,False,Altre
+873,Hajipur,2005,4618123.0,Historical,False,Altre
+874,Hajipur,2010,6367922.5,Historical,False,Altre
+875,Hajipur,2015,7761197.5,Historical,False,Altre
+876,Hajipur,2020,9070088.0,Historical,False,Altre
+877,Hajipur,2025,9941510.0,Projected,False,Altre
+878,Hajipur,2030,11060041.0,Projected,False,Altre
+879,Hajipur,2035,11925723.0,Projected,False,Altre
+880,Hajipur,2040,12621592.0,Projected,False,Altre
+881,Hajipur,2045,13217264.0,Projected,False,Altre
+882,Hajipur,2050,13694623.0,Projected,False,Altre
+883,Hajipur,2055,14136929.0,Projected,False,Altre
+884,Hajipur,2060,14465559.0,Projected,False,Altre
+885,Hajipur,2065,14679760.0,Projected,False,Altre
+886,Hajipur,2070,14881455.0,Projected,False,Altre
+887,Hajipur,2075,14884385.0,Projected,False,Altre
+888,Hajipur,2080,14825231.0,Projected,False,Altre
+889,Hajipur,2085,14673497.0,Projected,False,Altre
+890,Hajipur,2090,14407527.0,Projected,False,Altre
+891,Hajipur,2095,14184079.0,Projected,False,Altre
+892,Hajipur,2100,13935145.0,Projected,False,Altre
+893,Hangzhou,1950,629830.8,Historical,False,Altre
+894,Hangzhou,1955,759285.8,Historical,False,Altre
+895,Hangzhou,1960,914190.7,Historical,False,Altre
+896,Hangzhou,1965,969448.4,Historical,False,Altre
+897,Hangzhou,1970,1054522.1,Historical,False,Altre
+898,Hangzhou,1975,1113615.8,Historical,False,Altre
+899,Hangzhou,1980,1199594.2,Historical,False,Altre
+900,Hangzhou,1985,1586241.9,Historical,False,Altre
+901,Hangzhou,1990,2227238.0,Historical,False,Altre
+902,Hangzhou,1995,3369526.2,Historical,False,Altre
+903,Hangzhou,2000,4964897.0,Historical,False,Altre
+904,Hangzhou,2005,5788862.0,Historical,False,Altre
+905,Hangzhou,2010,6706744.0,Historical,False,Altre
+906,Hangzhou,2015,6862415.5,Historical,False,Altre
+907,Hangzhou,2020,6863540.0,Historical,False,Altre
+908,Hangzhou,2025,7500208.0,Projected,False,Altre
+909,Hangzhou,2030,8137733.0,Projected,False,Altre
+910,Hangzhou,2035,8612453.0,Projected,False,Altre
+911,Hangzhou,2040,9061837.0,Projected,False,Altre
+912,Hangzhou,2045,9339732.0,Projected,False,Altre
+913,Hangzhou,2050,9624602.0,Projected,False,Altre
+914,Hangzhou,2055,9595182.0,Projected,False,Altre
+915,Hangzhou,2060,9480389.0,Projected,False,Altre
+916,Hangzhou,2065,9186732.0,Projected,False,Altre
+917,Hangzhou,2070,8899655.0,Projected,False,Altre
+918,Hangzhou,2075,8563164.0,Projected,False,Altre
+919,Hangzhou,2080,8190810.0,Projected,False,Altre
+920,Hangzhou,2085,7720913.0,Projected,False,Altre
+921,Hangzhou,2090,7252650.0,Projected,False,Altre
+922,Hangzhou,2095,6644686.0,Projected,False,Altre
+923,Hangzhou,2100,6169189.0,Projected,False,Altre
+924,Hanoi,1950,571683.94,Historical,False,Altre
+925,Hanoi,1955,702583.44,Historical,False,Altre
+926,Hanoi,1960,887602.3,Historical,False,Altre
+927,Hanoi,1965,1086635.9,Historical,False,Altre
+928,Hanoi,1970,1253947.4,Historical,False,Altre
+929,Hanoi,1975,1492850.6,Historical,False,Altre
+930,Hanoi,1980,1750757.5,Historical,False,Altre
+931,Hanoi,1985,1975406.4,Historical,False,Altre
+932,Hanoi,1990,2174781.5,Historical,False,Altre
+933,Hanoi,1995,2605821.0,Historical,False,Altre
+934,Hanoi,2000,3024031.5,Historical,False,Altre
+935,Hanoi,2005,3544809.2,Historical,False,Altre
+936,Hanoi,2010,4281057.5,Historical,False,Altre
+937,Hanoi,2015,4770328.5,Historical,False,Altre
+938,Hanoi,2020,5057731.0,Historical,False,Altre
+939,Hanoi,2025,5068414.0,Projected,False,Altre
+940,Hanoi,2030,5048036.0,Projected,False,Altre
+941,Hanoi,2035,5023777.0,Projected,False,Altre
+942,Hanoi,2040,4927584.0,Projected,False,Altre
+943,Hanoi,2045,4880272.0,Projected,False,Altre
+944,Hanoi,2050,4789526.0,Projected,False,Altre
+945,Hanoi,2055,4695668.0,Projected,False,Altre
+946,Hanoi,2060,4526317.0,Projected,False,Altre
+947,Hanoi,2065,4405241.0,Projected,False,Altre
+948,Hanoi,2070,4283149.0,Projected,False,Altre
+949,Hanoi,2075,4174330.0,Projected,False,Altre
+950,Hanoi,2080,4030538.0,Projected,False,Altre
+951,Hanoi,2085,3920493.0,Projected,False,Altre
+952,Hanoi,2090,3736342.0,Projected,False,Altre
+953,Hanoi,2095,3628748.0,Projected,False,Altre
+954,Hanoi,2100,3495983.0,Projected,False,Altre
+955,Harbin,1950,832018.5,Historical,False,Altre
+956,Harbin,1955,1136984.8,Historical,False,Altre
+957,Harbin,1960,1368945.5,Historical,False,Altre
+958,Harbin,1965,1545589.5,Historical,False,Altre
+959,Harbin,1970,1681222.4,Historical,False,Altre
+960,Harbin,1975,1720658.9,Historical,False,Altre
+961,Harbin,1980,1907299.1,Historical,False,Altre
+962,Harbin,1985,2144084.8,Historical,False,Altre
+963,Harbin,1990,2312414.5,Historical,False,Altre
+964,Harbin,1995,2836329.0,Historical,False,Altre
+965,Harbin,2000,3475650.8,Historical,False,Altre
+966,Harbin,2005,3702639.8,Historical,False,Altre
+967,Harbin,2010,3926703.2,Historical,False,Altre
+968,Harbin,2015,4127623.8,Historical,False,Altre
+969,Harbin,2020,4383125.5,Historical,False,Altre
+970,Harbin,2025,4376259.0,Projected,False,Altre
+971,Harbin,2030,4347853.0,Projected,False,Altre
+972,Harbin,2035,4314624.0,Projected,False,Altre
+973,Harbin,2040,4262909.0,Projected,False,Altre
+974,Harbin,2045,4214381.0,Projected,False,Altre
+975,Harbin,2050,4140927.0,Projected,False,Altre
+976,Harbin,2055,4058568.0,Projected,False,Altre
+977,Harbin,2060,3943073.0,Projected,False,Altre
+978,Harbin,2065,3802929.0,Projected,False,Altre
+979,Harbin,2070,3682689.0,Projected,False,Altre
+980,Harbin,2075,3548573.0,Projected,False,Altre
+981,Harbin,2080,3424607.0,Projected,False,Altre
+982,Harbin,2085,3289844.0,Projected,False,Altre
+983,Harbin,2090,3171153.0,Projected,False,Altre
+984,Harbin,2095,3043745.0,Projected,False,Altre
+985,Harbin,2100,2923189.0,Projected,False,Altre
+986,Hefei,1950,420571.75,Historical,False,Altre
+987,Hefei,1955,556995.5,Historical,False,Altre
+988,Hefei,1960,736738.56,Historical,False,Altre
+989,Hefei,1965,972908.0,Historical,False,Altre
+990,Hefei,1970,1091975.4,Historical,False,Altre
+991,Hefei,1975,1189878.4,Historical,False,Altre
+992,Hefei,1980,1511389.0,Historical,False,Altre
+993,Hefei,1985,1841097.9,Historical,False,Altre
+994,Hefei,1990,2179722.8,Historical,False,Altre
+995,Hefei,1995,2522353.8,Historical,False,Altre
+996,Hefei,2000,3019018.8,Historical,False,Altre
+997,Hefei,2005,3345165.8,Historical,False,Altre
+998,Hefei,2010,3533031.8,Historical,False,Altre
+999,Hefei,2015,4201656.0,Historical,False,Altre
+1000,Hefei,2020,4857617.0,Historical,False,Altre
+1001,Hefei,2025,4867000.0,Projected,False,Altre
+1002,Hefei,2030,4852856.0,Projected,False,Altre
+1003,Hefei,2035,4786746.0,Projected,False,Altre
+1004,Hefei,2040,4709388.0,Projected,False,Altre
+1005,Hefei,2045,4596472.0,Projected,False,Altre
+1006,Hefei,2050,4484853.0,Projected,False,Altre
+1007,Hefei,2055,4322644.0,Projected,False,Altre
+1008,Hefei,2060,4149717.0,Projected,False,Altre
+1009,Hefei,2065,3941346.0,Projected,False,Altre
+1010,Hefei,2070,3768359.0,Projected,False,Altre
+1011,Hefei,2075,3562237.0,Projected,False,Altre
+1012,Hefei,2080,3392524.0,Projected,False,Altre
+1013,Hefei,2085,3201435.0,Projected,False,Altre
+1014,Hefei,2090,3004379.0,Projected,False,Altre
+1015,Hefei,2095,2813352.0,Projected,False,Altre
+1016,Hefei,2100,2650470.0,Projected,False,Altre
+1017,Ho Chi Minh City,1950,1173093.2,Historical,False,Altre
+1018,Ho Chi Minh City,1955,1271845.0,Historical,False,Altre
+1019,Ho Chi Minh City,1960,1462596.5,Historical,False,Altre
+1020,Ho Chi Minh City,1965,1735322.0,Historical,False,Altre
+1021,Ho Chi Minh City,1970,2002512.9,Historical,False,Altre
+1022,Ho Chi Minh City,1975,2384033.5,Historical,False,Altre
+1023,Ho Chi Minh City,1980,2914462.0,Historical,False,Altre
+1024,Ho Chi Minh City,1985,3344198.2,Historical,False,Altre
+1025,Ho Chi Minh City,1990,3806028.8,Historical,False,Altre
+1026,Ho Chi Minh City,1995,4926769.0,Historical,False,Altre
+1027,Ho Chi Minh City,2000,6006090.0,Historical,False,Altre
+1028,Ho Chi Minh City,2005,7350436.0,Historical,False,Altre
+1029,Ho Chi Minh City,2010,9300611.0,Historical,False,Altre
+1030,Ho Chi Minh City,2015,11248598.0,Historical,False,Altre
+1031,Ho Chi Minh City,2020,13096660.0,Historical,False,Altre
+1032,Ho Chi Minh City,2025,14052713.0,Projected,False,Altre
+1033,Ho Chi Minh City,2030,14858040.0,Projected,False,Altre
+1034,Ho Chi Minh City,2035,15608113.0,Projected,False,Altre
+1035,Ho Chi Minh City,2040,16246697.0,Projected,False,Altre
+1036,Ho Chi Minh City,2045,16794894.0,Projected,False,Altre
+1037,Ho Chi Minh City,2050,17201446.0,Projected,False,Altre
+1038,Ho Chi Minh City,2055,17507404.0,Projected,False,Altre
+1039,Ho Chi Minh City,2060,17733000.0,Projected,False,Altre
+1040,Ho Chi Minh City,2065,17849812.0,Projected,False,Altre
+1041,Ho Chi Minh City,2070,17913634.0,Projected,False,Altre
+1042,Ho Chi Minh City,2075,17885418.0,Projected,False,Altre
+1043,Ho Chi Minh City,2080,17821526.0,Projected,False,Altre
+1044,Ho Chi Minh City,2085,17673258.0,Projected,False,Altre
+1045,Ho Chi Minh City,2090,17526914.0,Projected,False,Altre
+1046,Ho Chi Minh City,2095,17310906.0,Projected,False,Altre
+1047,Ho Chi Minh City,2100,17075004.0,Projected,False,Altre
+1048,Hong Kong,1950,1151977.9,Historical,False,Altre
+1049,Hong Kong,1955,1537634.5,Historical,False,Altre
+1050,Hong Kong,1960,1934420.1,Historical,False,Altre
+1051,Hong Kong,1965,2285516.8,Historical,False,Altre
+1052,Hong Kong,1970,2426551.2,Historical,False,Altre
+1053,Hong Kong,1975,2877514.5,Historical,False,Altre
+1054,Hong Kong,1980,3203902.2,Historical,False,Altre
+1055,Hong Kong,1985,3477756.0,Historical,False,Altre
+1056,Hong Kong,1990,3583417.2,Historical,False,Altre
+1057,Hong Kong,1995,3974520.2,Historical,False,Altre
+1058,Hong Kong,2000,4304726.0,Historical,False,Altre
+1059,Hong Kong,2005,4425121.5,Historical,False,Altre
+1060,Hong Kong,2010,4577391.5,Historical,False,Altre
+1061,Hong Kong,2015,4734296.5,Historical,False,Altre
+1062,Hong Kong,2020,4809654.0,Historical,False,Altre
+1063,Hong Kong,2025,4749543.0,Projected,False,Altre
+1064,Hong Kong,2030,4658922.0,Projected,False,Altre
+1065,Hong Kong,2035,4532208.0,Projected,False,Altre
+1066,Hong Kong,2040,4384746.0,Projected,False,Altre
+1067,Hong Kong,2045,4186343.0,Projected,False,Altre
+1068,Hong Kong,2050,3929305.0,Projected,False,Altre
+1069,Hong Kong,2055,3658380.0,Projected,False,Altre
+1070,Hong Kong,2060,3364145.0,Projected,False,Altre
+1071,Hong Kong,2065,3088849.0,Projected,False,Altre
+1072,Hong Kong,2070,2787399.0,Projected,False,Altre
+1073,Hong Kong,2075,2507001.0,Projected,False,Altre
+1074,Hong Kong,2080,2230454.0,Projected,False,Altre
+1075,Hong Kong,2085,1973114.0,Projected,False,Altre
+1076,Hong Kong,2090,1731867.0,Projected,False,Altre
+1077,Hong Kong,2095,1521623.0,Projected,False,Altre
+1078,Hong Kong,2100,1344735.0,Projected,False,Altre
+1079,Hyderabad,1950,1535105.8,Historical,False,Altre
+1080,Hyderabad,1955,1694708.6,Historical,False,Altre
+1081,Hyderabad,1960,1810552.1,Historical,False,Altre
+1082,Hyderabad,1965,2121708.2,Historical,False,Altre
+1083,Hyderabad,1970,2482583.0,Historical,False,Altre
+1084,Hyderabad,1975,2810478.8,Historical,False,Altre
+1085,Hyderabad,1980,3263577.8,Historical,False,Altre
+1086,Hyderabad,1985,4062021.0,Historical,False,Altre
+1087,Hyderabad,1990,5083884.0,Historical,False,Altre
+1088,Hyderabad,1995,5749082.5,Historical,False,Altre
+1089,Hyderabad,2000,6340661.5,Historical,False,Altre
+1090,Hyderabad,2005,6950375.5,Historical,False,Altre
+1091,Hyderabad,2010,7578211.0,Historical,False,Altre
+1092,Hyderabad,2015,8304057.0,Historical,False,Altre
+1093,Hyderabad,2020,9013199.0,Historical,False,Altre
+1094,Hyderabad,2025,9190795.0,Projected,False,Altre
+1095,Hyderabad,2030,9317456.0,Projected,False,Altre
+1096,Hyderabad,2035,9436957.0,Projected,False,Altre
+1097,Hyderabad,2040,9495748.0,Projected,False,Altre
+1098,Hyderabad,2045,9551472.0,Projected,False,Altre
+1099,Hyderabad,2050,9546498.0,Projected,False,Altre
+1100,Hyderabad,2055,9555059.0,Projected,False,Altre
+1101,Hyderabad,2060,9505221.0,Projected,False,Altre
+1102,Hyderabad,2065,9461074.0,Projected,False,Altre
+1103,Hyderabad,2070,9364341.0,Projected,False,Altre
+1104,Hyderabad,2075,9272696.0,Projected,False,Altre
+1105,Hyderabad,2080,9141708.0,Projected,False,Altre
+1106,Hyderabad,2085,9010862.0,Projected,False,Altre
+1107,Hyderabad,2090,8866190.0,Projected,False,Altre
+1108,Hyderabad,2095,8739464.0,Projected,False,Altre
+1109,Hyderabad,2100,8604135.0,Projected,False,Altre
+1110,Islamabad,1950,285040.28,Historical,False,Altre
+1111,Islamabad,1955,339413.28,Historical,False,Altre
+1112,Islamabad,1960,415418.03,Historical,False,Altre
+1113,Islamabad,1965,524510.9,Historical,False,Altre
+1114,Islamabad,1970,662053.75,Historical,False,Altre
+1115,Islamabad,1975,809580.0,Historical,False,Altre
+1116,Islamabad,1980,990659.2,Historical,False,Altre
+1117,Islamabad,1985,1360337.1,Historical,False,Altre
+1118,Islamabad,1990,1666199.6,Historical,False,Altre
+1119,Islamabad,1995,2125597.8,Historical,False,Altre
+1120,Islamabad,2000,2589797.8,Historical,False,Altre
+1121,Islamabad,2005,3089548.2,Historical,False,Altre
+1122,Islamabad,2010,3693408.8,Historical,False,Altre
+1123,Islamabad,2015,4158307.0,Historical,False,Altre
+1124,Islamabad,2020,4521716.5,Historical,False,Altre
+1125,Islamabad,2025,4860084.0,Projected,False,Altre
+1126,Islamabad,2030,5287349.0,Projected,False,Altre
+1127,Islamabad,2035,5633816.0,Projected,False,Altre
+1128,Islamabad,2040,6029406.0,Projected,False,Altre
+1129,Islamabad,2045,6360325.0,Projected,False,Altre
+1130,Islamabad,2050,6678471.0,Projected,False,Altre
+1131,Islamabad,2055,6940104.0,Projected,False,Altre
+1132,Islamabad,2060,7170591.0,Projected,False,Altre
+1133,Islamabad,2065,7388428.0,Projected,False,Altre
+1134,Islamabad,2070,7613463.0,Projected,False,Altre
+1135,Islamabad,2075,7811268.0,Projected,False,Altre
+1136,Islamabad,2080,7984942.0,Projected,False,Altre
+1137,Islamabad,2085,8099706.0,Projected,False,Altre
+1138,Islamabad,2090,8173873.0,Projected,False,Altre
+1139,Islamabad,2095,8269771.0,Projected,False,Altre
+1140,Islamabad,2100,8308398.0,Projected,False,Altre
+1141,Istanbul,1950,1636640.5,Historical,False,Altre
+1142,Istanbul,1955,2067836.1,Historical,False,Altre
+1143,Istanbul,1960,2453835.8,Historical,False,Altre
+1144,Istanbul,1965,3300560.5,Historical,False,Altre
+1145,Istanbul,1970,4317978.0,Historical,False,Altre
+1146,Istanbul,1975,5305193.5,Historical,False,Altre
+1147,Istanbul,1980,6232218.0,Historical,False,Altre
+1148,Istanbul,1985,7472439.5,Historical,False,Altre
+1149,Istanbul,1990,8765208.0,Historical,False,Altre
+1150,Istanbul,1995,9801443.0,Historical,False,Altre
+1151,Istanbul,2000,10633602.0,Historical,False,Altre
+1152,Istanbul,2005,11792604.0,Historical,False,Altre
+1153,Istanbul,2010,12999813.0,Historical,False,Altre
+1154,Istanbul,2015,13843301.0,Historical,False,Altre
+1155,Istanbul,2020,14609817.0,Historical,False,Altre
+1156,Istanbul,2025,15014763.0,Projected,False,Altre
+1157,Istanbul,2030,15388017.0,Projected,False,Altre
+1158,Istanbul,2035,15711553.0,Projected,False,Altre
+1159,Istanbul,2040,15974056.0,Projected,False,Altre
+1160,Istanbul,2045,16204151.0,Projected,False,Altre
+1161,Istanbul,2050,16303309.0,Projected,False,Altre
+1162,Istanbul,2055,16268790.0,Projected,False,Altre
+1163,Istanbul,2060,16113094.0,Projected,False,Altre
+1164,Istanbul,2065,15854793.0,Projected,False,Altre
+1165,Istanbul,2070,15529767.0,Projected,False,Altre
+1166,Istanbul,2075,15123728.0,Projected,False,Altre
+1167,Istanbul,2080,14666742.0,Projected,False,Altre
+1168,Istanbul,2085,14160363.0,Projected,False,Altre
+1169,Istanbul,2090,13618314.0,Projected,False,Altre
+1170,Istanbul,2095,13039200.0,Projected,False,Altre
+1171,Istanbul,2100,12478640.0,Projected,False,Altre
+1172,Jakarta,1950,3907302.8,Historical,False,Jakarta
+1173,Jakarta,1955,4946681.0,Historical,False,Jakarta
+1174,Jakarta,1960,6435101.5,Historical,False,Jakarta
+1175,Jakarta,1965,7858366.5,Historical,False,Jakarta
+1176,Jakarta,1970,9590511.0,Historical,False,Jakarta
+1177,Jakarta,1975,11696369.0,Historical,False,Jakarta
+1178,Jakarta,1980,14204709.0,Historical,False,Jakarta
+1179,Jakarta,1985,16848702.0,Historical,False,Jakarta
+1180,Jakarta,1990,19744196.0,Historical,False,Jakarta
+1181,Jakarta,1995,22421274.0,Historical,False,Jakarta
+1182,Jakarta,2000,25591966.0,Historical,False,Jakarta
+1183,Jakarta,2005,28880592.0,Historical,False,Jakarta
+1184,Jakarta,2010,32595796.0,Historical,False,Jakarta
+1185,Jakarta,2015,36098680.0,Historical,False,Jakarta
+1186,Jakarta,2020,39069170.0,Historical,False,Jakarta
+1187,Jakarta,2025,41913860.0,Projected,False,Jakarta
+1188,Jakarta,2030,44639908.0,Projected,False,Jakarta
+1189,Jakarta,2035,46979304.0,Projected,False,Jakarta
+1190,Jakarta,2040,49018960.0,Projected,False,Jakarta
+1191,Jakarta,2045,50611792.0,Projected,False,Jakarta
+1192,Jakarta,2050,51784216.0,Projected,False,Jakarta
+1193,Jakarta,2055,52518940.0,Projected,False,Jakarta
+1194,Jakarta,2060,52967608.0,Projected,False,Jakarta
+1195,Jakarta,2065,53141540.0,Projected,False,Jakarta
+1196,Jakarta,2070,53167700.0,Projected,False,Jakarta
+1197,Jakarta,2075,52943840.0,Projected,False,Jakarta
+1198,Jakarta,2080,52625556.0,Projected,False,Jakarta
+1199,Jakarta,2085,52063124.0,Projected,False,Jakarta
+1200,Jakarta,2090,51380372.0,Projected,False,Jakarta
+1201,Jakarta,2095,50581976.0,Projected,False,Jakarta
+1202,Jakarta,2100,49697152.0,Projected,False,Jakarta
+1203,Johannesburg,1950,601096.9,Historical,False,Altre
+1204,Johannesburg,1955,672367.6,Historical,False,Altre
+1205,Johannesburg,1960,752134.06,Historical,False,Altre
+1206,Johannesburg,1965,892535.94,Historical,False,Altre
+1207,Johannesburg,1970,1059176.2,Historical,False,Altre
+1208,Johannesburg,1975,1180559.9,Historical,False,Altre
+1209,Johannesburg,1980,1210325.4,Historical,False,Altre
+1210,Johannesburg,1985,1299644.1,Historical,False,Altre
+1211,Johannesburg,1990,1439103.2,Historical,False,Altre
+1212,Johannesburg,1995,2031050.2,Historical,False,Altre
+1213,Johannesburg,2000,2767803.0,Historical,False,Altre
+1214,Johannesburg,2005,3912682.0,Historical,False,Altre
+1215,Johannesburg,2010,4684164.5,Historical,False,Altre
+1216,Johannesburg,2015,5425198.0,Historical,False,Altre
+1217,Johannesburg,2020,6518726.5,Historical,False,Altre
+1218,Johannesburg,2025,7077175.0,Projected,False,Altre
+1219,Johannesburg,2030,7557293.0,Projected,False,Altre
+1220,Johannesburg,2035,7943352.0,Projected,False,Altre
+1221,Johannesburg,2040,8292551.0,Projected,False,Altre
+1222,Johannesburg,2045,8619371.0,Projected,False,Altre
+1223,Johannesburg,2050,8916021.0,Projected,False,Altre
+1224,Johannesburg,2055,9214216.0,Projected,False,Altre
+1225,Johannesburg,2060,9428329.0,Projected,False,Altre
+1226,Johannesburg,2065,9657865.0,Projected,False,Altre
+1227,Johannesburg,2070,9840539.0,Projected,False,Altre
+1228,Johannesburg,2075,9997640.0,Projected,False,Altre
+1229,Johannesburg,2080,10147548.0,Projected,False,Altre
+1230,Johannesburg,2085,10268145.0,Projected,False,Altre
+1231,Johannesburg,2090,10374539.0,Projected,False,Altre
+1232,Johannesburg,2095,10465913.0,Projected,False,Altre
+1233,Johannesburg,2100,10542134.0,Projected,False,Altre
+1234,Kabul,1950,263248.7,Historical,False,Altre
+1235,Kabul,1955,314556.72,Historical,False,Altre
+1236,Kabul,1960,386422.62,Historical,False,Altre
+1237,Kabul,1965,474740.0,Historical,False,Altre
+1238,Kabul,1970,583287.25,Historical,False,Altre
+1239,Kabul,1975,763067.56,Historical,False,Altre
+1240,Kabul,1980,1124708.1,Historical,False,Altre
+1241,Kabul,1985,1466537.8,Historical,False,Altre
+1242,Kabul,1990,1896013.6,Historical,False,Altre
+1243,Kabul,1995,2193072.2,Historical,False,Altre
+1244,Kabul,2000,2714905.8,Historical,False,Altre
+1245,Kabul,2005,3279949.5,Historical,False,Altre
+1246,Kabul,2010,3766717.2,Historical,False,Altre
+1247,Kabul,2015,4283172.5,Historical,False,Altre
+1248,Kabul,2020,5228980.0,Historical,False,Altre
+1249,Kabul,2025,5635736.0,Projected,False,Altre
+1250,Kabul,2030,6254899.0,Projected,False,Altre
+1251,Kabul,2035,6731945.0,Projected,False,Altre
+1252,Kabul,2040,7217958.0,Projected,False,Altre
+1253,Kabul,2045,7595310.0,Projected,False,Altre
+1254,Kabul,2050,8003002.0,Projected,False,Altre
+1255,Kabul,2055,8344280.0,Projected,False,Altre
+1256,Kabul,2060,8692119.0,Projected,False,Altre
+1257,Kabul,2065,8988771.0,Projected,False,Altre
+1258,Kabul,2070,9271483.0,Projected,False,Altre
+1259,Kabul,2075,9525358.0,Projected,False,Altre
+1260,Kabul,2080,9737700.0,Projected,False,Altre
+1261,Kabul,2085,9931570.0,Projected,False,Altre
+1262,Kabul,2090,10089090.0,Projected,False,Altre
+1263,Kabul,2095,10230880.0,Projected,False,Altre
+1264,Kabul,2100,10331707.0,Projected,False,Altre
+1265,Kampala,1950,176597.69,Historical,False,Altre
+1266,Kampala,1955,209439.62,Historical,False,Altre
+1267,Kampala,1960,256316.22,Historical,False,Altre
+1268,Kampala,1965,366929.47,Historical,False,Altre
+1269,Kampala,1970,509122.75,Historical,False,Altre
+1270,Kampala,1975,604015.4,Historical,False,Altre
+1271,Kampala,1980,677330.1,Historical,False,Altre
+1272,Kampala,1985,812430.56,Historical,False,Altre
+1273,Kampala,1990,1003981.06,Historical,False,Altre
+1274,Kampala,1995,1313573.8,Historical,False,Altre
+1275,Kampala,2000,1696916.6,Historical,False,Altre
+1276,Kampala,2005,2112339.5,Historical,False,Altre
+1277,Kampala,2010,2819562.2,Historical,False,Altre
+1278,Kampala,2015,3479366.2,Historical,False,Altre
+1279,Kampala,2020,4233072.0,Historical,False,Altre
+1280,Kampala,2025,4880943.0,Projected,False,Altre
+1281,Kampala,2030,5537166.0,Projected,False,Altre
+1282,Kampala,2035,6132903.0,Projected,False,Altre
+1283,Kampala,2040,6775072.0,Projected,False,Altre
+1284,Kampala,2045,7370259.0,Projected,False,Altre
+1285,Kampala,2050,7893623.0,Projected,False,Altre
+1286,Kampala,2055,8349802.0,Projected,False,Altre
+1287,Kampala,2060,8761925.0,Projected,False,Altre
+1288,Kampala,2065,9107819.0,Projected,False,Altre
+1289,Kampala,2070,9411813.0,Projected,False,Altre
+1290,Kampala,2075,9643222.0,Projected,False,Altre
+1291,Kampala,2080,9881252.0,Projected,False,Altre
+1292,Kampala,2085,10068606.0,Projected,False,Altre
+1293,Kampala,2090,10186759.0,Projected,False,Altre
+1294,Kampala,2095,10231392.0,Projected,False,Altre
+1295,Kampala,2100,10217069.0,Projected,False,Altre
+1296,Kano,1950,173623.12,Historical,False,Altre
+1297,Kano,1955,213319.14,Historical,False,Altre
+1298,Kano,1960,287890.56,Historical,False,Altre
+1299,Kano,1965,388464.4,Historical,False,Altre
+1300,Kano,1970,540745.7,Historical,False,Altre
+1301,Kano,1975,773600.0,Historical,False,Altre
+1302,Kano,1980,1209212.8,Historical,False,Altre
+1303,Kano,1985,1748836.6,Historical,False,Altre
+1304,Kano,1990,2029410.1,Historical,False,Altre
+1305,Kano,1995,2344933.5,Historical,False,Altre
+1306,Kano,2000,2719853.8,Historical,False,Altre
+1307,Kano,2005,3174260.0,Historical,False,Altre
+1308,Kano,2010,3572276.5,Historical,False,Altre
+1309,Kano,2015,4069541.8,Historical,False,Altre
+1310,Kano,2020,4546349.5,Historical,False,Altre
+1311,Kano,2025,4840280.0,Projected,False,Altre
+1312,Kano,2030,5173462.0,Projected,False,Altre
+1313,Kano,2035,5451121.0,Projected,False,Altre
+1314,Kano,2040,5766396.0,Projected,False,Altre
+1315,Kano,2045,6132193.0,Projected,False,Altre
+1316,Kano,2050,6361602.0,Projected,False,Altre
+1317,Kano,2055,6552012.0,Projected,False,Altre
+1318,Kano,2060,6823320.0,Projected,False,Altre
+1319,Kano,2065,7117465.0,Projected,False,Altre
+1320,Kano,2070,7264123.0,Projected,False,Altre
+1321,Kano,2075,7374351.0,Projected,False,Altre
+1322,Kano,2080,7485817.0,Projected,False,Altre
+1323,Kano,2085,7541731.0,Projected,False,Altre
+1324,Kano,2090,7551885.0,Projected,False,Altre
+1325,Kano,2095,7566031.0,Projected,False,Altre
+1326,Kano,2100,7548275.0,Projected,False,Altre
+1327,Kanpur,1950,1053076.8,Historical,False,Altre
+1328,Kanpur,1955,1237761.2,Historical,False,Altre
+1329,Kanpur,1960,1452724.0,Historical,False,Altre
+1330,Kanpur,1965,1649862.0,Historical,False,Altre
+1331,Kanpur,1970,1870922.1,Historical,False,Altre
+1332,Kanpur,1975,2052684.2,Historical,False,Altre
+1333,Kanpur,1980,2327788.5,Historical,False,Altre
+1334,Kanpur,1985,2611538.0,Historical,False,Altre
+1335,Kanpur,1990,2914064.0,Historical,False,Altre
+1336,Kanpur,1995,3342324.0,Historical,False,Altre
+1337,Kanpur,2000,3843117.8,Historical,False,Altre
+1338,Kanpur,2005,4088880.5,Historical,False,Altre
+1339,Kanpur,2010,4285710.5,Historical,False,Altre
+1340,Kanpur,2015,4385562.0,Historical,False,Altre
+1341,Kanpur,2020,4235165.5,Historical,False,Altre
+1342,Kanpur,2025,4329973.0,Projected,False,Altre
+1343,Kanpur,2030,4424695.0,Projected,False,Altre
+1344,Kanpur,2035,4504484.0,Projected,False,Altre
+1345,Kanpur,2040,4571232.0,Projected,False,Altre
+1346,Kanpur,2045,4615521.0,Projected,False,Altre
+1347,Kanpur,2050,4637878.0,Projected,False,Altre
+1348,Kanpur,2055,4654994.0,Projected,False,Altre
+1349,Kanpur,2060,4651318.0,Projected,False,Altre
+1350,Kanpur,2065,4646162.0,Projected,False,Altre
+1351,Kanpur,2070,4620040.0,Projected,False,Altre
+1352,Kanpur,2075,4588294.0,Projected,False,Altre
+1353,Kanpur,2080,4539523.0,Projected,False,Altre
+1354,Kanpur,2085,4490384.0,Projected,False,Altre
+1355,Kanpur,2090,4430584.0,Projected,False,Altre
+1356,Kanpur,2095,4370751.0,Projected,False,Altre
+1357,Kanpur,2100,4307604.0,Projected,False,Altre
+1358,Karachi,1950,1437069.1,Historical,False,Altre
+1359,Karachi,1955,1821882.6,Historical,False,Altre
+1360,Karachi,1960,2300843.0,Historical,False,Altre
+1361,Karachi,1965,2905066.8,Historical,False,Altre
+1362,Karachi,1970,3666864.8,Historical,False,Altre
+1363,Karachi,1975,4626701.5,Historical,False,Altre
+1364,Karachi,1980,5819767.5,Historical,False,Altre
+1365,Karachi,1985,6810929.5,Historical,False,Altre
+1366,Karachi,1990,7977466.0,Historical,False,Altre
+1367,Karachi,1995,9457981.0,Historical,False,Altre
+1368,Karachi,2000,10799503.0,Historical,False,Altre
+1369,Karachi,2005,12184764.0,Historical,False,Altre
+1370,Karachi,2010,13950654.0,Historical,False,Altre
+1371,Karachi,2015,15811774.0,Historical,False,Altre
+1372,Karachi,2020,19340628.0,Historical,False,Altre
+1373,Karachi,2025,21422590.0,Projected,False,Altre
+1374,Karachi,2030,23598646.0,Projected,False,Altre
+1375,Karachi,2035,25897578.0,Projected,False,Altre
+1376,Karachi,2040,28218998.0,Projected,False,Altre
+1377,Karachi,2045,30414556.0,Projected,False,Altre
+1378,Karachi,2050,32592966.0,Projected,False,Altre
+1379,Karachi,2055,34550936.0,Projected,False,Altre
+1380,Karachi,2060,36397148.0,Projected,False,Altre
+1381,Karachi,2065,38019400.0,Projected,False,Altre
+1382,Karachi,2070,39534972.0,Projected,False,Altre
+1383,Karachi,2075,40753156.0,Projected,False,Altre
+1384,Karachi,2080,41738388.0,Projected,False,Altre
+1385,Karachi,2085,42475676.0,Projected,False,Altre
+1386,Karachi,2090,43060844.0,Projected,False,Altre
+1387,Karachi,2095,43468092.0,Projected,False,Altre
+1388,Karachi,2100,43690984.0,Projected,False,Altre
+1389,Khartoum,1950,211601.27,Historical,False,Altre
+1390,Khartoum,1955,284479.28,Historical,False,Altre
+1391,Khartoum,1960,382491.38,Historical,False,Altre
+1392,Khartoum,1965,498457.72,Historical,False,Altre
+1393,Khartoum,1970,649655.8,Historical,False,Altre
+1394,Khartoum,1975,870552.56,Historical,False,Altre
+1395,Khartoum,1980,1402918.4,Historical,False,Altre
+1396,Khartoum,1985,1959923.1,Historical,False,Altre
+1397,Khartoum,1990,2748405.0,Historical,False,Altre
+1398,Khartoum,1995,3552720.8,Historical,False,Altre
+1399,Khartoum,2000,4135102.2,Historical,False,Altre
+1400,Khartoum,2005,4688502.5,Historical,False,Altre
+1401,Khartoum,2010,5260479.0,Historical,False,Altre
+1402,Khartoum,2015,5897252.5,Historical,False,Altre
+1403,Khartoum,2020,6426646.5,Historical,False,Altre
+1404,Khartoum,2025,6809355.0,Projected,False,Altre
+1405,Khartoum,2030,7471391.0,Projected,False,Altre
+1406,Khartoum,2035,7977851.0,Projected,False,Altre
+1407,Khartoum,2040,8509480.0,Projected,False,Altre
+1408,Khartoum,2045,8952970.0,Projected,False,Altre
+1409,Khartoum,2050,9444354.0,Projected,False,Altre
+1410,Khartoum,2055,9820325.0,Projected,False,Altre
+1411,Khartoum,2060,10271911.0,Projected,False,Altre
+1412,Khartoum,2065,10597189.0,Projected,False,Altre
+1413,Khartoum,2070,10927308.0,Projected,False,Altre
+1414,Khartoum,2075,11208208.0,Projected,False,Altre
+1415,Khartoum,2080,11444404.0,Projected,False,Altre
+1416,Khartoum,2085,11654962.0,Projected,False,Altre
+1417,Khartoum,2090,11846046.0,Projected,False,Altre
+1418,Khartoum,2095,12000418.0,Projected,False,Altre
+1419,Khartoum,2100,12114746.0,Projected,False,Altre
+1420,Kinshasa,1950,212526.16,Historical,False,Altre
+1421,Kinshasa,1955,278041.47,Historical,False,Altre
+1422,Kinshasa,1960,375355.97,Historical,False,Altre
+1423,Kinshasa,1965,554665.5,Historical,False,Altre
+1424,Kinshasa,1970,769870.5,Historical,False,Altre
+1425,Kinshasa,1975,1035621.7,Historical,False,Altre
+1426,Kinshasa,1980,1551097.6,Historical,False,Altre
+1427,Kinshasa,1985,2247115.2,Historical,False,Altre
+1428,Kinshasa,1990,3056017.0,Historical,False,Altre
+1429,Kinshasa,1995,4253748.5,Historical,False,Altre
+1430,Kinshasa,2000,5328174.0,Historical,False,Altre
+1431,Kinshasa,2005,5646713.5,Historical,False,Altre
+1432,Kinshasa,2010,6279925.0,Historical,False,Altre
+1433,Kinshasa,2015,7960568.0,Historical,False,Altre
+1434,Kinshasa,2020,10453545.0,Historical,False,Altre
+1435,Kinshasa,2025,10943641.0,Projected,False,Altre
+1436,Kinshasa,2030,11618069.0,Projected,False,Altre
+1437,Kinshasa,2035,12044432.0,Projected,False,Altre
+1438,Kinshasa,2040,12540341.0,Projected,False,Altre
+1439,Kinshasa,2045,12837866.0,Projected,False,Altre
+1440,Kinshasa,2050,13210577.0,Projected,False,Altre
+1441,Kinshasa,2055,13461249.0,Projected,False,Altre
+1442,Kinshasa,2060,13734774.0,Projected,False,Altre
+1443,Kinshasa,2065,13956083.0,Projected,False,Altre
+1444,Kinshasa,2070,14146536.0,Projected,False,Altre
+1445,Kinshasa,2075,14335918.0,Projected,False,Altre
+1446,Kinshasa,2080,14465724.0,Projected,False,Altre
+1447,Kinshasa,2085,14608981.0,Projected,False,Altre
+1448,Kinshasa,2090,14689039.0,Projected,False,Altre
+1449,Kinshasa,2095,14806020.0,Projected,False,Altre
+1450,Kinshasa,2100,14864547.0,Projected,False,Altre
+1451,Kochi,1950,691593.94,Historical,False,Altre
+1452,Kochi,1955,812883.06,Historical,False,Altre
+1453,Kochi,1960,984428.9,Historical,False,Altre
+1454,Kochi,1965,1153609.9,Historical,False,Altre
+1455,Kochi,1970,1349823.9,Historical,False,Altre
+1456,Kochi,1975,1576753.0,Historical,False,Altre
+1457,Kochi,1980,1902001.0,Historical,False,Altre
+1458,Kochi,1985,2309723.2,Historical,False,Altre
+1459,Kochi,1990,2853498.8,Historical,False,Altre
+1460,Kochi,1995,3141618.0,Historical,False,Altre
+1461,Kochi,2000,3393586.8,Historical,False,Altre
+1462,Kochi,2005,3656436.8,Historical,False,Altre
+1463,Kochi,2010,3679405.5,Historical,False,Altre
+1464,Kochi,2015,4123840.0,Historical,False,Altre
+1465,Kochi,2020,4853712.0,Historical,False,Altre
+1466,Kochi,2025,5077670.0,Projected,False,Altre
+1467,Kochi,2030,5452371.0,Projected,False,Altre
+1468,Kochi,2035,5607140.0,Projected,False,Altre
+1469,Kochi,2040,5718995.0,Projected,False,Altre
+1470,Kochi,2045,5799441.0,Projected,False,Altre
+1471,Kochi,2050,5843908.0,Projected,False,Altre
+1472,Kochi,2055,5865202.0,Projected,False,Altre
+1473,Kochi,2060,5853504.0,Projected,False,Altre
+1474,Kochi,2065,5828672.0,Projected,False,Altre
+1475,Kochi,2070,5774890.0,Projected,False,Altre
+1476,Kochi,2075,5705358.0,Projected,False,Altre
+1477,Kochi,2080,5612835.0,Projected,False,Altre
+1478,Kochi,2085,5512996.0,Projected,False,Altre
+1479,Kochi,2090,5403803.0,Projected,False,Altre
+1480,Kochi,2095,5284226.0,Projected,False,Altre
+1481,Kochi,2100,5112486.0,Projected,False,Altre
+1482,Kolkata,1950,6122203.0,Historical,False,Altre
+1483,Kolkata,1955,6973881.0,Historical,False,Altre
+1484,Kolkata,1960,7932511.0,Historical,False,Altre
+1485,Kolkata,1965,8731023.0,Historical,False,Altre
+1486,Kolkata,1970,9595401.0,Historical,False,Altre
+1487,Kolkata,1975,10527605.0,Historical,False,Altre
+1488,Kolkata,1980,11830220.0,Historical,False,Altre
+1489,Kolkata,1985,13234849.0,Historical,False,Altre
+1490,Kolkata,1990,14841167.0,Historical,False,Altre
+1491,Kolkata,1995,16321060.0,Historical,False,Altre
+1492,Kolkata,2000,18355286.0,Historical,False,Altre
+1493,Kolkata,2005,19462170.0,Historical,False,Altre
+1494,Kolkata,2010,20487402.0,Historical,False,Altre
+1495,Kolkata,2015,21294622.0,Historical,False,Altre
+1496,Kolkata,2020,22048672.0,Historical,False,Altre
+1497,Kolkata,2025,22549738.0,Projected,False,Altre
+1498,Kolkata,2030,23033106.0,Projected,False,Altre
+1499,Kolkata,2035,23450426.0,Projected,False,Altre
+1500,Kolkata,2040,23644780.0,Projected,False,Altre
+1501,Kolkata,2045,23786596.0,Projected,False,Altre
+1502,Kolkata,2050,23767882.0,Projected,False,Altre
+1503,Kolkata,2055,23727582.0,Projected,False,Altre
+1504,Kolkata,2060,23577346.0,Projected,False,Altre
+1505,Kolkata,2065,23404556.0,Projected,False,Altre
+1506,Kolkata,2070,23111514.0,Projected,False,Altre
+1507,Kolkata,2075,22786066.0,Projected,False,Altre
+1508,Kolkata,2080,22349780.0,Projected,False,Altre
+1509,Kolkata,2085,21936012.0,Projected,False,Altre
+1510,Kolkata,2090,21425038.0,Projected,False,Altre
+1511,Kolkata,2095,20953104.0,Projected,False,Altre
+1512,Kolkata,2100,20458656.0,Projected,False,Altre
+1513,Kozhikode,1950,256597.1,Historical,False,Altre
+1514,Kozhikode,1955,301598.1,Historical,False,Altre
+1515,Kozhikode,1960,353976.8,Historical,False,Altre
+1516,Kozhikode,1965,428015.5,Historical,False,Altre
+1517,Kozhikode,1970,516758.6,Historical,False,Altre
+1518,Kozhikode,1975,566962.25,Historical,False,Altre
+1519,Kozhikode,1980,697393.8,Historical,False,Altre
+1520,Kozhikode,1985,1055446.4,Historical,False,Altre
+1521,Kozhikode,1990,1429729.1,Historical,False,Altre
+1522,Kozhikode,1995,1860432.5,Historical,False,Altre
+1523,Kozhikode,2000,2317498.0,Historical,False,Altre
+1524,Kozhikode,2005,2770266.2,Historical,False,Altre
+1525,Kozhikode,2010,2826992.0,Historical,False,Altre
+1526,Kozhikode,2015,3874719.2,Historical,False,Altre
+1527,Kozhikode,2020,5869528.0,Historical,False,Altre
+1528,Kozhikode,2025,6123872.0,Projected,False,Altre
+1529,Kozhikode,2030,6430980.0,Projected,False,Altre
+1530,Kozhikode,2035,6738070.0,Projected,False,Altre
+1531,Kozhikode,2040,6933048.0,Projected,False,Altre
+1532,Kozhikode,2045,7039212.0,Projected,False,Altre
+1533,Kozhikode,2050,7104281.0,Projected,False,Altre
+1534,Kozhikode,2055,7130986.0,Projected,False,Altre
+1535,Kozhikode,2060,7123536.0,Projected,False,Altre
+1536,Kozhikode,2065,7102603.0,Projected,False,Altre
+1537,Kozhikode,2070,7046391.0,Projected,False,Altre
+1538,Kozhikode,2075,6975002.0,Projected,False,Altre
+1539,Kozhikode,2080,6873244.0,Projected,False,Altre
+1540,Kozhikode,2085,6730701.0,Projected,False,Altre
+1541,Kozhikode,2090,6603654.0,Projected,False,Altre
+1542,Kozhikode,2095,6446918.0,Projected,False,Altre
+1543,Kozhikode,2100,6249845.0,Projected,False,Altre
+1544,Kuala Lumpur,1950,65710.52,Historical,False,Altre
+1545,Kuala Lumpur,1955,77932.71,Historical,False,Altre
+1546,Kuala Lumpur,1960,92435.18,Historical,False,Altre
+1547,Kuala Lumpur,1965,109645.24,Historical,False,Altre
+1548,Kuala Lumpur,1970,126522.266,Historical,False,Altre
+1549,Kuala Lumpur,1975,170776.58,Historical,False,Altre
+1550,Kuala Lumpur,1980,707135.3,Historical,False,Altre
+1551,Kuala Lumpur,1985,1268549.9,Historical,False,Altre
+1552,Kuala Lumpur,1990,2154831.0,Historical,False,Altre
+1553,Kuala Lumpur,1995,2855928.8,Historical,False,Altre
+1554,Kuala Lumpur,2000,4143915.0,Historical,False,Altre
+1555,Kuala Lumpur,2005,4854180.5,Historical,False,Altre
+1556,Kuala Lumpur,2010,5655509.5,Historical,False,Altre
+1557,Kuala Lumpur,2015,6660560.0,Historical,False,Altre
+1558,Kuala Lumpur,2020,7863028.5,Historical,False,Altre
+1559,Kuala Lumpur,2025,8443731.0,Projected,False,Altre
+1560,Kuala Lumpur,2030,9052302.0,Projected,False,Altre
+1561,Kuala Lumpur,2035,9559362.0,Projected,False,Altre
+1562,Kuala Lumpur,2040,9984498.0,Projected,False,Altre
+1563,Kuala Lumpur,2045,10338659.0,Projected,False,Altre
+1564,Kuala Lumpur,2050,10627280.0,Projected,False,Altre
+1565,Kuala Lumpur,2055,10865120.0,Projected,False,Altre
+1566,Kuala Lumpur,2060,11053469.0,Projected,False,Altre
+1567,Kuala Lumpur,2065,11174594.0,Projected,False,Altre
+1568,Kuala Lumpur,2070,11245316.0,Projected,False,Altre
+1569,Kuala Lumpur,2075,11285210.0,Projected,False,Altre
+1570,Kuala Lumpur,2080,11278217.0,Projected,False,Altre
+1571,Kuala Lumpur,2085,11228920.0,Projected,False,Altre
+1572,Kuala Lumpur,2090,11154194.0,Projected,False,Altre
+1573,Kuala Lumpur,2095,11061300.0,Projected,False,Altre
+1574,Kuala Lumpur,2100,10966049.0,Projected,False,Altre
+1575,Lagos,1950,644123.8,Historical,False,Altre
+1576,Lagos,1955,869404.3,Historical,False,Altre
+1577,Lagos,1960,1249221.8,Historical,False,Altre
+1578,Lagos,1965,1685634.2,Historical,False,Altre
+1579,Lagos,1970,2006110.5,Historical,False,Altre
+1580,Lagos,1975,2612450.2,Historical,False,Altre
+1581,Lagos,1980,3414699.5,Historical,False,Altre
+1582,Lagos,1985,4486575.0,Historical,False,Altre
+1583,Lagos,1990,5762979.5,Historical,False,Altre
+1584,Lagos,1995,6887199.5,Historical,False,Altre
+1585,Lagos,2000,7908961.5,Historical,False,Altre
+1586,Lagos,2005,9007119.0,Historical,False,Altre
+1587,Lagos,2010,10133104.0,Historical,False,Altre
+1588,Lagos,2015,11091934.0,Historical,False,Altre
+1589,Lagos,2020,12012080.0,Historical,False,Altre
+1590,Lagos,2025,12791699.0,Projected,False,Altre
+1591,Lagos,2030,13616401.0,Projected,False,Altre
+1592,Lagos,2035,14323912.0,Projected,False,Altre
+1593,Lagos,2040,15021582.0,Projected,False,Altre
+1594,Lagos,2045,15619655.0,Projected,False,Altre
+1595,Lagos,2050,16180326.0,Projected,False,Altre
+1596,Lagos,2055,16629614.0,Projected,False,Altre
+1597,Lagos,2060,17030374.0,Projected,False,Altre
+1598,Lagos,2065,17370764.0,Projected,False,Altre
+1599,Lagos,2070,17625454.0,Projected,False,Altre
+1600,Lagos,2075,17839486.0,Projected,False,Altre
+1601,Lagos,2080,17985354.0,Projected,False,Altre
+1602,Lagos,2085,18067682.0,Projected,False,Altre
+1603,Lagos,2090,18047134.0,Projected,False,Altre
+1604,Lagos,2095,18018470.0,Projected,False,Altre
+1605,Lagos,2100,17919342.0,Projected,False,Altre
+1606,Lahore,1950,1650411.5,Historical,False,Altre
+1607,Lahore,1955,1965236.6,Historical,False,Altre
+1608,Lahore,1960,2405311.8,Historical,False,Altre
+1609,Lahore,1965,2943272.2,Historical,False,Altre
+1610,Lahore,1970,3600469.5,Historical,False,Altre
+1611,Lahore,1975,4402766.5,Historical,False,Altre
+1612,Lahore,1980,5082999.0,Historical,False,Altre
+1613,Lahore,1985,5632844.5,Historical,False,Altre
+1614,Lahore,1990,6218992.5,Historical,False,Altre
+1615,Lahore,1995,7095320.5,Historical,False,Altre
+1616,Lahore,2000,7978804.5,Historical,False,Altre
+1617,Lahore,2005,9122097.0,Historical,False,Altre
+1618,Lahore,2010,10518158.0,Historical,False,Altre
+1619,Lahore,2015,11828766.0,Historical,False,Altre
+1620,Lahore,2020,14024855.0,Historical,False,Altre
+1621,Lahore,2025,15156430.0,Projected,False,Altre
+1622,Lahore,2030,16286222.0,Projected,False,Altre
+1623,Lahore,2035,17350160.0,Projected,False,Altre
+1624,Lahore,2040,18484796.0,Projected,False,Altre
+1625,Lahore,2045,19473014.0,Projected,False,Altre
+1626,Lahore,2050,20388442.0,Projected,False,Altre
+1627,Lahore,2055,21145210.0,Projected,False,Altre
+1628,Lahore,2060,21885754.0,Projected,False,Altre
+1629,Lahore,2065,22568280.0,Projected,False,Altre
+1630,Lahore,2070,23174968.0,Projected,False,Altre
+1631,Lahore,2075,23701542.0,Projected,False,Altre
+1632,Lahore,2080,24078966.0,Projected,False,Altre
+1633,Lahore,2085,24370098.0,Projected,False,Altre
+1634,Lahore,2090,24547710.0,Projected,False,Altre
+1635,Lahore,2095,24726042.0,Projected,False,Altre
+1636,Lahore,2100,24760726.0,Projected,False,Altre
+1637,Lima,1950,1129568.9,Historical,False,Altre
+1638,Lima,1955,1426520.8,Historical,False,Altre
+1639,Lima,1960,1801705.1,Historical,False,Altre
+1640,Lima,1965,2275779.5,Historical,False,Altre
+1641,Lima,1970,2874837.2,Historical,False,Altre
+1642,Lima,1975,3519785.2,Historical,False,Altre
+1643,Lima,1980,4207147.0,Historical,False,Altre
+1644,Lima,1985,4831357.5,Historical,False,Altre
+1645,Lima,1990,5487000.0,Historical,False,Altre
+1646,Lima,1995,6272844.5,Historical,False,Altre
+1647,Lima,2000,6991684.5,Historical,False,Altre
+1648,Lima,2005,7802098.5,Historical,False,Altre
+1649,Lima,2010,8532370.0,Historical,False,Altre
+1650,Lima,2015,9288321.0,Historical,False,Altre
+1651,Lima,2020,10036608.0,Historical,False,Altre
+1652,Lima,2025,10580241.0,Projected,False,Altre
+1653,Lima,2030,11145021.0,Projected,False,Altre
+1654,Lima,2035,11565535.0,Projected,False,Altre
+1655,Lima,2040,11928951.0,Projected,False,Altre
+1656,Lima,2045,12183355.0,Projected,False,Altre
+1657,Lima,2050,12358372.0,Projected,False,Altre
+1658,Lima,2055,12527357.0,Projected,False,Altre
+1659,Lima,2060,12618369.0,Projected,False,Altre
+1660,Lima,2065,12681883.0,Projected,False,Altre
+1661,Lima,2070,12685808.0,Projected,False,Altre
+1662,Lima,2075,12675010.0,Projected,False,Altre
+1663,Lima,2080,12609283.0,Projected,False,Altre
+1664,Lima,2085,12512009.0,Projected,False,Altre
+1665,Lima,2090,12379808.0,Projected,False,Altre
+1666,Lima,2095,12221247.0,Projected,False,Altre
+1667,Lima,2100,12043086.0,Projected,False,Altre
+1668,London,1950,7914931.5,Historical,False,Altre
+1669,London,1955,7864240.0,Historical,False,Altre
+1670,London,1960,8032551.5,Historical,False,Altre
+1671,London,1965,7950806.0,Historical,False,Altre
+1672,London,1970,7654894.5,Historical,False,Altre
+1673,London,1975,7369841.5,Historical,False,Altre
+1674,London,1980,7026099.0,Historical,False,Altre
+1675,London,1985,7030289.5,Historical,False,Altre
+1676,London,1990,7140652.5,Historical,False,Altre
+1677,London,1995,7388278.5,Historical,False,Altre
+1678,London,2000,7654553.5,Historical,False,Altre
+1679,London,2005,7947720.0,Historical,False,Altre
+1680,London,2010,8597262.0,Historical,False,Altre
+1681,London,2015,9274623.0,Historical,False,Altre
+1682,London,2020,9991400.0,Historical,False,Altre
+1683,London,2025,10416420.0,Projected,False,Altre
+1684,London,2030,10766831.0,Projected,False,Altre
+1685,London,2035,11048048.0,Projected,False,Altre
+1686,London,2040,11387886.0,Projected,False,Altre
+1687,London,2045,11670188.0,Projected,False,Altre
+1688,London,2050,11868905.0,Projected,False,Altre
+1689,London,2055,12029583.0,Projected,False,Altre
+1690,London,2060,12129162.0,Projected,False,Altre
+1691,London,2065,12218868.0,Projected,False,Altre
+1692,London,2070,12299056.0,Projected,False,Altre
+1693,London,2075,12371338.0,Projected,False,Altre
+1694,London,2080,12423679.0,Projected,False,Altre
+1695,London,2085,12448603.0,Projected,False,Altre
+1696,London,2090,12450051.0,Projected,False,Altre
+1697,London,2095,12421273.0,Projected,False,Altre
+1698,London,2100,12373045.0,Projected,False,Altre
+1699,Los Angeles,1950,3970347.5,Historical,False,Altre
+1700,Los Angeles,1955,4720742.0,Historical,False,Altre
+1701,Los Angeles,1960,5767050.0,Historical,False,Altre
+1702,Los Angeles,1965,6613215.5,Historical,False,Altre
+1703,Los Angeles,1970,7373239.0,Historical,False,Altre
+1704,Los Angeles,1975,7717837.5,Historical,False,Altre
+1705,Los Angeles,1980,8205671.0,Historical,False,Altre
+1706,Los Angeles,1985,9268829.0,Historical,False,Altre
+1707,Los Angeles,1990,10244444.0,Historical,False,Altre
+1708,Los Angeles,1995,10701394.0,Historical,False,Altre
+1709,Los Angeles,2000,11195626.0,Historical,False,Altre
+1710,Los Angeles,2005,11410739.0,Historical,False,Altre
+1711,Los Angeles,2010,11715021.0,Historical,False,Altre
+1712,Los Angeles,2015,12106181.0,Historical,False,Altre
+1713,Los Angeles,2020,12491491.0,Historical,False,Altre
+1714,Los Angeles,2025,12740420.0,Projected,False,Altre
+1715,Los Angeles,2030,13069762.0,Projected,False,Altre
+1716,Los Angeles,2035,13307551.0,Projected,False,Altre
+1717,Los Angeles,2040,13510919.0,Projected,False,Altre
+1718,Los Angeles,2045,13744315.0,Projected,False,Altre
+1719,Los Angeles,2050,13862284.0,Projected,False,Altre
+1720,Los Angeles,2055,13963014.0,Projected,False,Altre
+1721,Los Angeles,2060,14064264.0,Projected,False,Altre
+1722,Los Angeles,2065,14154737.0,Projected,False,Altre
+1723,Los Angeles,2070,14266322.0,Projected,False,Altre
+1724,Los Angeles,2075,14375367.0,Projected,False,Altre
+1725,Los Angeles,2080,14454430.0,Projected,False,Altre
+1726,Los Angeles,2085,14520285.0,Projected,False,Altre
+1727,Los Angeles,2090,14580984.0,Projected,False,Altre
+1728,Los Angeles,2095,14647244.0,Projected,False,Altre
+1729,Los Angeles,2100,14691862.0,Projected,False,Altre
+1730,Luanda,2010,3544234.8,Historical,False,Altre
+1731,Luanda,2015,7109333.0,Historical,False,Altre
+1732,Luanda,2020,9775496.0,Historical,False,Altre
+1733,Luanda,2025,11370127.0,Projected,False,Altre
+1734,Luanda,2030,13134985.0,Projected,False,Altre
+1735,Luanda,2035,14877315.0,Projected,False,Altre
+1736,Luanda,2040,16807302.0,Projected,False,Altre
+1737,Luanda,2045,18523726.0,Projected,False,Altre
+1738,Luanda,2050,20286118.0,Projected,False,Altre
+1739,Luanda,2055,21871694.0,Projected,False,Altre
+1740,Luanda,2060,23473248.0,Projected,False,Altre
+1741,Luanda,2065,24835972.0,Projected,False,Altre
+1742,Luanda,2070,26221220.0,Projected,False,Altre
+1743,Luanda,2075,27316240.0,Projected,False,Altre
+1744,Luanda,2080,28380300.0,Projected,False,Altre
+1745,Luanda,2085,29096920.0,Projected,False,Altre
+1746,Luanda,2090,29751458.0,Projected,False,Altre
+1747,Luanda,2095,30196692.0,Projected,False,Altre
+1748,Luanda,2100,30650164.0,Projected,False,Altre
+1749,Lucknow,1950,857437.4,Historical,False,Altre
+1750,Lucknow,1955,976718.0,Historical,False,Altre
+1751,Lucknow,1960,1110977.8,Historical,False,Altre
+1752,Lucknow,1965,1222812.4,Historical,False,Altre
+1753,Lucknow,1970,1343871.8,Historical,False,Altre
+1754,Lucknow,1975,1474430.4,Historical,False,Altre
+1755,Lucknow,1980,1590248.2,Historical,False,Altre
+1756,Lucknow,1985,1889281.8,Historical,False,Altre
+1757,Lucknow,1990,2313062.5,Historical,False,Altre
+1758,Lucknow,1995,2746494.2,Historical,False,Altre
+1759,Lucknow,2000,3199764.5,Historical,False,Altre
+1760,Lucknow,2005,3667177.0,Historical,False,Altre
+1761,Lucknow,2010,4204363.5,Historical,False,Altre
+1762,Lucknow,2015,4617954.5,Historical,False,Altre
+1763,Lucknow,2020,4808777.5,Historical,False,Altre
+1764,Lucknow,2025,5052444.0,Projected,False,Altre
+1765,Lucknow,2030,5227702.0,Projected,False,Altre
+1766,Lucknow,2035,5392874.0,Projected,False,Altre
+1767,Lucknow,2040,5534515.0,Projected,False,Altre
+1768,Lucknow,2045,5627077.0,Projected,False,Altre
+1769,Lucknow,2050,5689737.0,Projected,False,Altre
+1770,Lucknow,2055,5732959.0,Projected,False,Altre
+1771,Lucknow,2060,5741910.0,Projected,False,Altre
+1772,Lucknow,2065,5748598.0,Projected,False,Altre
+1773,Lucknow,2070,5726733.0,Projected,False,Altre
+1774,Lucknow,2075,5686779.0,Projected,False,Altre
+1775,Lucknow,2080,5623105.0,Projected,False,Altre
+1776,Lucknow,2085,5546262.0,Projected,False,Altre
+1777,Lucknow,2090,5453661.0,Projected,False,Altre
+1778,Lucknow,2095,5354723.0,Projected,False,Altre
+1779,Lucknow,2100,5249757.0,Projected,False,Altre
+1780,Madrid,1950,1603482.5,Historical,False,Altre
+1781,Madrid,1955,1800414.5,Historical,False,Altre
+1782,Madrid,1960,2021493.6,Historical,False,Altre
+1783,Madrid,1965,2341906.0,Historical,False,Altre
+1784,Madrid,1970,2713012.5,Historical,False,Altre
+1785,Madrid,1975,2951852.2,Historical,False,Altre
+1786,Madrid,1980,3248763.0,Historical,False,Altre
+1787,Madrid,1985,3359137.8,Historical,False,Altre
+1788,Madrid,1990,3410930.2,Historical,False,Altre
+1789,Madrid,1995,3623276.8,Historical,False,Altre
+1790,Madrid,2000,3920824.0,Historical,False,Altre
+1791,Madrid,2005,4251731.0,Historical,False,Altre
+1792,Madrid,2010,4586097.0,Historical,False,Altre
+1793,Madrid,2015,5001339.5,Historical,False,Altre
+1794,Madrid,2020,5489078.5,Historical,False,Altre
+1795,Madrid,2025,5583601.0,Projected,False,Altre
+1796,Madrid,2030,5624369.0,Projected,False,Altre
+1797,Madrid,2035,5639926.0,Projected,False,Altre
+1798,Madrid,2040,5641813.0,Projected,False,Altre
+1799,Madrid,2045,5629194.0,Projected,False,Altre
+1800,Madrid,2050,5588668.0,Projected,False,Altre
+1801,Madrid,2055,5531957.0,Projected,False,Altre
+1802,Madrid,2060,5431938.0,Projected,False,Altre
+1803,Madrid,2065,5313980.0,Projected,False,Altre
+1804,Madrid,2070,5204409.0,Projected,False,Altre
+1805,Madrid,2075,5086963.0,Projected,False,Altre
+1806,Madrid,2080,5007681.0,Projected,False,Altre
+1807,Madrid,2085,4927078.0,Projected,False,Altre
+1808,Madrid,2090,4857262.0,Projected,False,Altre
+1809,Madrid,2095,4775996.0,Projected,False,Altre
+1810,Madrid,2100,4695412.0,Projected,False,Altre
+1811,Manila,1950,2598212.8,Historical,False,Altre
+1812,Manila,1955,3374787.2,Historical,False,Altre
+1813,Manila,1960,4383354.0,Historical,False,Altre
+1814,Manila,1965,5366810.0,Historical,False,Altre
+1815,Manila,1970,6570166.5,Historical,False,Altre
+1816,Manila,1975,8329012.5,Historical,False,Altre
+1817,Manila,1980,9884349.0,Historical,False,Altre
+1818,Manila,1985,11682238.0,Historical,False,Altre
+1819,Manila,1990,13905472.0,Historical,False,Altre
+1820,Manila,1995,16293501.0,Historical,False,Altre
+1821,Manila,2000,17799064.0,Historical,False,Altre
+1822,Manila,2005,19347220.0,Historical,False,Altre
+1823,Manila,2010,21072116.0,Historical,False,Altre
+1824,Manila,2015,22677352.0,Historical,False,Altre
+1825,Manila,2020,24013676.0,Historical,False,Altre
+1826,Manila,2025,24735304.0,Projected,False,Altre
+1827,Manila,2030,25527970.0,Projected,False,Altre
+1828,Manila,2035,26161704.0,Projected,False,Altre
+1829,Manila,2040,26667638.0,Projected,False,Altre
+1830,Manila,2045,27008216.0,Projected,False,Altre
+1831,Manila,2050,27119826.0,Projected,False,Altre
+1832,Manila,2055,27088308.0,Projected,False,Altre
+1833,Manila,2060,26890914.0,Projected,False,Altre
+1834,Manila,2065,26614288.0,Projected,False,Altre
+1835,Manila,2070,26240124.0,Projected,False,Altre
+1836,Manila,2075,25827618.0,Projected,False,Altre
+1837,Manila,2080,25258514.0,Projected,False,Altre
+1838,Manila,2085,24591724.0,Projected,False,Altre
+1839,Manila,2090,23845472.0,Projected,False,Altre
+1840,Manila,2095,23131024.0,Projected,False,Altre
+1841,Manila,2100,22412670.0,Projected,False,Altre
+1842,Mashhad,1950,409315.66,Historical,False,Altre
+1843,Mashhad,1955,503034.66,Historical,False,Altre
+1844,Mashhad,1960,635563.5,Historical,False,Altre
+1845,Mashhad,1965,828572.75,Historical,False,Altre
+1846,Mashhad,1970,1046828.7,Historical,False,Altre
+1847,Mashhad,1975,1322467.4,Historical,False,Altre
+1848,Mashhad,1980,1705166.0,Historical,False,Altre
+1849,Mashhad,1985,2346990.0,Historical,False,Altre
+1850,Mashhad,1990,2928611.2,Historical,False,Altre
+1851,Mashhad,1995,3147396.2,Historical,False,Altre
+1852,Mashhad,2000,3470089.0,Historical,False,Altre
+1853,Mashhad,2005,3909114.0,Historical,False,Altre
+1854,Mashhad,2010,4394362.5,Historical,False,Altre
+1855,Mashhad,2015,4800800.5,Historical,False,Altre
+1856,Mashhad,2020,5199411.5,Historical,False,Altre
+1857,Mashhad,2025,5398248.0,Projected,False,Altre
+1858,Mashhad,2030,5493708.0,Projected,False,Altre
+1859,Mashhad,2035,5561925.0,Projected,False,Altre
+1860,Mashhad,2040,5621036.0,Projected,False,Altre
+1861,Mashhad,2045,5660248.0,Projected,False,Altre
+1862,Mashhad,2050,5669798.0,Projected,False,Altre
+1863,Mashhad,2055,5669414.0,Projected,False,Altre
+1864,Mashhad,2060,5615525.0,Projected,False,Altre
+1865,Mashhad,2065,5556540.0,Projected,False,Altre
+1866,Mashhad,2070,5460490.0,Projected,False,Altre
+1867,Mashhad,2075,5361803.0,Projected,False,Altre
+1868,Mashhad,2080,5257455.0,Projected,False,Altre
+1869,Mashhad,2085,5152207.0,Projected,False,Altre
+1870,Mashhad,2090,5059445.0,Projected,False,Altre
+1871,Mashhad,2095,4958724.0,Projected,False,Altre
+1872,Mashhad,2100,4864501.0,Projected,False,Altre
+1873,Medan,1950,584578.1,Historical,False,Altre
+1874,Medan,1955,717248.0,Historical,False,Altre
+1875,Medan,1960,904275.5,Historical,False,Altre
+1876,Medan,1965,1070206.5,Historical,False,Altre
+1877,Medan,1970,1265805.5,Historical,False,Altre
+1878,Medan,1975,1695924.4,Historical,False,Altre
+1879,Medan,1980,2315884.5,Historical,False,Altre
+1880,Medan,1985,2639171.5,Historical,False,Altre
+1881,Medan,1990,2960206.5,Historical,False,Altre
+1882,Medan,1995,3167483.5,Historical,False,Altre
+1883,Medan,2000,3393065.8,Historical,False,Altre
+1884,Medan,2005,3593217.0,Historical,False,Altre
+1885,Medan,2010,3858186.2,Historical,False,Altre
+1886,Medan,2015,4084019.0,Historical,False,Altre
+1887,Medan,2020,4231148.0,Historical,False,Altre
+1888,Medan,2025,4245895.0,Projected,False,Altre
+1889,Medan,2030,4259713.0,Projected,False,Altre
+1890,Medan,2035,4248858.0,Projected,False,Altre
+1891,Medan,2040,4217646.0,Projected,False,Altre
+1892,Medan,2045,4173883.0,Projected,False,Altre
+1893,Medan,2050,4102926.0,Projected,False,Altre
+1894,Medan,2055,4034086.0,Projected,False,Altre
+1895,Medan,2060,3948489.0,Projected,False,Altre
+1896,Medan,2065,3870579.0,Projected,False,Altre
+1897,Medan,2070,3784729.0,Projected,False,Altre
+1898,Medan,2075,3683790.0,Projected,False,Altre
+1899,Medan,2080,3599439.0,Projected,False,Altre
+1900,Medan,2085,3518864.0,Projected,False,Altre
+1901,Medan,2090,3441916.0,Projected,False,Altre
+1902,Medan,2095,3345658.0,Projected,False,Altre
+1903,Medan,2100,3269972.0,Projected,False,Altre
+1904,Mexico City,1950,3685043.5,Historical,False,Altre
+1905,Mexico City,1955,4511908.0,Historical,False,Altre
+1906,Mexico City,1960,5699547.0,Historical,False,Altre
+1907,Mexico City,1965,7198498.0,Historical,False,Altre
+1908,Mexico City,1970,9089348.0,Historical,False,Altre
+1909,Mexico City,1975,11119402.0,Historical,False,Altre
+1910,Mexico City,1980,13216145.0,Historical,False,Altre
+1911,Mexico City,1985,14354636.0,Historical,False,Altre
+1912,Mexico City,1990,15602020.0,Historical,False,Altre
+1913,Mexico City,1995,16617208.0,Historical,False,Altre
+1914,Mexico City,2000,17598162.0,Historical,False,Altre
+1915,Mexico City,2005,17873392.0,Historical,False,Altre
+1916,Mexico City,2010,18329146.0,Historical,False,Altre
+1917,Mexico City,2015,18955464.0,Historical,False,Altre
+1918,Mexico City,2020,17610488.0,Historical,False,Altre
+1919,Mexico City,2025,17734212.0,Projected,False,Altre
+1920,Mexico City,2030,17829110.0,Projected,False,Altre
+1921,Mexico City,2035,17908986.0,Projected,False,Altre
+1922,Mexico City,2040,17882166.0,Projected,False,Altre
+1923,Mexico City,2045,17834796.0,Projected,False,Altre
+1924,Mexico City,2050,17678778.0,Projected,False,Altre
+1925,Mexico City,2055,17494202.0,Projected,False,Altre
+1926,Mexico City,2060,17222090.0,Projected,False,Altre
+1927,Mexico City,2065,16940044.0,Projected,False,Altre
+1928,Mexico City,2070,16585882.0,Projected,False,Altre
+1929,Mexico City,2075,16252526.0,Projected,False,Altre
+1930,Mexico City,2080,15859496.0,Projected,False,Altre
+1931,Mexico City,2085,15470694.0,Projected,False,Altre
+1932,Mexico City,2090,15030632.0,Projected,False,Altre
+1933,Mexico City,2095,14610970.0,Projected,False,Altre
+1934,Mexico City,2100,14159158.0,Projected,False,Altre
+1935,Moscow,1950,5532567.5,Historical,False,Altre
+1936,Moscow,1955,6001822.5,Historical,False,Altre
+1937,Moscow,1960,6690897.5,Historical,False,Altre
+1938,Moscow,1965,7253587.5,Historical,False,Altre
+1939,Moscow,1970,7862350.5,Historical,False,Altre
+1940,Moscow,1975,8520842.0,Historical,False,Altre
+1941,Moscow,1980,9107571.0,Historical,False,Altre
+1942,Moscow,1985,9678610.0,Historical,False,Altre
+1943,Moscow,1990,10169614.0,Historical,False,Altre
+1944,Moscow,1995,10386424.0,Historical,False,Altre
+1945,Moscow,2000,11194627.0,Historical,False,Altre
+1946,Moscow,2005,11992017.0,Historical,False,Altre
+1947,Moscow,2010,12790165.0,Historical,False,Altre
+1948,Moscow,2015,13480234.0,Historical,False,Altre
+1949,Moscow,2020,14268411.0,Historical,False,Altre
+1950,Moscow,2025,14524753.0,Projected,False,Altre
+1951,Moscow,2030,14757838.0,Projected,False,Altre
+1952,Moscow,2035,14916404.0,Projected,False,Altre
+1953,Moscow,2040,15120917.0,Projected,False,Altre
+1954,Moscow,2045,15310168.0,Projected,False,Altre
+1955,Moscow,2050,15521567.0,Projected,False,Altre
+1956,Moscow,2055,15648271.0,Projected,False,Altre
+1957,Moscow,2060,15732793.0,Projected,False,Altre
+1958,Moscow,2065,15782253.0,Projected,False,Altre
+1959,Moscow,2070,15848776.0,Projected,False,Altre
+1960,Moscow,2075,15892752.0,Projected,False,Altre
+1961,Moscow,2080,15988659.0,Projected,False,Altre
+1962,Moscow,2085,16096870.0,Projected,False,Altre
+1963,Moscow,2090,16198410.0,Projected,False,Altre
+1964,Moscow,2095,16261738.0,Projected,False,Altre
+1965,Moscow,2100,16310123.0,Projected,False,Altre
+1966,Mumbai,1950,3773981.5,Historical,False,Altre
+1967,Mumbai,1955,4435848.0,Historical,False,Altre
+1968,Mumbai,1960,5206224.0,Historical,False,Altre
+1969,Mumbai,1965,6100950.0,Historical,False,Altre
+1970,Mumbai,1970,7138642.0,Historical,False,Altre
+1971,Mumbai,1975,8338773.5,Historical,False,Altre
+1972,Mumbai,1980,9784903.0,Historical,False,Altre
+1973,Mumbai,1985,11203457.0,Historical,False,Altre
+1974,Mumbai,1990,12791412.0,Historical,False,Altre
+1975,Mumbai,1995,14384595.0,Historical,False,Altre
+1976,Mumbai,2000,15952862.0,Historical,False,Altre
+1977,Mumbai,2005,16839794.0,Historical,False,Altre
+1978,Mumbai,2010,17674046.0,Historical,False,Altre
+1979,Mumbai,2015,18336778.0,Historical,False,Altre
+1980,Mumbai,2020,19327768.0,Historical,False,Altre
+1981,Mumbai,2025,20203056.0,Projected,False,Altre
+1982,Mumbai,2030,21114848.0,Projected,False,Altre
+1983,Mumbai,2035,21817468.0,Projected,False,Altre
+1984,Mumbai,2040,22373022.0,Projected,False,Altre
+1985,Mumbai,2045,22797262.0,Projected,False,Altre
+1986,Mumbai,2050,23059150.0,Projected,False,Altre
+1987,Mumbai,2055,23245632.0,Projected,False,Altre
+1988,Mumbai,2060,23320016.0,Projected,False,Altre
+1989,Mumbai,2065,23337876.0,Projected,False,Altre
+1990,Mumbai,2070,23239820.0,Projected,False,Altre
+1991,Mumbai,2075,23090140.0,Projected,False,Altre
+1992,Mumbai,2080,22849170.0,Projected,False,Altre
+1993,Mumbai,2085,22568336.0,Projected,False,Altre
+1994,Mumbai,2090,22233920.0,Projected,False,Altre
+1995,Mumbai,2095,21878414.0,Projected,False,Altre
+1996,Mumbai,2100,21506330.0,Projected,False,Altre
+1997,Nagoya,1950,2298594.5,Historical,False,Altre
+1998,Nagoya,1955,2828849.8,Historical,False,Altre
+1999,Nagoya,1960,3591643.0,Historical,False,Altre
+2000,Nagoya,1965,4559233.0,Historical,False,Altre
+2001,Nagoya,1970,4946881.5,Historical,False,Altre
+2002,Nagoya,1975,5365961.5,Historical,False,Altre
+2003,Nagoya,1980,5790846.5,Historical,False,Altre
+2004,Nagoya,1985,5907119.5,Historical,False,Altre
+2005,Nagoya,1990,6199565.0,Historical,False,Altre
+2006,Nagoya,1995,6570014.0,Historical,False,Altre
+2007,Nagoya,2000,6506286.0,Historical,False,Altre
+2008,Nagoya,2005,6686843.0,Historical,False,Altre
+2009,Nagoya,2010,6826195.5,Historical,False,Altre
+2010,Nagoya,2015,7037741.5,Historical,False,Altre
+2011,Nagoya,2020,7282018.5,Historical,False,Altre
+2012,Nagoya,2025,7146160.0,Projected,False,Altre
+2013,Nagoya,2030,6999662.0,Projected,False,Altre
+2014,Nagoya,2035,6829816.0,Projected,False,Altre
+2015,Nagoya,2040,6659893.0,Projected,False,Altre
+2016,Nagoya,2045,6459760.0,Projected,False,Altre
+2017,Nagoya,2050,6292819.0,Projected,False,Altre
+2018,Nagoya,2055,6069001.0,Projected,False,Altre
+2019,Nagoya,2060,5838387.0,Projected,False,Altre
+2020,Nagoya,2065,5646116.0,Projected,False,Altre
+2021,Nagoya,2070,5392775.0,Projected,False,Altre
+2022,Nagoya,2075,5178673.0,Projected,False,Altre
+2023,Nagoya,2080,5030156.0,Projected,False,Altre
+2024,Nagoya,2085,4890797.0,Projected,False,Altre
+2025,Nagoya,2090,4752847.0,Projected,False,Altre
+2026,Nagoya,2095,4614798.0,Projected,False,Altre
+2027,Nagoya,2100,4507729.0,Projected,False,Altre
+2028,Nairobi,1950,126832.4,Historical,False,Altre
+2029,Nairobi,1955,165856.78,Historical,False,Altre
+2030,Nairobi,1960,230087.23,Historical,False,Altre
+2031,Nairobi,1965,318055.1,Historical,False,Altre
+2032,Nairobi,1970,426145.5,Historical,False,Altre
+2033,Nairobi,1975,538320.8,Historical,False,Altre
+2034,Nairobi,1980,769288.8,Historical,False,Altre
+2035,Nairobi,1985,1084164.2,Historical,False,Altre
+2036,Nairobi,1990,1466812.0,Historical,False,Altre
+2037,Nairobi,1995,1973870.6,Historical,False,Altre
+2038,Nairobi,2000,2580212.0,Historical,False,Altre
+2039,Nairobi,2005,3134698.8,Historical,False,Altre
+2040,Nairobi,2010,3779199.8,Historical,False,Altre
+2041,Nairobi,2015,4674236.5,Historical,False,Altre
+2042,Nairobi,2020,5592420.5,Historical,False,Altre
+2043,Nairobi,2025,6134334.0,Projected,False,Altre
+2044,Nairobi,2030,6686404.0,Projected,False,Altre
+2045,Nairobi,2035,7213354.0,Projected,False,Altre
+2046,Nairobi,2040,7686583.0,Projected,False,Altre
+2047,Nairobi,2045,8086872.0,Projected,False,Altre
+2048,Nairobi,2050,8514575.0,Projected,False,Altre
+2049,Nairobi,2055,8804697.0,Projected,False,Altre
+2050,Nairobi,2060,9078081.0,Projected,False,Altre
+2051,Nairobi,2065,9296871.0,Projected,False,Altre
+2052,Nairobi,2070,9496040.0,Projected,False,Altre
+2053,Nairobi,2075,9638556.0,Projected,False,Altre
+2054,Nairobi,2080,9719831.0,Projected,False,Altre
+2055,Nairobi,2085,9802773.0,Projected,False,Altre
+2056,Nairobi,2090,9852075.0,Projected,False,Altre
+2057,Nairobi,2095,9876681.0,Projected,False,Altre
+2058,Nairobi,2100,9869714.0,Projected,False,Altre
+2059,Nanjing,1950,999749.06,Historical,False,Altre
+2060,Nanjing,1955,1097089.8,Historical,False,Altre
+2061,Nanjing,1960,1202384.8,Historical,False,Altre
+2062,Nanjing,1965,1315653.1,Historical,False,Altre
+2063,Nanjing,1970,1476666.8,Historical,False,Altre
+2064,Nanjing,1975,1609060.0,Historical,False,Altre
+2065,Nanjing,1980,1727886.4,Historical,False,Altre
+2066,Nanjing,1985,2055980.9,Historical,False,Altre
+2067,Nanjing,1990,2767611.8,Historical,False,Altre
+2068,Nanjing,1995,3298685.2,Historical,False,Altre
+2069,Nanjing,2000,3897971.8,Historical,False,Altre
+2070,Nanjing,2005,4520418.0,Historical,False,Altre
+2071,Nanjing,2010,5224357.0,Historical,False,Altre
+2072,Nanjing,2015,5942176.0,Historical,False,Altre
+2073,Nanjing,2020,6794097.0,Historical,False,Altre
+2074,Nanjing,2025,6800676.0,Projected,False,Altre
+2075,Nanjing,2030,6767236.0,Projected,False,Altre
+2076,Nanjing,2035,6696425.0,Projected,False,Altre
+2077,Nanjing,2040,6599197.0,Projected,False,Altre
+2078,Nanjing,2045,6484205.0,Projected,False,Altre
+2079,Nanjing,2050,6316819.0,Projected,False,Altre
+2080,Nanjing,2055,6115658.0,Projected,False,Altre
+2081,Nanjing,2060,5859816.0,Projected,False,Altre
+2082,Nanjing,2065,5586437.0,Projected,False,Altre
+2083,Nanjing,2070,5289620.0,Projected,False,Altre
+2084,Nanjing,2075,5030409.0,Projected,False,Altre
+2085,Nanjing,2080,4757722.0,Projected,False,Altre
+2086,Nanjing,2085,4493999.0,Projected,False,Altre
+2087,Nanjing,2090,4241187.0,Projected,False,Altre
+2088,Nanjing,2095,3961254.0,Projected,False,Altre
+2089,Nanjing,2100,3728617.0,Projected,False,Altre
+2090,New Delhi,1950,2432257.0,Historical,False,New Delhi
+2091,New Delhi,1955,3043732.5,Historical,False,New Delhi
+2092,New Delhi,1960,3686063.0,Historical,False,New Delhi
+2093,New Delhi,1965,4457049.5,Historical,False,New Delhi
+2094,New Delhi,1970,5215135.0,Historical,False,New Delhi
+2095,New Delhi,1975,6091891.5,Historical,False,New Delhi
+2096,New Delhi,1980,7392605.5,Historical,False,New Delhi
+2097,New Delhi,1985,9166234.0,Historical,False,New Delhi
+2098,New Delhi,1990,11580745.0,Historical,False,New Delhi
+2099,New Delhi,1995,14496458.0,Historical,False,New Delhi
+2100,New Delhi,2000,17969092.0,Historical,False,New Delhi
+2101,New Delhi,2005,20652914.0,Historical,False,New Delhi
+2102,New Delhi,2010,23240762.0,Historical,False,New Delhi
+2103,New Delhi,2015,26122474.0,Historical,False,New Delhi
+2104,New Delhi,2020,29101252.0,Historical,False,New Delhi
+2105,New Delhi,2025,30222406.0,Projected,False,New Delhi
+2106,New Delhi,2030,31341648.0,Projected,False,New Delhi
+2107,New Delhi,2035,32226618.0,Projected,False,New Delhi
+2108,New Delhi,2040,32934490.0,Projected,False,New Delhi
+2109,New Delhi,2045,33526302.0,Projected,False,New Delhi
+2110,New Delhi,2050,33890684.0,Projected,False,New Delhi
+2111,New Delhi,2055,34208640.0,Projected,False,New Delhi
+2112,New Delhi,2060,34317932.0,Projected,False,New Delhi
+2113,New Delhi,2065,34412872.0,Projected,False,New Delhi
+2114,New Delhi,2070,34320596.0,Projected,False,New Delhi
+2115,New Delhi,2075,34158120.0,Projected,False,New Delhi
+2116,New Delhi,2080,33843804.0,Projected,False,New Delhi
+2117,New Delhi,2085,33460774.0,Projected,False,New Delhi
+2118,New Delhi,2090,32997984.0,Projected,False,New Delhi
+2119,New Delhi,2095,32504336.0,Projected,False,New Delhi
+2120,New Delhi,2100,31971394.0,Projected,False,New Delhi
+2121,New York City,1950,9336881.0,Historical,False,Altre
+2122,New York City,1955,9793622.0,Historical,False,Altre
+2123,New York City,1960,10554715.0,Historical,False,Altre
+2124,New York City,1965,11368033.0,Historical,False,Altre
+2125,New York City,1970,11904491.0,Historical,False,Altre
+2126,New York City,1975,12076416.0,Historical,False,Altre
+2127,New York City,1980,11747059.0,Historical,False,Altre
+2128,New York City,1985,11899125.0,Historical,False,Altre
+2129,New York City,1990,12013284.0,Historical,False,Altre
+2130,New York City,1995,12534438.0,Historical,False,Altre
+2131,New York City,2000,13044483.0,Historical,False,Altre
+2132,New York City,2005,13198043.0,Historical,False,Altre
+2133,New York City,2010,13438372.0,Historical,False,Altre
+2134,New York City,2015,13744911.0,Historical,False,Altre
+2135,New York City,2020,14048071.0,Historical,False,Altre
+2136,New York City,2025,13920148.0,Projected,False,Altre
+2137,New York City,2030,13833498.0,Projected,False,Altre
+2138,New York City,2035,13731386.0,Projected,False,Altre
+2139,New York City,2040,13589671.0,Projected,False,Altre
+2140,New York City,2045,13451380.0,Projected,False,Altre
+2141,New York City,2050,13224531.0,Projected,False,Altre
+2142,New York City,2055,13058786.0,Projected,False,Altre
+2143,New York City,2060,12854395.0,Projected,False,Altre
+2144,New York City,2065,12721714.0,Projected,False,Altre
+2145,New York City,2070,12609791.0,Projected,False,Altre
+2146,New York City,2075,12534512.0,Projected,False,Altre
+2147,New York City,2080,12438160.0,Projected,False,Altre
+2148,New York City,2085,12373246.0,Projected,False,Altre
+2149,New York City,2090,12303844.0,Projected,False,Altre
+2150,New York City,2095,12278884.0,Projected,False,Altre
+2151,New York City,2100,12239402.0,Projected,False,Altre
+2152,Onitsha,1950,263427.44,Historical,False,Altre
+2153,Onitsha,1955,323655.7,Historical,False,Altre
+2154,Onitsha,1960,423321.94,Historical,False,Altre
+2155,Onitsha,1965,536505.8,Historical,False,Altre
+2156,Onitsha,1970,618807.94,Historical,False,Altre
+2157,Onitsha,1975,756883.3,Historical,False,Altre
+2158,Onitsha,1980,1009939.8,Historical,False,Altre
+2159,Onitsha,1985,1344335.4,Historical,False,Altre
+2160,Onitsha,1990,1712930.0,Historical,False,Altre
+2161,Onitsha,1995,1983208.2,Historical,False,Altre
+2162,Onitsha,2000,2353086.0,Historical,False,Altre
+2163,Onitsha,2005,2790861.2,Historical,False,Altre
+2164,Onitsha,2010,3404599.2,Historical,False,Altre
+2165,Onitsha,2015,4139918.2,Historical,False,Altre
+2166,Onitsha,2020,4959680.0,Historical,False,Altre
+2167,Onitsha,2025,5627706.0,Projected,False,Altre
+2168,Onitsha,2030,6297766.0,Projected,False,Altre
+2169,Onitsha,2035,6902794.0,Projected,False,Altre
+2170,Onitsha,2040,7539263.0,Projected,False,Altre
+2171,Onitsha,2045,8166085.0,Projected,False,Altre
+2172,Onitsha,2050,8680997.0,Projected,False,Altre
+2173,Onitsha,2055,9136710.0,Projected,False,Altre
+2174,Onitsha,2060,9552714.0,Projected,False,Altre
+2175,Onitsha,2065,9921791.0,Projected,False,Altre
+2176,Onitsha,2070,10268480.0,Projected,False,Altre
+2177,Onitsha,2075,10548540.0,Projected,False,Altre
+2178,Onitsha,2080,10783514.0,Projected,False,Altre
+2179,Onitsha,2085,10991089.0,Projected,False,Altre
+2180,Onitsha,2090,11109890.0,Projected,False,Altre
+2181,Onitsha,2095,11202260.0,Projected,False,Altre
+2182,Onitsha,2100,11233175.0,Projected,False,Altre
+2183,Osaka,1950,7952519.0,Historical,False,Altre
+2184,Osaka,1955,9192468.0,Historical,False,Altre
+2185,Osaka,1960,10623929.0,Historical,False,Altre
+2186,Osaka,1965,12275907.0,Historical,False,Altre
+2187,Osaka,1970,13743690.0,Historical,False,Altre
+2188,Osaka,1975,14448054.0,Historical,False,Altre
+2189,Osaka,1980,14742356.0,Historical,False,Altre
+2190,Osaka,1985,14752691.0,Historical,False,Altre
+2191,Osaka,1990,15001183.0,Historical,False,Altre
+2192,Osaka,1995,15099035.0,Historical,False,Altre
+2193,Osaka,2000,14487830.0,Historical,False,Altre
+2194,Osaka,2005,14186135.0,Historical,False,Altre
+2195,Osaka,2010,14203979.0,Historical,False,Altre
+2196,Osaka,2015,13814578.0,Historical,False,Altre
+2197,Osaka,2020,13456617.0,Historical,False,Altre
+2198,Osaka,2025,12964145.0,Projected,False,Altre
+2199,Osaka,2030,12410577.0,Projected,False,Altre
+2200,Osaka,2035,11907292.0,Projected,False,Altre
+2201,Osaka,2040,11401735.0,Projected,False,Altre
+2202,Osaka,2045,10917121.0,Projected,False,Altre
+2203,Osaka,2050,10449439.0,Projected,False,Altre
+2204,Osaka,2055,10032121.0,Projected,False,Altre
+2205,Osaka,2060,9571480.0,Projected,False,Altre
+2206,Osaka,2065,9091559.0,Projected,False,Altre
+2207,Osaka,2070,8667078.0,Projected,False,Altre
+2208,Osaka,2075,8297982.0,Projected,False,Altre
+2209,Osaka,2080,7990227.0,Projected,False,Altre
+2210,Osaka,2085,7751165.0,Projected,False,Altre
+2211,Osaka,2090,7493678.0,Projected,False,Altre
+2212,Osaka,2095,7292129.0,Projected,False,Altre
+2213,Osaka,2100,7086263.0,Projected,False,Altre
+2214,Paris,1950,5358916.0,Historical,False,Altre
+2215,Paris,1955,5829327.0,Historical,False,Altre
+2216,Paris,1960,6340560.5,Historical,False,Altre
+2217,Paris,1965,6683322.5,Historical,False,Altre
+2218,Paris,1970,7044111.0,Historical,False,Altre
+2219,Paris,1975,7423859.0,Historical,False,Altre
+2220,Paris,1980,7492841.5,Historical,False,Altre
+2221,Paris,1985,7737189.5,Historical,False,Altre
+2222,Paris,1990,8058139.0,Historical,False,Altre
+2223,Paris,1995,8223841.5,Historical,False,Altre
+2224,Paris,2000,8385156.0,Historical,False,Altre
+2225,Paris,2005,8759570.0,Historical,False,Altre
+2226,Paris,2010,9032030.0,Historical,False,Altre
+2227,Paris,2015,9271626.0,Historical,False,Altre
+2228,Paris,2020,9346461.0,Historical,False,Altre
+2229,Paris,2025,9381921.0,Projected,False,Altre
+2230,Paris,2030,9375275.0,Projected,False,Altre
+2231,Paris,2035,9375685.0,Projected,False,Altre
+2232,Paris,2040,9370756.0,Projected,False,Altre
+2233,Paris,2045,9363758.0,Projected,False,Altre
+2234,Paris,2050,9326092.0,Projected,False,Altre
+2235,Paris,2055,9285780.0,Projected,False,Altre
+2236,Paris,2060,9236560.0,Projected,False,Altre
+2237,Paris,2065,9193364.0,Projected,False,Altre
+2238,Paris,2070,9169940.0,Projected,False,Altre
+2239,Paris,2075,9177452.0,Projected,False,Altre
+2240,Paris,2080,9172897.0,Projected,False,Altre
+2241,Paris,2085,9172572.0,Projected,False,Altre
+2242,Paris,2090,9168418.0,Projected,False,Altre
+2243,Paris,2095,9174206.0,Projected,False,Altre
+2244,Paris,2100,9152783.0,Projected,False,Altre
+2245,Pune,1950,1126269.1,Historical,False,Altre
+2246,Pune,1955,1323789.9,Historical,False,Altre
+2247,Pune,1960,1505758.0,Historical,False,Altre
+2248,Pune,1965,1764533.0,Historical,False,Altre
+2249,Pune,1970,2064657.1,Historical,False,Altre
+2250,Pune,1975,2411762.2,Historical,False,Altre
+2251,Pune,1980,2667668.8,Historical,False,Altre
+2252,Pune,1985,3021068.0,Historical,False,Altre
+2253,Pune,1990,3351710.2,Historical,False,Altre
+2254,Pune,1995,3813783.0,Historical,False,Altre
+2255,Pune,2000,4345022.0,Historical,False,Altre
+2256,Pune,2005,5033321.5,Historical,False,Altre
+2257,Pune,2010,5728919.0,Historical,False,Altre
+2258,Pune,2015,6315854.5,Historical,False,Altre
+2259,Pune,2020,6557992.0,Historical,False,Altre
+2260,Pune,2025,6817950.0,Projected,False,Altre
+2261,Pune,2030,7087562.0,Projected,False,Altre
+2262,Pune,2035,7323978.0,Projected,False,Altre
+2263,Pune,2040,7538703.0,Projected,False,Altre
+2264,Pune,2045,7659586.0,Projected,False,Altre
+2265,Pune,2050,7741530.0,Projected,False,Altre
+2266,Pune,2055,7802806.0,Projected,False,Altre
+2267,Pune,2060,7876282.0,Projected,False,Altre
+2268,Pune,2065,7880218.0,Projected,False,Altre
+2269,Pune,2070,7841052.0,Projected,False,Altre
+2270,Pune,2075,7780782.0,Projected,False,Altre
+2271,Pune,2080,7686572.0,Projected,False,Altre
+2272,Pune,2085,7535168.0,Projected,False,Altre
+2273,Pune,2090,7399017.0,Projected,False,Altre
+2274,Pune,2095,7263504.0,Projected,False,Altre
+2275,Pune,2100,7119817.0,Projected,False,Altre
+2276,Rio de Janeiro,1950,2288665.0,Historical,False,Altre
+2277,Rio de Janeiro,1955,2799483.2,Historical,False,Altre
+2278,Rio de Janeiro,1960,3422881.2,Historical,False,Altre
+2279,Rio de Janeiro,1965,4183082.2,Historical,False,Altre
+2280,Rio de Janeiro,1970,5109583.5,Historical,False,Altre
+2281,Rio de Janeiro,1975,5880668.5,Historical,False,Altre
+2282,Rio de Janeiro,1980,6680298.5,Historical,False,Altre
+2283,Rio de Janeiro,1985,6984412.0,Historical,False,Altre
+2284,Rio de Janeiro,1990,7269491.0,Historical,False,Altre
+2285,Rio de Janeiro,1995,7799358.5,Historical,False,Altre
+2286,Rio de Janeiro,2000,8416754.0,Historical,False,Altre
+2287,Rio de Janeiro,2005,8711725.0,Historical,False,Altre
+2288,Rio de Janeiro,2010,8980518.0,Historical,False,Altre
+2289,Rio de Janeiro,2015,9273974.0,Historical,False,Altre
+2290,Rio de Janeiro,2020,9417822.0,Historical,False,Altre
+2291,Rio de Janeiro,2025,9500336.0,Projected,False,Altre
+2292,Rio de Janeiro,2030,9540571.0,Projected,False,Altre
+2293,Rio de Janeiro,2035,9550536.0,Projected,False,Altre
+2294,Rio de Janeiro,2040,9509583.0,Projected,False,Altre
+2295,Rio de Janeiro,2045,9434617.0,Projected,False,Altre
+2296,Rio de Janeiro,2050,9299537.0,Projected,False,Altre
+2297,Rio de Janeiro,2055,9134134.0,Projected,False,Altre
+2298,Rio de Janeiro,2060,8925648.0,Projected,False,Altre
+2299,Rio de Janeiro,2065,8702106.0,Projected,False,Altre
+2300,Rio de Janeiro,2070,8444554.0,Projected,False,Altre
+2301,Rio de Janeiro,2075,8169219.0,Projected,False,Altre
+2302,Rio de Janeiro,2080,7890161.0,Projected,False,Altre
+2303,Rio de Janeiro,2085,7608905.0,Projected,False,Altre
+2304,Rio de Janeiro,2090,7320552.0,Projected,False,Altre
+2305,Rio de Janeiro,2095,7052330.0,Projected,False,Altre
+2306,Rio de Janeiro,2100,6787704.0,Projected,False,Altre
+2307,Riyadh,1980,125636.73,Historical,False,Altre
+2308,Riyadh,1985,660293.6,Historical,False,Altre
+2309,Riyadh,1990,1373812.5,Historical,False,Altre
+2310,Riyadh,1995,1964399.0,Historical,False,Altre
+2311,Riyadh,2000,2557269.2,Historical,False,Altre
+2312,Riyadh,2005,3465681.0,Historical,False,Altre
+2313,Riyadh,2010,4491845.5,Historical,False,Altre
+2314,Riyadh,2015,5674659.0,Historical,False,Altre
+2315,Riyadh,2020,6293552.0,Historical,False,Altre
+2316,Riyadh,2025,6916416.0,Projected,False,Altre
+2317,Riyadh,2030,7455575.0,Projected,False,Altre
+2318,Riyadh,2035,7915575.0,Projected,False,Altre
+2319,Riyadh,2040,8368183.0,Projected,False,Altre
+2320,Riyadh,2045,8749784.0,Projected,False,Altre
+2321,Riyadh,2050,9152552.0,Projected,False,Altre
+2322,Riyadh,2055,9494861.0,Projected,False,Altre
+2323,Riyadh,2060,9831612.0,Projected,False,Altre
+2324,Riyadh,2065,10136247.0,Projected,False,Altre
+2325,Riyadh,2070,10437939.0,Projected,False,Altre
+2326,Riyadh,2075,10747509.0,Projected,False,Altre
+2327,Riyadh,2080,11053173.0,Projected,False,Altre
+2328,Riyadh,2085,11282231.0,Projected,False,Altre
+2329,Riyadh,2090,11526970.0,Projected,False,Altre
+2330,Riyadh,2095,11753816.0,Projected,False,Altre
+2331,Riyadh,2100,11992071.0,Projected,False,Altre
+2332,Saint Petersburg,1950,2370608.5,Historical,False,Altre
+2333,Saint Petersburg,1955,2571676.2,Historical,False,Altre
+2334,Saint Petersburg,1960,2866933.0,Historical,False,Altre
+2335,Saint Petersburg,1965,3108035.8,Historical,False,Altre
+2336,Saint Petersburg,1970,3368880.0,Historical,False,Altre
+2337,Saint Petersburg,1975,3651032.2,Historical,False,Altre
+2338,Saint Petersburg,1980,3925921.2,Historical,False,Altre
+2339,Saint Petersburg,1985,4109421.2,Historical,False,Altre
+2340,Saint Petersburg,1990,4240843.5,Historical,False,Altre
+2341,Saint Petersburg,1995,4071365.0,Historical,False,Altre
+2342,Saint Petersburg,2000,3979494.2,Historical,False,Altre
+2343,Saint Petersburg,2005,4012337.0,Historical,False,Altre
+2344,Saint Petersburg,2010,4129886.5,Historical,False,Altre
+2345,Saint Petersburg,2015,4410966.5,Historical,False,Altre
+2346,Saint Petersburg,2020,4752452.0,Historical,False,Altre
+2347,Saint Petersburg,2025,4736498.0,Projected,False,Altre
+2348,Saint Petersburg,2030,4724790.0,Projected,False,Altre
+2349,Saint Petersburg,2035,4704867.0,Projected,False,Altre
+2350,Saint Petersburg,2040,4695294.0,Projected,False,Altre
+2351,Saint Petersburg,2045,4686824.0,Projected,False,Altre
+2352,Saint Petersburg,2050,4686636.0,Projected,False,Altre
+2353,Saint Petersburg,2055,4669229.0,Projected,False,Altre
+2354,Saint Petersburg,2060,4642423.0,Projected,False,Altre
+2355,Saint Petersburg,2065,4612666.0,Projected,False,Altre
+2356,Saint Petersburg,2070,4590983.0,Projected,False,Altre
+2357,Saint Petersburg,2075,4568099.0,Projected,False,Altre
+2358,Saint Petersburg,2080,4560872.0,Projected,False,Altre
+2359,Saint Petersburg,2085,4554151.0,Projected,False,Altre
+2360,Saint Petersburg,2090,4551716.0,Projected,False,Altre
+2361,Saint Petersburg,2095,4547662.0,Projected,False,Altre
+2362,Saint Petersburg,2100,4537645.0,Projected,False,Altre
+2363,Santiago,1950,1302034.2,Historical,False,Altre
+2364,Santiago,1955,1549962.1,Historical,False,Altre
+2365,Santiago,1960,1845213.5,Historical,False,Altre
+2366,Santiago,1965,2129067.2,Historical,False,Altre
+2367,Santiago,1970,2456727.8,Historical,False,Altre
+2368,Santiago,1975,2834964.8,Historical,False,Altre
+2369,Santiago,1980,3390280.8,Historical,False,Altre
+2370,Santiago,1985,3860809.8,Historical,False,Altre
+2371,Santiago,1990,4257772.0,Historical,False,Altre
+2372,Santiago,1995,4751038.5,Historical,False,Altre
+2373,Santiago,2000,5305308.0,Historical,False,Altre
+2374,Santiago,2005,5725183.0,Historical,False,Altre
+2375,Santiago,2010,5994720.0,Historical,False,Altre
+2376,Santiago,2015,6232317.0,Historical,False,Altre
+2377,Santiago,2020,6567053.5,Historical,False,Altre
+2378,Santiago,2025,6726045.0,Projected,False,Altre
+2379,Santiago,2030,6852210.0,Projected,False,Altre
+2380,Santiago,2035,6924607.0,Projected,False,Altre
+2381,Santiago,2040,6974263.0,Projected,False,Altre
+2382,Santiago,2045,6977472.0,Projected,False,Altre
+2383,Santiago,2050,6931370.0,Projected,False,Altre
+2384,Santiago,2055,6842916.0,Projected,False,Altre
+2385,Santiago,2060,6675622.0,Projected,False,Altre
+2386,Santiago,2065,6500762.0,Projected,False,Altre
+2387,Santiago,2070,6296044.0,Projected,False,Altre
+2388,Santiago,2075,6075288.0,Projected,False,Altre
+2389,Santiago,2080,5833832.0,Projected,False,Altre
+2390,Santiago,2085,5561357.0,Projected,False,Altre
+2391,Santiago,2090,5281937.0,Projected,False,Altre
+2392,Santiago,2095,4996668.0,Projected,False,Altre
+2393,Santiago,2100,4731823.0,Projected,False,Altre
+2394,Santo Domingo,1950,312613.4,Historical,False,Altre
+2395,Santo Domingo,1955,420306.0,Historical,False,Altre
+2396,Santo Domingo,1960,565028.1,Historical,False,Altre
+2397,Santo Domingo,1965,736100.0,Historical,False,Altre
+2398,Santo Domingo,1970,958948.06,Historical,False,Altre
+2399,Santo Domingo,1975,1249276.8,Historical,False,Altre
+2400,Santo Domingo,1980,1659905.0,Historical,False,Altre
+2401,Santo Domingo,1985,1951585.9,Historical,False,Altre
+2402,Santo Domingo,1990,2150134.5,Historical,False,Altre
+2403,Santo Domingo,1995,2515284.8,Historical,False,Altre
+2404,Santo Domingo,2000,2920444.8,Historical,False,Altre
+2405,Santo Domingo,2005,3276078.2,Historical,False,Altre
+2406,Santo Domingo,2010,3588420.5,Historical,False,Altre
+2407,Santo Domingo,2015,4043182.2,Historical,False,Altre
+2408,Santo Domingo,2020,4410906.0,Historical,False,Altre
+2409,Santo Domingo,2025,4600064.0,Projected,False,Altre
+2410,Santo Domingo,2030,4791688.0,Projected,False,Altre
+2411,Santo Domingo,2035,4939290.0,Projected,False,Altre
+2412,Santo Domingo,2040,5061172.0,Projected,False,Altre
+2413,Santo Domingo,2045,5174413.0,Projected,False,Altre
+2414,Santo Domingo,2050,5260910.0,Projected,False,Altre
+2415,Santo Domingo,2055,5329988.0,Projected,False,Altre
+2416,Santo Domingo,2060,5374548.0,Projected,False,Altre
+2417,Santo Domingo,2065,5393513.0,Projected,False,Altre
+2418,Santo Domingo,2070,5401874.0,Projected,False,Altre
+2419,Santo Domingo,2075,5378390.0,Projected,False,Altre
+2420,Santo Domingo,2080,5335266.0,Projected,False,Altre
+2421,Santo Domingo,2085,5272211.0,Projected,False,Altre
+2422,Santo Domingo,2090,5194086.0,Projected,False,Altre
+2423,Santo Domingo,2095,5099717.0,Projected,False,Altre
+2424,Santo Domingo,2100,4995048.0,Projected,False,Altre
+2425,Sao Paulo,1950,3092756.0,Historical,False,Altre
+2426,Sao Paulo,1955,3903474.5,Historical,False,Altre
+2427,Sao Paulo,1960,5081424.5,Historical,False,Altre
+2428,Sao Paulo,1965,6611655.0,Historical,False,Altre
+2429,Sao Paulo,1970,8598435.0,Historical,False,Altre
+2430,Sao Paulo,1975,10536121.0,Historical,False,Altre
+2431,Sao Paulo,1980,13006388.0,Historical,False,Altre
+2432,Sao Paulo,1985,14102503.0,Historical,False,Altre
+2433,Sao Paulo,1990,15262744.0,Historical,False,Altre
+2434,Sao Paulo,1995,16046719.0,Historical,False,Altre
+2435,Sao Paulo,2000,16702008.0,Historical,False,Altre
+2436,Sao Paulo,2005,17436826.0,Historical,False,Altre
+2437,Sao Paulo,2010,18150750.0,Historical,False,Altre
+2438,Sao Paulo,2015,18680182.0,Historical,False,Altre
+2439,Sao Paulo,2020,18801950.0,Historical,False,Altre
+2440,Sao Paulo,2025,18949790.0,Projected,False,Altre
+2441,Sao Paulo,2030,18988842.0,Projected,False,Altre
+2442,Sao Paulo,2035,18935148.0,Projected,False,Altre
+2443,Sao Paulo,2040,18787046.0,Projected,False,Altre
+2444,Sao Paulo,2045,18559080.0,Projected,False,Altre
+2445,Sao Paulo,2050,18217300.0,Projected,False,Altre
+2446,Sao Paulo,2055,17811546.0,Projected,False,Altre
+2447,Sao Paulo,2060,17321846.0,Projected,False,Altre
+2448,Sao Paulo,2065,16815448.0,Projected,False,Altre
+2449,Sao Paulo,2070,16232076.0,Projected,False,Altre
+2450,Sao Paulo,2075,15647633.0,Projected,False,Altre
+2451,Sao Paulo,2080,15003934.0,Projected,False,Altre
+2452,Sao Paulo,2085,14410030.0,Projected,False,Altre
+2453,Sao Paulo,2090,13823741.0,Projected,False,Altre
+2454,Sao Paulo,2095,13280494.0,Projected,False,Altre
+2455,Sao Paulo,2100,12739592.0,Projected,False,Altre
+2456,Seoul,1950,2638078.0,Historical,False,Altre
+2457,Seoul,1955,3451928.0,Historical,False,Altre
+2458,Seoul,1960,4643449.5,Historical,False,Altre
+2459,Seoul,1965,6075703.5,Historical,False,Altre
+2460,Seoul,1970,8202359.5,Historical,False,Altre
+2461,Seoul,1975,10079046.0,Historical,False,Altre
+2462,Seoul,1980,12173872.0,Historical,False,Altre
+2463,Seoul,1985,14400888.0,Historical,False,Altre
+2464,Seoul,1990,16913184.0,Historical,False,Altre
+2465,Seoul,1995,17839492.0,Historical,False,Altre
+2466,Seoul,2000,18962544.0,Historical,False,Altre
+2467,Seoul,2005,19861300.0,Historical,False,Altre
+2468,Seoul,2010,20547750.0,Historical,False,Altre
+2469,Seoul,2015,21459414.0,Historical,False,Altre
+2470,Seoul,2020,22235496.0,Historical,False,Altre
+2471,Seoul,2025,22490482.0,Projected,False,Altre
+2472,Seoul,2030,22626894.0,Projected,False,Altre
+2473,Seoul,2035,22562300.0,Projected,False,Altre
+2474,Seoul,2040,22289490.0,Projected,False,Altre
+2475,Seoul,2045,21844922.0,Projected,False,Altre
+2476,Seoul,2050,21225404.0,Projected,False,Altre
+2477,Seoul,2055,20327710.0,Projected,False,Altre
+2478,Seoul,2060,19332162.0,Projected,False,Altre
+2479,Seoul,2065,18221226.0,Projected,False,Altre
+2480,Seoul,2070,17182720.0,Projected,False,Altre
+2481,Seoul,2075,16120025.0,Projected,False,Altre
+2482,Seoul,2080,15138422.0,Projected,False,Altre
+2483,Seoul,2085,14114745.0,Projected,False,Altre
+2484,Seoul,2090,13180184.0,Projected,False,Altre
+2485,Seoul,2095,12246794.0,Projected,False,Altre
+2486,Seoul,2100,11421830.0,Projected,False,Altre
+2487,Shanghai,1950,3100782.8,Historical,False,Shanghai
+2488,Shanghai,1955,3857116.8,Historical,False,Shanghai
+2489,Shanghai,1960,4500743.0,Historical,False,Shanghai
+2490,Shanghai,1965,4482827.0,Historical,False,Shanghai
+2491,Shanghai,1970,4579972.0,Historical,False,Shanghai
+2492,Shanghai,1975,4542787.0,Historical,False,Shanghai
+2493,Shanghai,1980,4922471.0,Historical,False,Shanghai
+2494,Shanghai,1985,6276781.0,Historical,False,Shanghai
+2495,Shanghai,1990,7783199.0,Historical,False,Shanghai
+2496,Shanghai,1995,10567164.0,Historical,False,Shanghai
+2497,Shanghai,2000,14034558.0,Historical,False,Shanghai
+2498,Shanghai,2005,17111106.0,Historical,False,Shanghai
+2499,Shanghai,2010,20525274.0,Historical,False,Shanghai
+2500,Shanghai,2015,23830644.0,Historical,False,Shanghai
+2501,Shanghai,2020,27654480.0,Historical,False,Shanghai
+2502,Shanghai,2025,29558908.0,Projected,False,Shanghai
+2503,Shanghai,2030,31297216.0,Projected,False,Shanghai
+2504,Shanghai,2035,32573018.0,Projected,False,Shanghai
+2505,Shanghai,2040,33759032.0,Projected,False,Shanghai
+2506,Shanghai,2045,34447640.0,Projected,False,Shanghai
+2507,Shanghai,2050,34912188.0,Projected,False,Shanghai
+2508,Shanghai,2055,34811744.0,Projected,False,Shanghai
+2509,Shanghai,2060,34443188.0,Projected,False,Shanghai
+2510,Shanghai,2065,33609796.0,Projected,False,Shanghai
+2511,Shanghai,2070,32860430.0,Projected,False,Shanghai
+2512,Shanghai,2075,31770114.0,Projected,False,Shanghai
+2513,Shanghai,2080,30683110.0,Projected,False,Shanghai
+2514,Shanghai,2085,29220298.0,Projected,False,Shanghai
+2515,Shanghai,2090,27737552.0,Projected,False,Shanghai
+2516,Shanghai,2095,26145394.0,Projected,False,Shanghai
+2517,Shanghai,2100,24665254.0,Projected,False,Shanghai
+2518,Shenyang,1950,2546753.2,Historical,False,Altre
+2519,Shenyang,1955,2794718.2,Historical,False,Altre
+2520,Shenyang,1960,3062946.0,Historical,False,Altre
+2521,Shenyang,1965,3351485.2,Historical,False,Altre
+2522,Shenyang,1970,3645594.0,Historical,False,Altre
+2523,Shenyang,1975,3849887.0,Historical,False,Altre
+2524,Shenyang,1980,3883595.8,Historical,False,Altre
+2525,Shenyang,1985,3940787.8,Historical,False,Altre
+2526,Shenyang,1990,4001744.5,Historical,False,Altre
+2527,Shenyang,1995,4303999.5,Historical,False,Altre
+2528,Shenyang,2000,4585775.5,Historical,False,Altre
+2529,Shenyang,2005,4837637.5,Historical,False,Altre
+2530,Shenyang,2010,5202172.0,Historical,False,Altre
+2531,Shenyang,2015,5458560.0,Historical,False,Altre
+2532,Shenyang,2020,5782759.0,Historical,False,Altre
+2533,Shenyang,2025,5702638.0,Projected,False,Altre
+2534,Shenyang,2030,5584575.0,Projected,False,Altre
+2535,Shenyang,2035,5481919.0,Projected,False,Altre
+2536,Shenyang,2040,5349668.0,Projected,False,Altre
+2537,Shenyang,2045,5222196.0,Projected,False,Altre
+2538,Shenyang,2050,5052402.0,Projected,False,Altre
+2539,Shenyang,2055,4873904.0,Projected,False,Altre
+2540,Shenyang,2060,4606232.0,Projected,False,Altre
+2541,Shenyang,2065,4383444.0,Projected,False,Altre
+2542,Shenyang,2070,4178018.0,Projected,False,Altre
+2543,Shenyang,2075,3962858.0,Projected,False,Altre
+2544,Shenyang,2080,3765922.0,Projected,False,Altre
+2545,Shenyang,2085,3550879.0,Projected,False,Altre
+2546,Shenyang,2090,3331317.0,Projected,False,Altre
+2547,Shenyang,2095,3122369.0,Projected,False,Altre
+2548,Shenyang,2100,2927713.0,Projected,False,Altre
+2549,Shenzhen,1950,173088.08,Historical,False,Altre
+2550,Shenzhen,1955,214300.23,Historical,False,Altre
+2551,Shenzhen,1960,257338.48,Historical,False,Altre
+2552,Shenzhen,1965,312406.7,Historical,False,Altre
+2553,Shenzhen,1970,397124.75,Historical,False,Altre
+2554,Shenzhen,1975,487943.97,Historical,False,Altre
+2555,Shenzhen,1980,676929.06,Historical,False,Altre
+2556,Shenzhen,1985,800637.25,Historical,False,Altre
+2557,Shenzhen,1990,1377937.4,Historical,False,Altre
+2558,Shenzhen,1995,3365371.2,Historical,False,Altre
+2559,Shenzhen,2000,8180960.0,Historical,False,Altre
+2560,Shenzhen,2005,10001708.0,Historical,False,Altre
+2561,Shenzhen,2010,11671088.0,Historical,False,Altre
+2562,Shenzhen,2015,12485865.0,Historical,False,Altre
+2563,Shenzhen,2020,13433855.0,Historical,False,Altre
+2564,Shenzhen,2025,13878396.0,Projected,False,Altre
+2565,Shenzhen,2030,14273003.0,Projected,False,Altre
+2566,Shenzhen,2035,14496174.0,Projected,False,Altre
+2567,Shenzhen,2040,14682801.0,Projected,False,Altre
+2568,Shenzhen,2045,14720439.0,Projected,False,Altre
+2569,Shenzhen,2050,14660570.0,Projected,False,Altre
+2570,Shenzhen,2055,14407728.0,Projected,False,Altre
+2571,Shenzhen,2060,14047597.0,Projected,False,Altre
+2572,Shenzhen,2065,13578122.0,Projected,False,Altre
+2573,Shenzhen,2070,13126753.0,Projected,False,Altre
+2574,Shenzhen,2075,12601035.0,Projected,False,Altre
+2575,Shenzhen,2080,12072543.0,Projected,False,Altre
+2576,Shenzhen,2085,11449385.0,Projected,False,Altre
+2577,Shenzhen,2090,10839653.0,Projected,False,Altre
+2578,Shenzhen,2095,10198301.0,Projected,False,Altre
+2579,Shenzhen,2100,9612020.0,Projected,False,Altre
+2580,Singapore,1950,777229.3,Historical,False,Altre
+2581,Singapore,1955,1038878.7,Historical,False,Altre
+2582,Singapore,1960,1349932.1,Historical,False,Altre
+2583,Singapore,1965,1602083.6,Historical,False,Altre
+2584,Singapore,1970,1792040.8,Historical,False,Altre
+2585,Singapore,1975,2004259.0,Historical,False,Altre
+2586,Singapore,1980,2174625.0,Historical,False,Altre
+2587,Singapore,1985,2434180.5,Historical,False,Altre
+2588,Singapore,1990,2690060.0,Historical,False,Altre
+2589,Singapore,1995,3119199.5,Historical,False,Altre
+2590,Singapore,2000,3539148.0,Historical,False,Altre
+2591,Singapore,2005,3715000.5,Historical,False,Altre
+2592,Singapore,2010,4386713.0,Historical,False,Altre
+2593,Singapore,2015,4730016.5,Historical,False,Altre
+2594,Singapore,2020,4763608.5,Historical,False,Altre
+2595,Singapore,2025,4963997.0,Projected,False,Altre
+2596,Singapore,2030,5091752.0,Projected,False,Altre
+2597,Singapore,2035,5197766.0,Projected,False,Altre
+2598,Singapore,2040,5225230.0,Projected,False,Altre
+2599,Singapore,2045,5190567.0,Projected,False,Altre
+2600,Singapore,2050,5125633.0,Projected,False,Altre
+2601,Singapore,2055,5053719.0,Projected,False,Altre
+2602,Singapore,2060,4968959.0,Projected,False,Altre
+2603,Singapore,2065,4865229.0,Projected,False,Altre
+2604,Singapore,2070,4740060.0,Projected,False,Altre
+2605,Singapore,2075,4584016.0,Projected,False,Altre
+2606,Singapore,2080,4382927.0,Projected,False,Altre
+2607,Singapore,2085,4149147.0,Projected,False,Altre
+2608,Singapore,2090,3902320.0,Projected,False,Altre
+2609,Singapore,2095,3681634.0,Projected,False,Altre
+2610,Singapore,2100,3490997.0,Projected,False,Altre
+2611,Surabaya,1950,1468558.2,Historical,False,Altre
+2612,Surabaya,1955,1746255.9,Historical,False,Altre
+2613,Surabaya,1960,2067850.5,Historical,False,Altre
+2614,Surabaya,1965,2525201.5,Historical,False,Altre
+2615,Surabaya,1970,3081807.5,Historical,False,Altre
+2616,Surabaya,1975,3642543.5,Historical,False,Altre
+2617,Surabaya,1980,4102755.8,Historical,False,Altre
+2618,Surabaya,1985,4569052.5,Historical,False,Altre
+2619,Surabaya,1990,5035107.0,Historical,False,Altre
+2620,Surabaya,1995,5393431.0,Historical,False,Altre
+2621,Surabaya,2000,5721915.0,Historical,False,Altre
+2622,Surabaya,2005,6179337.0,Historical,False,Altre
+2623,Surabaya,2010,6548102.5,Historical,False,Altre
+2624,Surabaya,2015,6801249.5,Historical,False,Altre
+2625,Surabaya,2020,6860694.5,Historical,False,Altre
+2626,Surabaya,2025,6843502.0,Projected,False,Altre
+2627,Surabaya,2030,6807059.0,Projected,False,Altre
+2628,Surabaya,2035,6739448.0,Projected,False,Altre
+2629,Surabaya,2040,6641780.0,Projected,False,Altre
+2630,Surabaya,2045,6520968.0,Projected,False,Altre
+2631,Surabaya,2050,6342808.0,Projected,False,Altre
+2632,Surabaya,2055,6161177.0,Projected,False,Altre
+2633,Surabaya,2060,5970673.0,Projected,False,Altre
+2634,Surabaya,2065,5793761.0,Projected,False,Altre
+2635,Surabaya,2070,5571636.0,Projected,False,Altre
+2636,Surabaya,2075,5393681.0,Projected,False,Altre
+2637,Surabaya,2080,5212018.0,Projected,False,Altre
+2638,Surabaya,2085,5046403.0,Projected,False,Altre
+2639,Surabaya,2090,4866576.0,Projected,False,Altre
+2640,Surabaya,2095,4677116.0,Projected,False,Altre
+2641,Surabaya,2100,4489204.0,Projected,False,Altre
+2642,Surat,1950,432434.34,Historical,False,Altre
+2643,Surat,1955,492591.6,Historical,False,Altre
+2644,Surat,1960,560303.25,Historical,False,Altre
+2645,Surat,1965,656595.25,Historical,False,Altre
+2646,Surat,1970,768273.56,Historical,False,Altre
+2647,Surat,1975,955482.2,Historical,False,Altre
+2648,Surat,1980,1269576.4,Historical,False,Altre
+2649,Surat,1985,1599263.8,Historical,False,Altre
+2650,Surat,1990,1925492.9,Historical,False,Altre
+2651,Surat,1995,2464189.8,Historical,False,Altre
+2652,Surat,2000,3293268.0,Historical,False,Altre
+2653,Surat,2005,3988297.2,Historical,False,Altre
+2654,Surat,2010,4756733.0,Historical,False,Altre
+2655,Surat,2015,5625340.0,Historical,False,Altre
+2656,Surat,2020,6594406.0,Historical,False,Altre
+2657,Surat,2025,6908925.0,Projected,False,Altre
+2658,Surat,2030,7218847.0,Projected,False,Altre
+2659,Surat,2035,7498749.0,Projected,False,Altre
+2660,Surat,2040,7727192.0,Projected,False,Altre
+2661,Surat,2045,7912626.0,Projected,False,Altre
+2662,Surat,2050,8048617.0,Projected,False,Altre
+2663,Surat,2055,8153930.0,Projected,False,Altre
+2664,Surat,2060,8222896.0,Projected,False,Altre
+2665,Surat,2065,8267517.0,Projected,False,Altre
+2666,Surat,2070,8276771.0,Projected,False,Altre
+2667,Surat,2075,8263811.0,Projected,False,Altre
+2668,Surat,2080,8216382.0,Projected,False,Altre
+2669,Surat,2085,8155584.0,Projected,False,Altre
+2670,Surat,2090,8072563.0,Projected,False,Altre
+2671,Surat,2095,7973319.0,Projected,False,Altre
+2672,Surat,2100,7876001.0,Projected,False,Altre
+2673,Suzhou,1950,719913.94,Historical,False,Altre
+2674,Suzhou,1955,765634.8,Historical,False,Altre
+2675,Suzhou,1960,813229.1,Historical,False,Altre
+2676,Suzhou,1965,862384.25,Historical,False,Altre
+2677,Suzhou,1970,881072.56,Historical,False,Altre
+2678,Suzhou,1975,930446.4,Historical,False,Altre
+2679,Suzhou,1980,1037478.44,Historical,False,Altre
+2680,Suzhou,1985,1328159.9,Historical,False,Altre
+2681,Suzhou,1990,1804713.1,Historical,False,Altre
+2682,Suzhou,1995,2665005.5,Historical,False,Altre
+2683,Suzhou,2000,3671581.5,Historical,False,Altre
+2684,Suzhou,2005,4258791.0,Historical,False,Altre
+2685,Suzhou,2010,4863627.5,Historical,False,Altre
+2686,Suzhou,2015,6124237.5,Historical,False,Altre
+2687,Suzhou,2020,7615259.5,Historical,False,Altre
+2688,Suzhou,2025,7731101.0,Projected,False,Altre
+2689,Suzhou,2030,7784349.0,Projected,False,Altre
+2690,Suzhou,2035,7799777.0,Projected,False,Altre
+2691,Suzhou,2040,7834417.0,Projected,False,Altre
+2692,Suzhou,2045,7771675.0,Projected,False,Altre
+2693,Suzhou,2050,7639262.0,Projected,False,Altre
+2694,Suzhou,2055,7438553.0,Projected,False,Altre
+2695,Suzhou,2060,7174886.0,Projected,False,Altre
+2696,Suzhou,2065,6875920.0,Projected,False,Altre
+2697,Suzhou,2070,6601300.0,Projected,False,Altre
+2698,Suzhou,2075,6296088.0,Projected,False,Altre
+2699,Suzhou,2080,5988915.0,Projected,False,Altre
+2700,Suzhou,2085,5636562.0,Projected,False,Altre
+2701,Suzhou,2090,5232384.0,Projected,False,Altre
+2702,Suzhou,2095,4854234.0,Projected,False,Altre
+2703,Suzhou,2100,4556455.0,Projected,False,Altre
+2704,Sydney,1950,1230512.1,Historical,False,Altre
+2705,Sydney,1955,1376019.2,Historical,False,Altre
+2706,Sydney,1960,1538843.4,Historical,False,Altre
+2707,Sydney,1965,1721046.2,Historical,False,Altre
+2708,Sydney,1970,1986228.1,Historical,False,Altre
+2709,Sydney,1975,2221676.0,Historical,False,Altre
+2710,Sydney,1980,2347919.5,Historical,False,Altre
+2711,Sydney,1985,2536157.8,Historical,False,Altre
+2712,Sydney,1990,2715328.2,Historical,False,Altre
+2713,Sydney,1995,2881012.2,Historical,False,Altre
+2714,Sydney,2000,2858428.5,Historical,False,Altre
+2715,Sydney,2005,2973683.2,Historical,False,Altre
+2716,Sydney,2010,3321178.8,Historical,False,Altre
+2717,Sydney,2015,3678440.2,Historical,False,Altre
+2718,Sydney,2020,4067000.2,Historical,False,Altre
+2719,Sydney,2025,4150917.0,Projected,False,Altre
+2720,Sydney,2030,4272146.0,Projected,False,Altre
+2721,Sydney,2035,4340983.0,Projected,False,Altre
+2722,Sydney,2040,4402339.0,Projected,False,Altre
+2723,Sydney,2045,4471506.0,Projected,False,Altre
+2724,Sydney,2050,4554766.0,Projected,False,Altre
+2725,Sydney,2055,4611396.0,Projected,False,Altre
+2726,Sydney,2060,4714276.0,Projected,False,Altre
+2727,Sydney,2065,4809830.0,Projected,False,Altre
+2728,Sydney,2070,4865950.0,Projected,False,Altre
+2729,Sydney,2075,4924023.0,Projected,False,Altre
+2730,Sydney,2080,4983923.0,Projected,False,Altre
+2731,Sydney,2085,5051078.0,Projected,False,Altre
+2732,Sydney,2090,5130684.0,Projected,False,Altre
+2733,Sydney,2095,5223836.0,Projected,False,Altre
+2734,Sydney,2100,5307534.0,Projected,False,Altre
+2735,Taipei,1950,1184282.2,Historical,False,Altre
+2736,Taipei,1955,1537580.2,Historical,False,Altre
+2737,Taipei,1960,1996526.9,Historical,False,Altre
+2738,Taipei,1965,2522034.5,Historical,False,Altre
+2739,Taipei,1970,3003571.0,Historical,False,Altre
+2740,Taipei,1975,3691099.2,Historical,False,Altre
+2741,Taipei,1980,4669003.0,Historical,False,Altre
+2742,Taipei,1985,5791742.0,Historical,False,Altre
+2743,Taipei,1990,6841153.0,Historical,False,Altre
+2744,Taipei,1995,7432342.0,Historical,False,Altre
+2745,Taipei,2000,7898576.5,Historical,False,Altre
+2746,Taipei,2005,8233746.5,Historical,False,Altre
+2747,Taipei,2010,8604396.0,Historical,False,Altre
+2748,Taipei,2015,8854906.0,Historical,False,Altre
+2749,Taipei,2020,9233776.0,Historical,False,Altre
+2750,Taipei,2025,9136792.0,Projected,False,Altre
+2751,Taipei,2030,9053593.0,Projected,False,Altre
+2752,Taipei,2035,8919921.0,Projected,False,Altre
+2753,Taipei,2040,8734130.0,Projected,False,Altre
+2754,Taipei,2045,8481553.0,Projected,False,Altre
+2755,Taipei,2050,8176644.0,Projected,False,Altre
+2756,Taipei,2055,7807296.0,Projected,False,Altre
+2757,Taipei,2060,7427293.0,Projected,False,Altre
+2758,Taipei,2065,7000414.0,Projected,False,Altre
+2759,Taipei,2070,6585391.0,Projected,False,Altre
+2760,Taipei,2075,6111079.0,Projected,False,Altre
+2761,Taipei,2080,5709279.0,Projected,False,Altre
+2762,Taipei,2085,5352827.0,Projected,False,Altre
+2763,Taipei,2090,5007620.0,Projected,False,Altre
+2764,Taipei,2095,4681119.0,Projected,False,Altre
+2765,Taipei,2100,4423565.0,Projected,False,Altre
+2766,Tehran,1950,1201634.8,Historical,False,Altre
+2767,Tehran,1955,1523779.4,Historical,False,Altre
+2768,Tehran,1960,1986521.2,Historical,False,Altre
+2769,Tehran,1965,2589792.2,Historical,False,Altre
+2770,Tehran,1970,3376136.0,Historical,False,Altre
+2771,Tehran,1975,4265100.5,Historical,False,Altre
+2772,Tehran,1980,5107765.0,Historical,False,Altre
+2773,Tehran,1985,6036852.0,Historical,False,Altre
+2774,Tehran,1990,6650179.0,Historical,False,Altre
+2775,Tehran,1995,6780147.0,Historical,False,Altre
+2776,Tehran,2000,6999195.5,Historical,False,Altre
+2777,Tehran,2005,7235118.0,Historical,False,Altre
+2778,Tehran,2010,7713901.5,Historical,False,Altre
+2779,Tehran,2015,8117767.0,Historical,False,Altre
+2780,Tehran,2020,8889152.0,Historical,False,Altre
+2781,Tehran,2025,9174964.0,Projected,False,Altre
+2782,Tehran,2030,9334993.0,Projected,False,Altre
+2783,Tehran,2035,9418887.0,Projected,False,Altre
+2784,Tehran,2040,9477881.0,Projected,False,Altre
+2785,Tehran,2045,9518600.0,Projected,False,Altre
+2786,Tehran,2050,9499466.0,Projected,False,Altre
+2787,Tehran,2055,9442596.0,Projected,False,Altre
+2788,Tehran,2060,9295622.0,Projected,False,Altre
+2789,Tehran,2065,9099459.0,Projected,False,Altre
+2790,Tehran,2070,8850086.0,Projected,False,Altre
+2791,Tehran,2075,8590889.0,Projected,False,Altre
+2792,Tehran,2080,8323327.0,Projected,False,Altre
+2793,Tehran,2085,8062916.0,Projected,False,Altre
+2794,Tehran,2090,7818084.0,Projected,False,Altre
+2795,Tehran,2095,7592072.0,Projected,False,Altre
+2796,Tehran,2100,7359597.0,Projected,False,Altre
+2797,Tianjin,1950,1807992.6,Historical,False,Altre
+2798,Tianjin,1955,1984028.0,Historical,False,Altre
+2799,Tianjin,1960,2107361.5,Historical,False,Altre
+2800,Tianjin,1965,2234739.5,Historical,False,Altre
+2801,Tianjin,1970,2430848.5,Historical,False,Altre
+2802,Tianjin,1975,2567069.2,Historical,False,Altre
+2803,Tianjin,1980,2629779.8,Historical,False,Altre
+2804,Tianjin,1985,2802082.2,Historical,False,Altre
+2805,Tianjin,1990,3002886.5,Historical,False,Altre
+2806,Tianjin,1995,3617716.2,Historical,False,Altre
+2807,Tianjin,2000,4302429.0,Historical,False,Altre
+2808,Tianjin,2005,4999108.5,Historical,False,Altre
+2809,Tianjin,2010,5717355.5,Historical,False,Altre
+2810,Tianjin,2015,6769579.0,Historical,False,Altre
+2811,Tianjin,2020,7042294.5,Historical,False,Altre
+2812,Tianjin,2025,7285342.0,Projected,False,Altre
+2813,Tianjin,2030,7451187.0,Projected,False,Altre
+2814,Tianjin,2035,7545362.0,Projected,False,Altre
+2815,Tianjin,2040,7644667.0,Projected,False,Altre
+2816,Tianjin,2045,7687062.0,Projected,False,Altre
+2817,Tianjin,2050,7645278.0,Projected,False,Altre
+2818,Tianjin,2055,7527944.0,Projected,False,Altre
+2819,Tianjin,2060,7350186.0,Projected,False,Altre
+2820,Tianjin,2065,7086944.0,Projected,False,Altre
+2821,Tianjin,2070,6825981.0,Projected,False,Altre
+2822,Tianjin,2075,6572982.0,Projected,False,Altre
+2823,Tianjin,2080,6317197.0,Projected,False,Altre
+2824,Tianjin,2085,6016091.0,Projected,False,Altre
+2825,Tianjin,2090,5737540.0,Projected,False,Altre
+2826,Tianjin,2095,5420834.0,Projected,False,Altre
+2827,Tianjin,2100,5122807.0,Projected,False,Altre
+2828,Tokyo,1950,12553153.0,Historical,False,Tokyo
+2829,Tokyo,1955,14510428.0,Historical,False,Tokyo
+2830,Tokyo,1960,16770008.0,Historical,False,Tokyo
+2831,Tokyo,1965,19377676.0,Historical,False,Tokyo
+2832,Tokyo,1970,21694592.0,Historical,False,Tokyo
+2833,Tokyo,1975,24281618.0,Historical,False,Tokyo
+2834,Tokyo,1980,25912200.0,Historical,False,Tokyo
+2835,Tokyo,1985,27209324.0,Historical,False,Tokyo
+2836,Tokyo,1990,28588982.0,Historical,False,Tokyo
+2837,Tokyo,1995,29222294.0,Historical,False,Tokyo
+2838,Tokyo,2000,30302560.0,Historical,False,Tokyo
+2839,Tokyo,2005,31352582.0,Historical,False,Tokyo
+2840,Tokyo,2010,32558340.0,Historical,False,Tokyo
+2841,Tokyo,2015,33103604.0,Historical,False,Tokyo
+2842,Tokyo,2020,33698876.0,Historical,False,Tokyo
+2843,Tokyo,2025,33412512.0,Projected,False,Tokyo
+2844,Tokyo,2030,33044210.0,Projected,False,Tokyo
+2845,Tokyo,2035,32475048.0,Projected,False,Tokyo
+2846,Tokyo,2040,31885168.0,Projected,False,Tokyo
+2847,Tokyo,2045,31270240.0,Projected,False,Tokyo
+2848,Tokyo,2050,30657618.0,Projected,False,Tokyo
+2849,Tokyo,2055,30009692.0,Projected,False,Tokyo
+2850,Tokyo,2060,29280886.0,Projected,False,Tokyo
+2851,Tokyo,2065,28306680.0,Projected,False,Tokyo
+2852,Tokyo,2070,27472048.0,Projected,False,Tokyo
+2853,Tokyo,2075,26639148.0,Projected,False,Tokyo
+2854,Tokyo,2080,26070340.0,Projected,False,Tokyo
+2855,Tokyo,2085,25563228.0,Projected,False,Tokyo
+2856,Tokyo,2090,25107588.0,Projected,False,Tokyo
+2857,Tokyo,2095,24580920.0,Projected,False,Tokyo
+2858,Tokyo,2100,24068934.0,Projected,False,Tokyo
+2859,Toronto,1950,780108.75,Historical,False,Altre
+2860,Toronto,1955,985538.25,Historical,False,Altre
+2861,Toronto,1960,1245131.5,Historical,False,Altre
+2862,Toronto,1965,1483033.0,Historical,False,Altre
+2863,Toronto,1970,1766417.1,Historical,False,Altre
+2864,Toronto,1975,1976141.2,Historical,False,Altre
+2865,Toronto,1980,2254508.0,Historical,False,Altre
+2866,Toronto,1985,2517598.2,Historical,False,Altre
+2867,Toronto,1990,3103486.5,Historical,False,Altre
+2868,Toronto,1995,3434429.2,Historical,False,Altre
+2869,Toronto,2000,3793455.5,Historical,False,Altre
+2870,Toronto,2005,4252595.0,Historical,False,Altre
+2871,Toronto,2010,4657336.0,Historical,False,Altre
+2872,Toronto,2015,4983632.5,Historical,False,Altre
+2873,Toronto,2020,5243724.0,Historical,False,Altre
+2874,Toronto,2025,5494430.0,Projected,False,Altre
+2875,Toronto,2030,5722032.0,Projected,False,Altre
+2876,Toronto,2035,5864349.0,Projected,False,Altre
+2877,Toronto,2040,5984020.0,Projected,False,Altre
+2878,Toronto,2045,6081152.0,Projected,False,Altre
+2879,Toronto,2050,6168899.0,Projected,False,Altre
+2880,Toronto,2055,6235847.0,Projected,False,Altre
+2881,Toronto,2060,6314522.0,Projected,False,Altre
+2882,Toronto,2065,6393733.0,Projected,False,Altre
+2883,Toronto,2070,6472029.0,Projected,False,Altre
+2884,Toronto,2075,6539828.0,Projected,False,Altre
+2885,Toronto,2080,6602164.0,Projected,False,Altre
+2886,Toronto,2085,6661569.0,Projected,False,Altre
+2887,Toronto,2090,6720296.0,Projected,False,Altre
+2888,Toronto,2095,6772537.0,Projected,False,Altre
+2889,Toronto,2100,6850078.0,Projected,False,Altre
+2890,Wenzhou,1950,559408.0,Historical,False,Altre
+2891,Wenzhou,1955,764452.2,Historical,False,Altre
+2892,Wenzhou,1960,1146178.6,Historical,False,Altre
+2893,Wenzhou,1965,1611501.9,Historical,False,Altre
+2894,Wenzhou,1970,1808722.2,Historical,False,Altre
+2895,Wenzhou,1975,1970886.5,Historical,False,Altre
+2896,Wenzhou,1980,2222233.8,Historical,False,Altre
+2897,Wenzhou,1985,2411049.5,Historical,False,Altre
+2898,Wenzhou,1990,2710362.5,Historical,False,Altre
+2899,Wenzhou,1995,3112492.5,Historical,False,Altre
+2900,Wenzhou,2000,3388532.0,Historical,False,Altre
+2901,Wenzhou,2005,3770596.5,Historical,False,Altre
+2902,Wenzhou,2010,4107073.5,Historical,False,Altre
+2903,Wenzhou,2015,4174587.8,Historical,False,Altre
+2904,Wenzhou,2020,4117993.8,Historical,False,Altre
+2905,Wenzhou,2025,4158195.0,Projected,False,Altre
+2906,Wenzhou,2030,4207360.0,Projected,False,Altre
+2907,Wenzhou,2035,4210235.0,Projected,False,Altre
+2908,Wenzhou,2040,4191721.0,Projected,False,Altre
+2909,Wenzhou,2045,4156993.0,Projected,False,Altre
+2910,Wenzhou,2050,4094852.0,Projected,False,Altre
+2911,Wenzhou,2055,4007225.0,Projected,False,Altre
+2912,Wenzhou,2060,3890511.0,Projected,False,Altre
+2913,Wenzhou,2065,3726207.0,Projected,False,Altre
+2914,Wenzhou,2070,3595977.0,Projected,False,Altre
+2915,Wenzhou,2075,3403409.0,Projected,False,Altre
+2916,Wenzhou,2080,3257726.0,Projected,False,Altre
+2917,Wenzhou,2085,3086530.0,Projected,False,Altre
+2918,Wenzhou,2090,2931685.0,Projected,False,Altre
+2919,Wenzhou,2095,2764365.0,Projected,False,Altre
+2920,Wenzhou,2100,2603293.0,Projected,False,Altre
+2921,Wuhan,1950,884878.6,Historical,False,Altre
+2922,Wuhan,1955,1135756.5,Historical,False,Altre
+2923,Wuhan,1960,1244762.6,Historical,False,Altre
+2924,Wuhan,1965,1362023.1,Historical,False,Altre
+2925,Wuhan,1970,1528711.5,Historical,False,Altre
+2926,Wuhan,1975,1665770.9,Historical,False,Altre
+2927,Wuhan,1980,1983630.5,Historical,False,Altre
+2928,Wuhan,1985,2341145.2,Historical,False,Altre
+2929,Wuhan,1990,2747486.0,Historical,False,Altre
+2930,Wuhan,1995,3968928.5,Historical,False,Altre
+2931,Wuhan,2000,5637243.0,Historical,False,Altre
+2932,Wuhan,2005,6197658.5,Historical,False,Altre
+2933,Wuhan,2010,6720499.5,Historical,False,Altre
+2934,Wuhan,2015,7072984.0,Historical,False,Altre
+2935,Wuhan,2020,7558701.0,Historical,False,Altre
+2936,Wuhan,2025,7363548.0,Projected,False,Altre
+2937,Wuhan,2030,7131478.0,Projected,False,Altre
+2938,Wuhan,2035,6919628.0,Projected,False,Altre
+2939,Wuhan,2040,6688317.0,Projected,False,Altre
+2940,Wuhan,2045,6467931.0,Projected,False,Altre
+2941,Wuhan,2050,6157042.0,Projected,False,Altre
+2942,Wuhan,2055,5905473.0,Projected,False,Altre
+2943,Wuhan,2060,5595169.0,Projected,False,Altre
+2944,Wuhan,2065,5273479.0,Projected,False,Altre
+2945,Wuhan,2070,4998799.0,Projected,False,Altre
+2946,Wuhan,2075,4725988.0,Projected,False,Altre
+2947,Wuhan,2080,4465598.0,Projected,False,Altre
+2948,Wuhan,2085,4198439.0,Projected,False,Altre
+2949,Wuhan,2090,3945464.0,Projected,False,Altre
+2950,Wuhan,2095,3681559.0,Projected,False,Altre
+2951,Wuhan,2100,3452074.0,Projected,False,Altre
+2952,Xi'an,1950,898796.25,Historical,False,Altre
+2953,Xi'an,1955,1050104.6,Historical,False,Altre
+2954,Xi'an,1960,1150890.1,Historical,False,Altre
+2955,Xi'an,1965,1259307.5,Historical,False,Altre
+2956,Xi'an,1970,1413425.4,Historical,False,Altre
+2957,Xi'an,1975,1540148.5,Historical,False,Altre
+2958,Xi'an,1980,1682000.8,Historical,False,Altre
+2959,Xi'an,1985,2065121.6,Historical,False,Altre
+2960,Xi'an,1990,2796240.2,Historical,False,Altre
+2961,Xi'an,1995,3402115.8,Historical,False,Altre
+2962,Xi'an,2000,3982039.8,Historical,False,Altre
+2963,Xi'an,2005,4388191.0,Historical,False,Altre
+2964,Xi'an,2010,4738856.5,Historical,False,Altre
+2965,Xi'an,2015,5010105.0,Historical,False,Altre
+2966,Xi'an,2020,5275230.0,Historical,False,Altre
+2967,Xi'an,2025,5231053.0,Projected,False,Altre
+2968,Xi'an,2030,5157574.0,Projected,False,Altre
+2969,Xi'an,2035,5063637.0,Projected,False,Altre
+2970,Xi'an,2040,4961308.0,Projected,False,Altre
+2971,Xi'an,2045,4885296.0,Projected,False,Altre
+2972,Xi'an,2050,4744642.0,Projected,False,Altre
+2973,Xi'an,2055,4614514.0,Projected,False,Altre
+2974,Xi'an,2060,4448893.0,Projected,False,Altre
+2975,Xi'an,2065,4264902.0,Projected,False,Altre
+2976,Xi'an,2070,4102998.0,Projected,False,Altre
+2977,Xi'an,2075,3928198.0,Projected,False,Altre
+2978,Xi'an,2080,3709180.0,Projected,False,Altre
+2979,Xi'an,2085,3533822.0,Projected,False,Altre
+2980,Xi'an,2090,3367433.0,Projected,False,Altre
+2981,Xi'an,2095,3144477.0,Projected,False,Altre
+2982,Xi'an,2100,2965903.0,Projected,False,Altre
+2983,Yangon,1950,1234737.6,Historical,False,Altre
+2984,Yangon,1955,1381304.2,Historical,False,Altre
+2985,Yangon,1960,1545298.5,Historical,False,Altre
+2986,Yangon,1965,1728767.5,Historical,False,Altre
+2987,Yangon,1970,1933983.8,Historical,False,Altre
+2988,Yangon,1975,2163478.5,Historical,False,Altre
+2989,Yangon,1980,2450921.0,Historical,False,Altre
+2990,Yangon,1985,2749365.8,Historical,False,Altre
+2991,Yangon,1990,3068108.2,Historical,False,Altre
+2992,Yangon,1995,3426420.0,Historical,False,Altre
+2993,Yangon,2000,3804518.2,Historical,False,Altre
+2994,Yangon,2005,4222366.5,Historical,False,Altre
+2995,Yangon,2010,4679491.0,Historical,False,Altre
+2996,Yangon,2015,5176966.0,Historical,False,Altre
+2997,Yangon,2020,5423224.5,Historical,False,Altre
+2998,Yangon,2025,5618303.0,Projected,False,Altre
+2999,Yangon,2030,5783733.0,Projected,False,Altre
+3000,Yangon,2035,5897685.0,Projected,False,Altre
+3001,Yangon,2040,5975558.0,Projected,False,Altre
+3002,Yangon,2045,6032886.0,Projected,False,Altre
+3003,Yangon,2050,6050413.0,Projected,False,Altre
+3004,Yangon,2055,6055139.0,Projected,False,Altre
+3005,Yangon,2060,6030347.0,Projected,False,Altre
+3006,Yangon,2065,5989737.0,Projected,False,Altre
+3007,Yangon,2070,5933621.0,Projected,False,Altre
+3008,Yangon,2075,5865197.0,Projected,False,Altre
+3009,Yangon,2080,5788664.0,Projected,False,Altre
+3010,Yangon,2085,5705135.0,Projected,False,Altre
+3011,Yangon,2090,5614434.0,Projected,False,Altre
+3012,Yangon,2095,5517750.0,Projected,False,Altre
+3013,Yangon,2100,5420061.0,Projected,False,Altre
+3014,Yaounde,1950,84658.86,Historical,False,Altre
+3015,Yaounde,1955,117856.49,Historical,False,Altre
+3016,Yaounde,1960,164074.39,Historical,False,Altre
+3017,Yaounde,1965,221375.8,Historical,False,Altre
+3018,Yaounde,1970,318024.75,Historical,False,Altre
+3019,Yaounde,1975,455219.1,Historical,False,Altre
+3020,Yaounde,1980,606777.5,Historical,False,Altre
+3021,Yaounde,1985,776438.6,Historical,False,Altre
+3022,Yaounde,1990,976041.4,Historical,False,Altre
+3023,Yaounde,1995,1244846.9,Historical,False,Altre
+3024,Yaounde,2000,1578630.6,Historical,False,Altre
+3025,Yaounde,2005,2063605.4,Historical,False,Altre
+3026,Yaounde,2010,2664845.2,Historical,False,Altre
+3027,Yaounde,2015,3462489.8,Historical,False,Altre
+3028,Yaounde,2020,4439504.5,Historical,False,Altre
+3029,Yaounde,2025,5106087.0,Projected,False,Altre
+3030,Yaounde,2030,5799222.0,Projected,False,Altre
+3031,Yaounde,2035,6491130.0,Projected,False,Altre
+3032,Yaounde,2040,7256939.0,Projected,False,Altre
+3033,Yaounde,2045,7954625.0,Projected,False,Altre
+3034,Yaounde,2050,8661147.0,Projected,False,Altre
+3035,Yaounde,2055,9295515.0,Projected,False,Altre
+3036,Yaounde,2060,9917020.0,Projected,False,Altre
+3037,Yaounde,2065,10435106.0,Projected,False,Altre
+3038,Yaounde,2070,10953267.0,Projected,False,Altre
+3039,Yaounde,2075,11395229.0,Projected,False,Altre
+3040,Yaounde,2080,11838634.0,Projected,False,Altre
+3041,Yaounde,2085,12209563.0,Projected,False,Altre
+3042,Yaounde,2090,12570088.0,Projected,False,Altre
+3043,Yaounde,2095,12874497.0,Projected,False,Altre
+3044,Yaounde,2100,13228420.0,Projected,False,Altre
+3045,Zhengzhou,1950,379228.8,Historical,False,Altre
+3046,Zhengzhou,1955,457175.25,Historical,False,Altre
+3047,Zhengzhou,1960,550445.4,Historical,False,Altre
+3048,Zhengzhou,1965,661671.44,Historical,False,Altre
+3049,Zhengzhou,1970,815856.25,Historical,False,Altre
+3050,Zhengzhou,1975,976637.94,Historical,False,Altre
+3051,Zhengzhou,1980,1242882.0,Historical,False,Altre
+3052,Zhengzhou,1985,1391886.4,Historical,False,Altre
+3053,Zhengzhou,1990,1593137.8,Historical,False,Altre
+3054,Zhengzhou,1995,2132523.2,Historical,False,Altre
+3055,Zhengzhou,2000,2795397.5,Historical,False,Altre
+3056,Zhengzhou,2005,3310233.2,Historical,False,Altre
+3057,Zhengzhou,2010,3957738.2,Historical,False,Altre
+3058,Zhengzhou,2015,4433054.5,Historical,False,Altre
+3059,Zhengzhou,2020,4903582.5,Historical,False,Altre
+3060,Zhengzhou,2025,4878035.0,Projected,False,Altre
+3061,Zhengzhou,2030,4825163.0,Projected,False,Altre
+3062,Zhengzhou,2035,4755911.0,Projected,False,Altre
+3063,Zhengzhou,2040,4668283.0,Projected,False,Altre
+3064,Zhengzhou,2045,4562153.0,Projected,False,Altre
+3065,Zhengzhou,2050,4438814.0,Projected,False,Altre
+3066,Zhengzhou,2055,4288124.0,Projected,False,Altre
+3067,Zhengzhou,2060,4072993.0,Projected,False,Altre
+3068,Zhengzhou,2065,3886311.0,Projected,False,Altre
+3069,Zhengzhou,2070,3683641.0,Projected,False,Altre
+3070,Zhengzhou,2075,3505150.0,Projected,False,Altre
+3071,Zhengzhou,2080,3322655.0,Projected,False,Altre
+3072,Zhengzhou,2085,3114600.0,Projected,False,Altre
+3073,Zhengzhou,2090,2944918.0,Projected,False,Altre
+3074,Zhengzhou,2095,2697812.0,Projected,False,Altre
+3075,Zhengzhou,2100,2544317.0,Projected,False,Altre
