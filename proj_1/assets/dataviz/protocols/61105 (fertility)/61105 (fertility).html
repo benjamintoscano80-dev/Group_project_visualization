@@ -19,7 +19,7 @@
 		<div id="topbar">
 			<nav>
 				<div class="go_home">
-					<a href="../../../../../../../popuplation_big_cities" title="Go back home">
+					<a href="https://dataviz-supsi.github.io/2026/" title="Go back home">
 						<span>
 							←
 						</span>
@@ -33,12 +33,12 @@
 		<main style="width: 100%;">
 			<header class="protocol">
 				<span>
-					<a href="../../../../../../../popuplation_big_cities" title="Go back">
+					<a href="../../../../big_city.html" title="Go back">
 						← Back
 					</a>
 				</span>
 				<h1>
-					bar char and map
+    				Japan fertility rate over time
 				</h1>
 				<h2>
 					Visualization protocol
@@ -50,7 +50,7 @@
 					<p>11/11/2026</p><br/>
 					
 					<h4>Data source</h4>
-					<p><a href="https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities?time=earliest..latest">Name of the data source</a></p><br/>
+					<p><a href="https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?end=2024&locations=JP&start=1960&view=chart&year=2024">World Development Indicators</a></p><br/>
 
 					<h4>Raw dataset</h4>
 					<p>
@@ -64,20 +64,13 @@
 					
 					<h4>Protocol</h4>
 					<ol style="font-size: 1.3rem;">
-						<li>load the raw dataset</li>
+						<li>Load the raw dataset</li>
 						<ol style="font-size: 0.9em; margin-top: 0.4rem;">
-							<li>Check file encoding and delimiter</li>
-							<li>Inspect missing values</li>
+							<li>skip the first four rows, because there is only the metadata of the dataset</li>
+							<li>deleted the columns with only null values</li>
 						</ol>
-						<li>Action n. 2</li>
-						<li>Action n. 3</li>
-						<li>Action n. 4</li>
-						<li>Action n. 5</li>
-						<li>Action n. 6</li>
-						<li>Action n. 7</li>
-						<li>Action n. 8</li>
-						<li>Action n. 9</li>
-						<li>Action n. 10</li>
+						<li>Isolate the rows with Japan as country name</li>
+						<li>Save the clean dataset</li>
 					</ol>
 					
 				</section>
