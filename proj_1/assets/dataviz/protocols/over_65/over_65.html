@@ -13,13 +13,13 @@
 		<meta name="theme-color" content="black"> <!-- Chrome, Firefox OS and Opera -->
 		<meta name="msapplication-navbutton-color" content="black"> <!-- Windows Phone -->
 		<meta name="apple-mobile-web-app-status-bar-style" content="black"> <!-- iOS Safari -->
-		<link type="text/css" rel="stylesheet" href="../../../style/style.css">	
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">
 	</head>
 	<body>
 		<div id="topbar">
 			<nav>
 				<div class="go_home">
-					<a href="../../../../../../../popuplation_big_cities" title="Go back home">
+					<a href="https://dataviz-supsi.github.io/2026/" title="Go back home">
 						<span>
 							←
 						</span>
@@ -33,12 +33,12 @@
 		<main style="width: 100%;">
 			<header class="protocol">
 				<span>
-					<a href="../../../../../../../popuplation_big_cities" title="Go back">
+					<a href="../../../../big_city.html" title="Go back">
 						← Back
 					</a>
 				</span>
 				<h1>
-					Title of the data visualization n. 1
+					Japan population aged 65+ over time
 				</h1>
 				<h2>
 					Visualization protocol
@@ -47,30 +47,32 @@
 			<article>
 				<section>
 					<h4>Timestamp</h4>
-					<p>Date</p><br/>
-					
-					<h4>Data source</h4>
-					<p><a href="https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv">Name of the data source</a></p><br/>
+					<p>11/11/2026</p><br/>
 
-					<h4>Dataset</h4>
+					<h4>Data source</h4>
+					<p><a href="https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP">World Development Indicators</a></p><br/>
+
+					<h4>Raw dataset</h4>
 					<p>
-						<a href="../../dataset+metadata.zip">Download the dataset and the metadata</a>
+						<a href="../../../../datasets/over_65/over_65%20-%20japan.csv">Download the raw dataset</a>
 					</p><br/>
-				
+
+					<h4>Clean dataset</h4>
+					<p>
+						<a href="../../../../datasets/life_expectacy/japan_life_expectancy.csv">Download the clean dataset</a>
+					</p><br/>
+
 					<h4>Protocol</h4>
 					<ol style="font-size: 1.3rem;">
-						<li>Action n. 1</li>
-						<li>Action n. 2</li>
-						<li>Action n. 3</li>
-						<li>Action n. 4</li>
-						<li>Action n. 5</li>
-						<li>Action n. 6</li>
-						<li>Action n. 7</li>
-						<li>Action n. 8</li>
-						<li>Action n. 9</li>
-						<li>Action n. 10</li>
+						<li>Load the raw dataset</li>
+						<ol style="font-size: 0.9em; margin-top: 0.4rem;">
+							<li>skip the first four rows, because there is only the metadata of the dataset</li>
+							<li>deleted the columns with only null values</li>
+						</ol>
+						<li>Isolate the rows with Japan as country name</li>
+						<li>Save the clean dataset</li>
 					</ol>
-					
+
 				</section>
 			</article>
 		</main>
