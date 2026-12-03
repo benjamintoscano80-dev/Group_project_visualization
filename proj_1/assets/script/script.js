@@ -95,7 +95,7 @@ const DV_BOX = document.getElementById("dv-box")
 const CAPTION = document.getElementById("dv-caption")
 
 BUTTON1.addEventListener("click", () => {
-    DV_BOX.src = "assets/images/01.png"
+    DV_BOX.src = "assets/images/largest_cities.png"
     DV_BOX.alt = "alternative text of the dv n. 1"
     CAPTION.innerText = "caption of the dv n. 1"
 
