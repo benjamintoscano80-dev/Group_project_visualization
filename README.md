@@ -33,22 +33,22 @@ print(df.columns)
 ## Data visualizations
 
 
-### Title of the data visualization n. 1 
+### Population growth map
 
 
 [<img src="assets/images/03.png" width="800" alt="Placeholder image">]()
 
-### Title of the data visualization n. 2
+### Top 5 cities
 
 
 [<img src="assets/images/04.png" width="800" alt="Placeholder image">]()
 
-### Title of the data visualization n. 3 
+### Japan fertility rate over time 
 
 
 [<img src="assets/images/03.png" width="800" alt="Placeholder image">]()
 
-### Title of the data visualization n. 4
+### Japan population aged 65+ over time
 
 
 [<img src="assets/images/04.png" width="800" alt="Placeholder image">]()
