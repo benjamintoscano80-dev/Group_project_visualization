@@ -13,7 +13,7 @@
 		<meta name="theme-color" content="black"> <!-- Chrome, Firefox OS and Opera -->
 		<meta name="msapplication-navbutton-color" content="black"> <!-- Windows Phone -->
 		<meta name="apple-mobile-web-app-status-bar-style" content="black"> <!-- iOS Safari -->
-		<link type="text/css" rel="stylesheet" href="../../../style/style.css">	
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">
 	</head>
 	<body>
 		<div id="topbar">
@@ -38,7 +38,7 @@
 					</a>
 				</span>
 				<h1>
-					Population growth map
+					Japan population aged 65+ over time
 				</h1>
 				<h2>
 					Visualization protocol
@@ -47,36 +47,61 @@
 			<article>
 				<section>
 					<h4>Timestamp</h4>
-					<p>Date</p><br/>
-					
+					<p>18/11/2026</p><br/>
+
+					<h4>last update</h4>
+					<p>11/11/2026</p><br/>
+
 					<h4>Data source</h4>
-					<p><a href="https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities?time=earliest..latest">Name of the data source</a></p><br/>
+					<p><a href="https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=JP">World Development Indicators</a></p><br/>
 
 					<h4>Raw dataset</h4>
 					<p>
-						<a href="../../../../datasets/largest_cities/population-of-the-worlds-largest-cities.csv">Download the raw dataset</a>
+						<a href="../../../../datasets/over_65/over_65%20-%20japan.csv">Download the raw dataset</a>
 					</p><br/>
 
-					<h4>Clean datasets</h4>
+					<h4>Clean dataset</h4>
 					<p>
-						<a href="../../../../datasets/largest_cities/countries_population_1950_2020.csv">Download the clean dataset from 1950 to 2020 (history)</a>
-						<a href="../../../../datasets/largest_cities/countries_population_2021_2100.csv">Download the clean dataset from 2021 to 2100 (predictions)</a>
+						<a href="../../../../datasets/life_expectacy/japan_life_expectancy.csv">Download the clean dataset</a>
 					</p><br/>
-				
+
 					<h4>Protocol</h4>
-					<ol style="font-size: 1.3rem;">
-						<li>Action n. 1</li>
-						<li>Action n. 2</li>
-						<li>Action n. 3</li>
-						<li>Action n. 4</li>
-						<li>Action n. 5</li>
-						<li>Action n. 6</li>
-						<li>Action n. 7</li>
-						<li>Action n. 8</li>
-						<li>Action n. 9</li>
-						<li>Action n. 10</li>
+					<ol style="font-size: 1rem;">
+						<li>Load the raw dataset for the top 100 most populous cities</li>
+						<li>Merge historical and projected series</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>create a variable for each column to merge, for make easier the next step</li>
+							<li>create the column "population"  where there is the historical and the projected of the population columns</li>
+							<li>create the column "country name"  where there is the historical and the projected of the annotation columns</li>
+							<li>check that no unexpected missing values remain in population or country name</li>
+						</ol>
+						<li>Add the column with the country image</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">	<li>create a dictionary with the country name and the respective abbreviation in ISO 2</li>
+							<li>check if there is all country that we have in the dictionary</li>
+							<li>create a copy of the column country name as the column region</li>
+							<li>generate image URLs with FlagCDN and the dictionary create before</li>
+						</ol>
+						<li>Create intermediate years for a smoother animation </li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>separate the metadata (city name, region, flag URL) and pivot the population data into wide format with cities as rows and years as columns</li>
+							<li>reindex the year columns to include every single year between the minimum and maximum year in the dataset</li>
+							<li>interpolate missing intermediate values using the selected method "log-linear CAGR" strictly inside the observed range without extrapolating before the first or after the last known point</li>
+							<li>round interpolated populations to integers and reattach metadata with string year headers</li>
+						</ol>
+						<li>Aggregate city populations at the country level</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>group by "region" and "image_url"</li>
+							<li>sum annual populations across all cities in each country, the years with no observed city data for a country stay with the count at one</li>
+						</ol>
+						<li>Split and save the clean datasets</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>identify metadata columns in this way these columns are both in history and projection subsets</li>
+							<li>split year columns at the 2020 cutoff into historical (1950–2020) and projected (2021–2100) subsets</li>
+							<li>verify that no year columns are lost or duplicated during the split</li>
+							<li>export both tables as separate clean CSV files without row indices</li>
+						</ol>
 					</ol>
-					
+
 				</section>
 			</article>
 		</main>
