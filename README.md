@@ -39,7 +39,7 @@ print(df.columns)
 
 |In 2020| In 2100|
 | :---: | :---: |
-| [![In 2020](assets/plots/plot_immage/Population_growth_map_history.png)](assets/plots/plot_refferences/largest_cities_world/history_plot.html) | [![In 2100](assets/plots/plot_immage/Population_growth_map_prediction.png)](https://github.com/benjamintoscano80-dev/proj_1/blob/main/assets/plots/plot_refferences/largest_cities_world/prediction_plot.html) |
+| [![In 2020](assets/plots/plot_immage/Population_growth_map_history.png)](assets/plots/plot_refferences/largest_cities_world/history_plot.html) | [![In 2100](assets/plots/plot_immage/Population_growth_map_prediction.png)](assets/plots/plot_refferences/largest_cities_world/prediction_plot.html) |
 | *click to open the interactive version* |  *click to open the interactive version*|
 
 
