@@ -36,9 +36,15 @@ print(df.columns)
 
 
 ### Population growth map
+
+
+
+
 | In 2020 | In 2100 |
-|:-------:|:-------:|
+| :---: | :---: |
 | [![In 2020](assets/plots/plot_immage/Population_growth_map_history.png)](assets/plots/plot_refferences/largest_cities_world/history_plot.html) | [![In 2100](assets/plots/plot_immage/Population_growth_map_prediction.png)](assets/plots/plot_refferences/largest_cities_world/prediction_plot.html) |
+
+
 ###### *click the immage to open the interactive version*
 
 ### Top 10 cities
