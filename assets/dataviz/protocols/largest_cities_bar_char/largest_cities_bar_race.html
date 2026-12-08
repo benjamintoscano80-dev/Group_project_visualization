@@ -74,7 +74,8 @@
 							<li>check that no unexpected missing values remain in population or country name</li>
 						</ol>
 						<li>Add the column with the country image</li>
-						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">	<li>create a dictionary with the country name and the respective abbreviation in ISO 2</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>create a dictionary with the country name and the respective abbreviation in ISO 2</li>
 							<li>check if there is all country that we have in the dictionary</li>
 							<li>create a copy of the column country name as the column region</li>
 							<li>generate image URLs with FlagCDN and the dictionary create before</li>
@@ -85,11 +86,6 @@
 							<li>reindex the year columns to include every single year between the minimum and maximum year in the dataset</li>
 							<li>interpolate missing intermediate values using the selected method "log-linear CAGR" strictly inside the observed range without extrapolating before the first or after the last known point</li>
 							<li>round interpolated populations to integers and reattach metadata with string year headers</li>
-						</ol>
-						<li>Aggregate city populations at the country level</li>
-						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
-							<li>group by "region" and "image_url"</li>
-							<li>sum annual populations across all cities in each country, the years with no observed city data for a country stay with the count at one</li>
 						</ol>
 						<li>Split and save the clean datasets</li>
 						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
