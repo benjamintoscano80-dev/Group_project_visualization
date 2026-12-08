@@ -10,6 +10,7 @@ Project main file: [Big_city](big_city.html)
 
 Project repository: [Population in big cities](https://github.com/benjamintoscano80-dev/proj_1)
 
+jjjj
 ## Abstract
 
 
@@ -39,27 +40,19 @@ print(df.columns)
 
 <table>
   <tr>
-    <th align="center">Historical</th>
-    <th align="center">Prediction</th>
+    <th align="center">In 2020</th>
+    <th align="center">In 2100</th>
   </tr>
   <tr>
     <td align="center">
-      <div class="flourish-embed flourish-map" data-src="visualisation/31106421">
-                    <script src="https://public.flourish.studio/resources/embed.js"></script>
-                    <noscript><img src="https://public.flourish.studio/visualisation/31106421/thumbnail" width="100%" alt="map visualization" /></noscript>
-                    </div>
-                <div class="flourish-fallback" data-for="visualisation/31106421">
-                <a href="https://public.flourish.studio/visualisation/31106421/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31106421/visualisation.json?ref=embed-script</a></div>
-			
+      <a href="assets/plots/plot_refferences/largest_cities_world/history_plot.html">
+        <img src="assets/plots/plot_immage/Population_growth_map_history.png" alt="In 2020" width="100%">
+      </a>
     </td>
     <td align="center">
-     <div class="flourish-embed flourish-map" data-src="visualisation/31115261">
-                    <script src="https://public.flourish.studio/resources/embed.js"></script>
-                    <noscript><img src="https://public.flourish.studio/visualisation/31115261/thumbnail" width="100%" alt="map visualization" /></noscript>
-                    </div>
-				<div class="flourish-fallback" data-for="visualisation/31115261">
-                <a href="https://public.flourish.studio/visualisation/31115261/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31115261/visualisation.json?ref=embed-script</a></div>
-           
+      <a href="assets/plots/plot_refferences/largest_cities_world/prediction_plot.html">
+        <img src="assets/plots/plot_immage/Population_growth_map_prediction.png" alt="In 2100" width="100%">
+      </a>
     </td>
   </tr>
 </table>
