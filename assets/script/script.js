@@ -85,7 +85,7 @@ function highlight(){ // dv1
 // highlight();
 
 // =================
-// add the buttons that switch between different images
+// add the buttons that switch between different plots
 
 
 const BUTTON1 = document.getElementById("button-id1")
@@ -95,7 +95,7 @@ const DV_BOX = document.getElementById("dv-box")
 const CAPTION = document.getElementById("dv-caption")
 
 BUTTON1.addEventListener("click", () => {
-    DV_BOX.src = "assets/images/largest_cities_world.png"
+    DV_BOX.src = "assets/plots/largest_cities_world.png"
     DV_BOX.alt = "alternative text of the dv n. 1"
     CAPTION.innerText = "caption of the dv n. 1"
 
@@ -104,7 +104,7 @@ BUTTON1.addEventListener("click", () => {
 })
 
 BUTTON2.addEventListener("click", () => {
-    DV_BOX.src = "assets/images/02.png"
+    DV_BOX.src = "assets/plots/02.png"
     DV_BOX.alt = "alternative text of the dv n. 2"
     CAPTION.innerText = "caption of the dv n. 2"
 

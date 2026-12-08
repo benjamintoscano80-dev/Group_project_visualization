@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Page title | Data visualization course</title>
+		<meta name="description"content="Project description">
+		<meta name="author" content="Authors' name and ssurname">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- allow webpage to be run in full-screen mode -->
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<!-- set nav bar color -->
+		<meta name="theme-color" content="black"> <!-- Chrome, Firefox OS and Opera -->
+		<meta name="msapplication-navbutton-color" content="black"> <!-- Windows Phone -->
+		<meta name="apple-mobile-web-app-status-bar-style" content="black"> <!-- iOS Safari -->
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">	
+	</head>
+	<body>
+		<div id="topbar">
+			<nav>
+				<div class="go_home">
+					<a href="https://dataviz-supsi.github.io/2026/" title="Go back home">
+						<span>
+							←
+						</span>
+						<span>
+							Data visualization course
+						</span>
+					</a>
+				</div>
+			</nav>
+		</div>
+		<main style="width: 100%;">
+			<header class="protocol">
+				<span>
+					<a href="../../../../big_city.html" title="Go back">
+						← Back
+					</a>
+				</span>
+				<h1>
+					Life expectative
+				</h1>
+				<h2>
+					Visualization protocol
+				</h2>
+			</header>
+			<article>
+				<section>
+					<h4>Timestamp</h4>
+					<p>18/11/2026</p><br/>
+
+					<h4>last update</h4>
+					<p>11/11/2026</p><br/>
+
+					<h4>Data source</h4>
+					<p><a href="">???</a></p><br/>
+
+					<h4>Raw dataset</h4>
+					<p>
+						<a href="../../../../datasets/life_expectacy/API_SP-DYN-LE00-IN_DS2_en_csv_v2_70864.csv">Download the raw dataset</a>
+					</p><br/>
+
+					<h4>Clean dataset</h4>
+					<p>
+						<a href="../../../../datasets/life_expectacy/japan_life_expectancy.csv">Download the clean dataset</a>
+					</p><br/>
+
+					<h4>Protocol</h4>
+					<ol style="font-size: 1rem;">
+						<li>Load the raw dataset</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">	<li>skip the first four rows, because there is only the metadata of the dataset</li>
+							<li>deleted the columns with only null values</li>
+						</ol>
+						<li>Isolate the rows with Japan as country name</li>
+						<li>Save the clean dataset</li>
+					</ol>
+
+				</section>
+			</article>
+		</main>
+	</body>
+</html>
