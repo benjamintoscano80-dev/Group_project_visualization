@@ -38,11 +38,24 @@ print(df.columns)
 ### Population growth map
 
 
-
-
-| In 2020 | In 2100 |
-| :---: | :---: |
-| [![In 2020](assets/plots/plot_immage/Population_growth_map_history.png)](assets/plots/plot_refferences/largest_cities_world/history_plot.html) | [![In 2100](assets/plots/plot_immage/Population_growth_map_prediction.png)](assets/plots/plot_refferences/largest_cities_world/prediction_plot.html) |
+<table>
+  <tr>
+    <th align="center">In 2020</th>
+    <th align="center">In 2100</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="assets/plots/plot_refferences/largest_cities_world/history_plot.html">
+        <img src="assets/plots/plot_immage/Population_growth_map_history.png" alt="In 2020" width="100%">
+      </a>
+    </td>
+    <td align="center">
+      <a href="assets/plots/plot_refferences/largest_cities_world/prediction_plot.html">
+        <img src="assets/plots/plot_immage/Population_growth_map_prediction.png" alt="In 2100" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 ###### *click the immage to open the interactive version*
