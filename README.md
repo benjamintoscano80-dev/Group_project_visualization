@@ -34,23 +34,23 @@ print(df.columns)
 ## Data visualizations
 
 
-### Population growth map
+### Global Population Growth of Megacities
 
 
 <table>
   <tr>
-    <th align="center">In 2020</th>
-    <th align="center">In 2100</th>
+    <th align="center">Visualization from 1950 to 2020</th>
+    <th align="center">Visualization from 2021 to 2100</th>
   </tr>
   <tr>
     <td align="center">
       <a href="assets/plots/plot_refferences/largest_cities_world/history_plot.html">
-        <img src="assets/plots/plot_immage/Population_growth_map_history.png" alt="In 2020" width="100%">
+        <img src="assets/plots/plot_immage/Population_growth_map_history.png" alt="Visualization from 1950 to 2020" width="100%">
       </a>
     </td>
     <td align="center">
       <a href="assets/plots/plot_refferences/largest_cities_world/prediction_plot.html">
-        <img src="assets/plots/plot_immage/Population_growth_map_prediction.png" alt="In 2100" width="100%">
+        <img src="assets/plots/plot_immage/Population_growth_map_prediction.png" alt="Visualization from 2021 to 2100" width="100%">
       </a>
     </td>
   </tr>
@@ -61,9 +61,24 @@ print(df.columns)
 
 ### Top 10 cities
 
-|In 2020| In 2100|
-| :---: | :---: |
-| [![In 2020](assets/plots/plot_immage/Top_10_cities_history.png)](assets/plots/plot_refferences/largest_cities_bar_char/history_plot.html) | [![In 2100](assets/plots/plot_immage/Top_10_cities_prediction.png)](assets/plots/plot_refferences/largest_cities_bar_char/prediction_plot.html) |
+<table>
+  <tr>
+    <th align="center">Visualization from 1950 to 2020</th>
+    <th align="center">Visualization from 2021 to 2100</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="assets/plots/plot_refferences/largest_cities_bar_char/history_plot.html">
+        <img src="assets/plots/plot_immage/Top_10_cities_history.png" alt="Visualization from 1950 to 2020" width="100%">
+      </a>
+    </td>
+    <td align="center">
+      <a href="assets/plots/plot_refferences/largest_cities_world/prediction_plot.html">
+        <img src="assets/plots/plot_immage/Top_10_cities_prediction.png" alt="Visualization from 2021 to 2100" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ###### *click the immage to open the interactive version*
 
