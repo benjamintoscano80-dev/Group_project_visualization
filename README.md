@@ -73,7 +73,7 @@ print(df.columns)
       </a>
     </td>
     <td align="center">
-      <a href="assets/plots/plot_refferences/largest_cities_world/prediction_plot.html">
+      <a href="assets/plots/plot_refferences/largest_cities_bar_char/prediction_plot.html">
         <img src="assets/plots/plot_immage/Top_10_cities_prediction.png" alt="Visualization from 2021 to 2100" width="100%">
       </a>
     </td>
