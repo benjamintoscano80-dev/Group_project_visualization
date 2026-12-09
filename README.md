@@ -59,10 +59,6 @@ print(df.columns)
 
 ###### *click the immage to open the interactive version*
 
-
-
-
-
 ### Top 10 cities
 
 |In 2020| In 2100|
