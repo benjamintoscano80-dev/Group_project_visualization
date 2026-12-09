@@ -10,7 +10,6 @@ Project main file: [Big_city](big_city.html)
 
 Project repository: [Population in big cities](https://github.com/benjamintoscano80-dev/proj_1)
 
-jjjj
 ## Abstract
 
 
@@ -59,6 +58,10 @@ print(df.columns)
 
 
 ###### *click the immage to open the interactive version*
+
+
+
+
 
 ### Top 10 cities
 
