@@ -86,11 +86,6 @@
 							<li>interpolate missing intermediate values using the selected method "log-linear CAGR" strictly inside the observed range without extrapolating before the first or after the last known point</li>
 							<li>round interpolated populations to integers and reattach metadata with string year headers</li>
 						</ol>
-						<li>Aggregate city populations at the country level</li>
-						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
-							<li>group by "region" and "image_url"</li>
-							<li>sum annual populations across all cities in each country, the years with no observed city data for a country stay with the count at one</li>
-						</ol>
 						<li>Rename some country for matching the name given in flourish in the "region geometry" section </li>
 						<li>Adding the population of Taiwan at the China, because Taiwan has not recognized from all country as an independent country and so for make the visualization simpler we sum the two country</li>
 						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
@@ -99,6 +94,12 @@
 							<li>drop the standalone Taiwan row and reset the DataFrame index</li>
 							<li>Transform the values of population for each year in integer and in case of missing remain in float format</li>
 						</ol>
+						<li>Aggregate city populations at the country level</li>
+						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
+							<li>group by "region" and "image_url"</li>
+							<li>sum annual populations across all cities in each country, the years with no observed city data for a country stay with the count at one</li>
+						</ol>
+
 						<li>Split and save the clean datasets</li>
 						<ol style="font-size: 1rem; margin-top: 0.4rem; list-style-type: upper-roman;">
 							<li>identify metadata columns in this way these columns are both in history and projection subsets</li>
